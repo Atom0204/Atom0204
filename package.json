@@ -1,0 +1,19 @@
+{
+  "name": "atom0204",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Animated SVG GitHub profile cards built from squares",
+  "scripts": {
+    "fetch": "node profile/fetch.mjs",
+    "render": "node profile/render.mjs",
+    "preview": "node profile/preview.mjs"
+  },
+  "keywords": [],
+  "author": "Shivam Kashyap",
+  "license": "ISC",
+  "dependencies": {
+    "sharp": "0.35.6",
+    "simple-icons": "16.41.0",
+    "subset-font": "2.10.0"
+  }
+}

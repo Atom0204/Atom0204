@@ -1,0 +1,124 @@
+{
+  "username": "Atom0204",
+  "shortName": "SHIVAM",
+  "role": "Full-Stack & AI Developer building reliable, low-latency systems",
+  "location": "Faridabad, India",
+  "avatar": {
+    "path": "profile/avatar.jpg",
+    "crop": {
+      "left": 1310,
+      "top": 1685,
+      "width": 480,
+      "height": 480
+    }
+  },
+  "about": [
+    {
+      "message": "feat: build live stock intelligence dashboard & AI equity signals",
+      "date": "2026-12",
+      "ref": "HEAD -> main"
+    },
+    {
+      "message": "chore: learn multi-agent planning, tool use & orchestration",
+      "date": "2026-12"
+    },
+    {
+      "message": "ship: voice-first Hindi & English scam-safety helper (enfoldAI)",
+      "date": "2026-11"
+    },
+    {
+      "message": "init: start shipping backend REST APIs, ML & full-stack apps",
+      "date": "2024-03"
+    }
+  ],
+  "stack": [
+    { "name": "TypeScript", "icon": "typescript" },
+    { "name": "Python", "icon": "python" },
+    { "name": "JavaScript", "icon": "javascript" },
+    { "name": "Next.js", "icon": "nextdotjs" },
+    { "name": "React", "icon": "react" },
+    { "name": "Node.js", "icon": "nodedotjs" },
+    { "name": "FastAPI", "icon": "fastapi" },
+    { "name": "Tailwind", "icon": "tailwindcss" },
+    { "name": "PostgreSQL", "icon": "postgresql" },
+    { "name": "MongoDB", "icon": "mongodb" },
+    { "name": "Supabase", "icon": "supabase" },
+    { "name": "Docker", "icon": "docker" },
+    { "name": "PyTorch", "icon": "pytorch" },
+    { "name": "OpenCV", "icon": "opencv" },
+    { "name": "Git", "icon": "git" },
+    { "name": "C++", "icon": "cplusplus" }
+  ],
+  "projects": [
+    {
+      "name": "fin-News",
+      "url": "https://github.com/Atom0204/fin-News",
+      "description": "Personal financial intelligence PWA with live equity rates, AI stock analysis, and cloud-synced notes.",
+      "language": "TypeScript",
+      "tags": ["Next.js", "Gemini", "Supabase"]
+    },
+    {
+      "name": "enfoldAI",
+      "url": "https://github.com/Atom0204/enfoldAI",
+      "description": "Voice-first Hindi and English scam-safety helper running live in mobile browsers.",
+      "language": "JavaScript",
+      "tags": ["Voice AI", "hi-IN", "Web Speech"]
+    },
+    {
+      "name": "Prj-flock",
+      "url": "https://github.com/Atom0204/Prj-flock",
+      "description": "Asynchronous FastAPI gateway with OpenAPI specs built in front of Urja Meter Ops.",
+      "language": "Python",
+      "tags": ["FastAPI", "AsyncIO", "OpenAPI"]
+    },
+    {
+      "name": "Doc-Redactor",
+      "url": "https://github.com/Atom0204/Doc-Redactor",
+      "description": "OpenXML-native DOCX PII redaction and sanitization pipeline with embedded media masking.",
+      "language": "Python",
+      "tags": ["OpenXML", "NLP", "Privacy"]
+    }
+  ],
+  "links": [
+    {
+      "label": "Instagram",
+      "handle": "@sk_020404",
+      "url": "https://www.instagram.com/sk_020404/",
+      "icon": "instagram"
+    },
+    {
+      "label": "GitHub",
+      "handle": "@Atom0204",
+      "url": "https://github.com/Atom0204",
+      "icon": "github"
+    },
+    {
+      "label": "LinkedIn",
+      "handle": "in/shivam020404",
+      "url": "https://www.linkedin.com/in/shivam020404",
+      "icon": "linkedin"
+    },
+    {
+      "label": "Email",
+      "handle": "shivamkashyap0204",
+      "url": "mailto:shivamkashyap0204@gmail.com",
+      "icon": "email"
+    }
+  ],
+  "theme": {
+    "light": {
+      "card": "#FBF3EC",
+      "border": "#EAD3CC",
+      "text": "#1E0B0C",
+      "secondary": "#7A5E5A",
+      "squares": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"]
+    },
+    "dark": {
+      "card": "#140A0B",
+      "border": "#2E1A1C",
+      "text": "#FBF3EC",
+      "secondary": "#A98F8B",
+      "squares": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"]
+    }
+  }
+}
