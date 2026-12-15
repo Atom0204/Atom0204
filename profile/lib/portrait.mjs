@@ -1,6 +1,8 @@
 import path from 'node:path';
 import sharp from 'sharp';
 
+export const PORTRAIT_SIZE = 64;
+
 /**
  * 7 accent shades for light and dark mode.
  * Index 0 = brightest highlight (skin highlight)
@@ -8,13 +10,13 @@ import sharp from 'sharp';
  * Flipped relative to background intensity so the portrait reads naturally as a face in both themes.
  */
 export const PORTRAIT_SHADES = {
-  light: ['#EDE5FA', '#D6C2F5', '#BA97EE', '#9A63E6', '#7C3AED', '#5B21B6', '#320F6B'],
-  dark: ['#D8B4FE', '#C084FC', '#A855F7', '#8B5CF6', '#6D28D9', '#4C1D95', '#2A1052']
+  light: ['#F2EBFC', '#DCCAF7', '#BF9DF2', '#9F6EEB', '#7C3AED', '#561DB3', '#2B0B5E'],
+  dark: ['#EFE2FF', '#D0A8FE', '#B276FA', '#934DF0', '#712CCF', '#4D1999', '#290C54']
 };
 
 /**
- * Extracts a 40x40 grid from the avatar photo cropped to the face.
- * Returns a 40x40 matrix of integers:
+ * Extracts a 64x64 grid from the avatar photo cropped to the face.
+ * Returns a 64x64 matrix of integers:
  * -1 = plain background (empty square)
  * 0..6 = 7 accent tone levels (0 = brightest highlight, 6 = darkest shadow)
  */
@@ -43,14 +45,15 @@ export async function buildPortraitGrid(avatarConfig, rootDir) {
     });
   }
 
-  const size = 40;
+  const size = PORTRAIT_SIZE;
   const { data } = await pipeline
+    .resize(size * 2, size * 2, { fit: 'cover', kernel: 'lanczos3' })
+    .sharpen({ sigma: 1.05, m1: 1.1, m2: 2.0 })
     .resize(size, size, { fit: 'cover', kernel: 'lanczos3' })
     .removeAlpha()
     .raw()
     .toBuffer({ resolveWithObject: true });
 
-  // Compute RGB, luminance, and saturation per cell
   const lum = Array.from({ length: size }, () => Array(size).fill(0));
   const sat = Array.from({ length: size }, () => Array(size).fill(0));
   const rgb = Array.from({ length: size }, () => Array(size).fill([0, 0, 0]));
@@ -69,28 +72,31 @@ export async function buildPortraitGrid(avatarConfig, rootDir) {
     }
   }
 
-  // Segment background via border flood-fill outside a central head/collar silhouette
+  const cx = (size - 1) * 0.5;
+  const cy = size * 0.47;
+  const rx = size * 0.285;
+  const ry = size * 0.345;
+
   const isBg = Array.from({ length: size }, () => Array(size).fill(false));
   const visited = Array.from({ length: size }, () => Array(size).fill(false));
   const queue = [];
 
   const inCoreSilhouette = (x, y) => {
-    const dx = (x - 19.5) / 10.2;
-    const dy = (y - 18.2) / 13.5;
+    const dx = (x - cx) / rx;
+    const dy = (y - cy) / ry;
     if (dx * dx + dy * dy <= 1.0) return true;
-    // Neck and collar / shoulders at bottom
-    if (y >= 30 && Math.abs(x - 19.5) <= 6.5 + (y - 30) * 1.45) return true;
+    const shoulderY = size * 0.75;
+    if (y >= shoulderY && Math.abs(x - cx) <= size * 0.16 + (y - shoulderY) * 1.45) {
+      return true;
+    }
     return false;
   };
 
   const isLikelyBackgroundPixel = (x, y) => {
     if (inCoreSilhouette(x, y)) return false;
-    const [r, g, b] = rgb[y][x];
-    // Dark hair pixels stay foreground even near ellipse edge
+    const [r, , b] = rgb[y][x];
     if (lum[y][x] < 0.23 && sat[y][x] < 0.35) return false;
-    // White shearling collar at bottom stays foreground
-    if (y >= 31 && lum[y][x] > 0.68 && Math.abs(x - 19.5) <= 15) return false;
-    // Bluish sky / colorful bokeh / bright midtone margin
+    if (y >= size * 0.77 && lum[y][x] > 0.68 && Math.abs(x - cx) <= size * 0.38) return false;
     const isBlueish = b > r + 10;
     return lum[y][x] > 0.25 || sat[y][x] > 0.28 || isBlueish;
   };
@@ -98,7 +104,8 @@ export async function buildPortraitGrid(avatarConfig, rootDir) {
   for (let x = 0; x < size; x++) {
     queue.push([x, 0]);
   }
-  for (let y = 0; y < 33; y++) {
+  const sideMaxY = Math.floor(size * 0.82);
+  for (let y = 0; y < sideMaxY; y++) {
     queue.push([0, y], [size - 1, y]);
   }
 
@@ -112,34 +119,46 @@ export async function buildPortraitGrid(avatarConfig, rootDir) {
     queue.push([x + 1, y], [x - 1, y], [x, y + 1], [x, y - 1]);
   }
 
-  // Remove isolated single-pixel background specks outside the inner face ellipse
-  for (let y = 0; y < size; y++) {
-    for (let x = 0; x < size; x++) {
-      if (isBg[y][x] || inCoreSilhouette(x, y)) continue;
-      let fgNeighbors = 0;
+  // Keep only the main connected foreground component (head + shoulders)
+  const keep = Array.from({ length: size }, () => Array(size).fill(false));
+  const seedX = Math.round(cx);
+  const seedY = Math.round(cy);
+  if (!isBg[seedY][seedX]) {
+    const compQ = [[seedX, seedY]];
+    keep[seedY][seedX] = true;
+    while (compQ.length > 0) {
+      const [x, y] = compQ.shift();
       for (const [dx, dy] of [[1, 0], [-1, 0], [0, 1], [0, -1]]) {
         const nx = x + dx;
         const ny = y + dy;
-        if (nx >= 0 && nx < size && ny >= 0 && ny < size && !isBg[ny][nx]) {
-          fgNeighbors++;
+        if (nx >= 0 && nx < size && ny >= 0 && ny < size && !isBg[ny][nx] && !keep[ny][nx]) {
+          keep[ny][nx] = true;
+          compQ.push([nx, ny]);
         }
       }
-      if (fgNeighbors <= 1) {
-        isBg[y][x] = true;
+    }
+    for (let y = 0; y < size; y++) {
+      for (let x = 0; x < size; x++) {
+        if (!keep[y][x]) isBg[y][x] = true;
       }
     }
   }
 
-  // Compute percentile bounds over foreground pixels for crisp contrast
-  const fgLums = [];
+  // Use inner-face luminance percentiles so collar highlights don't flatten facial features
+  const faceLums = [];
   for (let y = 0; y < size; y++) {
     for (let x = 0; x < size; x++) {
-      if (!isBg[y][x]) fgLums.push(lum[y][x]);
+      if (isBg[y][x]) continue;
+      const dx = (x - cx) / (rx * 0.9);
+      const dy = (y - cy) / (ry * 0.9);
+      if (dx * dx + dy * dy <= 1.0) {
+        faceLums.push(lum[y][x]);
+      }
     }
   }
-  fgLums.sort((a, b) => a - b);
-  const lowP = fgLums[Math.floor(fgLums.length * 0.06)] ?? 0.08;
-  const highP = fgLums[Math.floor(fgLums.length * 0.94)] ?? 0.85;
+  faceLums.sort((a, b) => a - b);
+  const lowP = faceLums[Math.floor(faceLums.length * 0.04)] ?? 0.08;
+  const highP = faceLums[Math.floor(faceLums.length * 0.96)] ?? 0.82;
   const span = Math.max(0.15, highP - lowP);
 
   const grid = Array.from({ length: size }, () => Array(size).fill(-1));
@@ -150,8 +169,8 @@ export async function buildPortraitGrid(avatarConfig, rootDir) {
         continue;
       }
       const norm = Math.max(0, Math.min(1, (lum[y][x] - lowP) / span));
-      // 0 = brightest highlight, 6 = darkest shadow
-      const shade = Math.min(6, Math.max(0, Math.floor((1 - norm) * 6.999)));
+      const curved = Math.pow(norm, 0.92);
+      const shade = Math.min(6, Math.max(0, Math.floor((1 - curved) * 6.999)));
       grid[y][x] = shade;
     }
   }

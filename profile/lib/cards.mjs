@@ -85,23 +85,26 @@ export async function renderHeaderCard(config, portraitGrid, mode) {
   const t = config.theme[mode];
   const { empty, shades } = headerGridSquareColors(t, mode);
 
-  // Left: 40x40 portrait grid
+  // Left: NxN portrait grid (64x64)
+  const pSize = portraitGrid.length;
   const pX = 44;
   const pY = 40;
-  const pCell = 7;
-  const pGap = 1.5;
-  const pStep = pCell + pGap; // 8.5 -> 40*8.5 - 1.5 = 338.5
+  const pArea = 338.5;
+  const pGap = pSize > 48 ? 1.0 : 1.5;
+  const pStep = (pArea + pGap) / pSize;
+  const pCell = +(pStep - pGap).toFixed(2);
+  const pRx = pSize > 48 ? 1.1 : 1.8;
 
   const portraitRects = [];
-  for (let y = 0; y < 40; y++) {
-    for (let x = 0; x < 40; x++) {
+  for (let y = 0; y < pSize; y++) {
+    for (let x = 0; x < pSize; x++) {
       const val = portraitGrid[y][x];
       const fill = val < 0 ? empty : shades[val];
-      const wave = Math.floor((x + y) / 2); // 0..39
+      const wave = Math.min(39, Math.floor(((x + y) / ((pSize - 1) * 2)) * 40));
       const rx = (pX + x * pStep).toFixed(1);
       const ry = (pY + y * pStep).toFixed(1);
       const opAttr = val < 0 ? ' fill-opacity="0.55"' : '';
-      portraitRects.push(`<rect class="ps w${wave}" x="${rx}" y="${ry}" width="${pCell}" height="${pCell}" rx="1.8" fill="${fill}"${opAttr} />`);
+      portraitRects.push(`<rect class="ps w${wave}" x="${rx}" y="${ry}" width="${pCell}" height="${pCell}" rx="${pRx}" fill="${fill}"${opAttr} />`);
     }
   }
 

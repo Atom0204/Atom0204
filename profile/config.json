@@ -6,10 +6,10 @@
   "avatar": {
     "path": "profile/avatar.jpg",
     "crop": {
-      "left": 1310,
-      "top": 1685,
-      "width": 480,
-      "height": 480
+      "left": 1325,
+      "top": 1700,
+      "width": 445,
+      "height": 445
     }
   },
   "about": [
