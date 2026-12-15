@@ -8,8 +8,8 @@ import sharp from 'sharp';
  * Flipped relative to background intensity so the portrait reads naturally as a face in both themes.
  */
 export const PORTRAIT_SHADES = {
-  light: ['#FBE5DF', '#F7C6BF', '#F3A198', '#EC6E66', '#E1141A', '#B50E14', '#6E070A'],
-  dark: ['#FF8C8F', '#FF5A5E', '#EE343A', '#E1141A', '#B21319', '#7B0E13', '#42080B']
+  light: ['#EDE5FA', '#D6C2F5', '#BA97EE', '#9A63E6', '#7C3AED', '#5B21B6', '#320F6B'],
+  dark: ['#D8B4FE', '#C084FC', '#A855F7', '#8B5CF6', '#6D28D9', '#4C1D95', '#2A1052']
 };
 
 /**

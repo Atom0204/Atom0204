@@ -108,151 +108,151 @@
   
   ]]></style>
 
-  <rect x="1" y="1" width="628" height="338" rx="14" fill="#140A0B" stroke="#2E1A1C" stroke-width="2" />
-  <rect x="32" y="26" width="12" height="12" rx="2.5" fill="#FF5A5E" />
-  <rect x="50" y="26" width="12" height="12" rx="2.5" fill="#9A1218" />
-  <text x="74" y="37" font-size="14" font-weight="700" fill="#FBF3EC">LANGUAGES</text>
+  <rect x="1" y="1" width="628" height="338" rx="14" fill="#0F0A18" stroke="#2B1E40" stroke-width="2" />
+  <rect x="32" y="26" width="12" height="12" rx="2.5" fill="#C084FC" />
+  <rect x="50" y="26" width="12" height="12" rx="2.5" fill="#6D28D9" />
+  <text x="74" y="37" font-size="14" font-weight="700" fill="#F7F3FC">LANGUAGES</text>
   
       <g class="fade-in">
-        <rect x="502" y="22" width="96" height="22" rx="4" fill="#24100F" stroke="#2E1A1C" stroke-width="1" />
-        <text x="550" y="37" text-anchor="middle" font-size="11" font-weight="400" fill="#A98F8B">Sample data</text>
+        <rect x="502" y="22" width="96" height="22" rx="4" fill="#1D132B" stroke="#2B1E40" stroke-width="1" />
+        <text x="550" y="37" text-anchor="middle" font-size="11" font-weight="400" fill="#A696BF">Sample data</text>
       </g>
-  <line x1="32" y1="54" x2="598" y2="54" stroke="#2E1A1C" stroke-width="1" />
-  <rect class="lang-sq lq0" x="40" y="82" width="18" height="18" rx="3.5" fill="#FF5A5E" />
-  <rect class="lang-sq lq0" x="62" y="82" width="18" height="18" rx="3.5" fill="#FF5A5E" />
-  <rect class="lang-sq lq1" x="84" y="82" width="18" height="18" rx="3.5" fill="#FF5A5E" />
-  <rect class="lang-sq lq1" x="106" y="82" width="18" height="18" rx="3.5" fill="#FF5A5E" />
-  <rect class="lang-sq lq2" x="128" y="82" width="18" height="18" rx="3.5" fill="#FF5A5E" />
-  <rect class="lang-sq lq2" x="150" y="82" width="18" height="18" rx="3.5" fill="#FF5A5E" />
-  <rect class="lang-sq lq3" x="172" y="82" width="18" height="18" rx="3.5" fill="#FF5A5E" />
-  <rect class="lang-sq lq3" x="194" y="82" width="18" height="18" rx="3.5" fill="#FF5A5E" />
-  <rect class="lang-sq lq4" x="216" y="82" width="18" height="18" rx="3.5" fill="#FF5A5E" />
-  <rect class="lang-sq lq4" x="238" y="82" width="18" height="18" rx="3.5" fill="#FF5A5E" />
-  <rect class="lang-sq lq5" x="40" y="104" width="18" height="18" rx="3.5" fill="#FF5A5E" />
-  <rect class="lang-sq lq5" x="62" y="104" width="18" height="18" rx="3.5" fill="#FF5A5E" />
-  <rect class="lang-sq lq6" x="84" y="104" width="18" height="18" rx="3.5" fill="#FF5A5E" />
-  <rect class="lang-sq lq6" x="106" y="104" width="18" height="18" rx="3.5" fill="#FF5A5E" />
-  <rect class="lang-sq lq7" x="128" y="104" width="18" height="18" rx="3.5" fill="#FF5A5E" />
-  <rect class="lang-sq lq7" x="150" y="104" width="18" height="18" rx="3.5" fill="#FF5A5E" />
-  <rect class="lang-sq lq8" x="172" y="104" width="18" height="18" rx="3.5" fill="#FF5A5E" />
-  <rect class="lang-sq lq8" x="194" y="104" width="18" height="18" rx="3.5" fill="#FF5A5E" />
-  <rect class="lang-sq lq9" x="216" y="104" width="18" height="18" rx="3.5" fill="#FF5A5E" />
-  <rect class="lang-sq lq9" x="238" y="104" width="18" height="18" rx="3.5" fill="#FF5A5E" />
-  <rect class="lang-sq lq10" x="40" y="126" width="18" height="18" rx="3.5" fill="#FF5A5E" />
-  <rect class="lang-sq lq10" x="62" y="126" width="18" height="18" rx="3.5" fill="#FF5A5E" />
-  <rect class="lang-sq lq11" x="84" y="126" width="18" height="18" rx="3.5" fill="#FF5A5E" />
-  <rect class="lang-sq lq11" x="106" y="126" width="18" height="18" rx="3.5" fill="#FF5A5E" />
-  <rect class="lang-sq lq12" x="128" y="126" width="18" height="18" rx="3.5" fill="#FF5A5E" />
-  <rect class="lang-sq lq12" x="150" y="126" width="18" height="18" rx="3.5" fill="#FF5A5E" />
-  <rect class="lang-sq lq13" x="172" y="126" width="18" height="18" rx="3.5" fill="#FF5A5E" />
-  <rect class="lang-sq lq13" x="194" y="126" width="18" height="18" rx="3.5" fill="#FF5A5E" />
-  <rect class="lang-sq lq14" x="216" y="126" width="18" height="18" rx="3.5" fill="#FF5A5E" />
-  <rect class="lang-sq lq14" x="238" y="126" width="18" height="18" rx="3.5" fill="#FF5A5E" />
-  <rect class="lang-sq lq15" x="40" y="148" width="18" height="18" rx="3.5" fill="#FF5A5E" />
-  <rect class="lang-sq lq15" x="62" y="148" width="18" height="18" rx="3.5" fill="#FF5A5E" />
-  <rect class="lang-sq lq16" x="84" y="148" width="18" height="18" rx="3.5" fill="#FF5A5E" />
-  <rect class="lang-sq lq16" x="106" y="148" width="18" height="18" rx="3.5" fill="#FF5A5E" />
-  <rect class="lang-sq lq17" x="128" y="148" width="18" height="18" rx="3.5" fill="#FF5A5E" />
-  <rect class="lang-sq lq17" x="150" y="148" width="18" height="18" rx="3.5" fill="#FF5A5E" />
-  <rect class="lang-sq lq18" x="172" y="148" width="18" height="18" rx="3.5" fill="#FF5A5E" />
-  <rect class="lang-sq lq18" x="194" y="148" width="18" height="18" rx="3.5" fill="#FF5A5E" />
-  <rect class="lang-sq lq19" x="216" y="148" width="18" height="18" rx="3.5" fill="#FF5A5E" />
-  <rect class="lang-sq lq19" x="238" y="148" width="18" height="18" rx="3.5" fill="#FF5A5E" />
-  <rect class="lang-sq lq20" x="40" y="170" width="18" height="18" rx="3.5" fill="#FF5A5E" />
-  <rect class="lang-sq lq20" x="62" y="170" width="18" height="18" rx="3.5" fill="#FF5A5E" />
-  <rect class="lang-sq lq21" x="84" y="170" width="18" height="18" rx="3.5" fill="#E1141A" />
-  <rect class="lang-sq lq21" x="106" y="170" width="18" height="18" rx="3.5" fill="#E1141A" />
-  <rect class="lang-sq lq22" x="128" y="170" width="18" height="18" rx="3.5" fill="#E1141A" />
-  <rect class="lang-sq lq22" x="150" y="170" width="18" height="18" rx="3.5" fill="#E1141A" />
-  <rect class="lang-sq lq23" x="172" y="170" width="18" height="18" rx="3.5" fill="#E1141A" />
-  <rect class="lang-sq lq23" x="194" y="170" width="18" height="18" rx="3.5" fill="#E1141A" />
-  <rect class="lang-sq lq24" x="216" y="170" width="18" height="18" rx="3.5" fill="#E1141A" />
-  <rect class="lang-sq lq24" x="238" y="170" width="18" height="18" rx="3.5" fill="#E1141A" />
-  <rect class="lang-sq lq25" x="40" y="192" width="18" height="18" rx="3.5" fill="#E1141A" />
-  <rect class="lang-sq lq25" x="62" y="192" width="18" height="18" rx="3.5" fill="#E1141A" />
-  <rect class="lang-sq lq26" x="84" y="192" width="18" height="18" rx="3.5" fill="#E1141A" />
-  <rect class="lang-sq lq26" x="106" y="192" width="18" height="18" rx="3.5" fill="#E1141A" />
-  <rect class="lang-sq lq27" x="128" y="192" width="18" height="18" rx="3.5" fill="#E1141A" />
-  <rect class="lang-sq lq27" x="150" y="192" width="18" height="18" rx="3.5" fill="#E1141A" />
-  <rect class="lang-sq lq28" x="172" y="192" width="18" height="18" rx="3.5" fill="#E1141A" />
-  <rect class="lang-sq lq28" x="194" y="192" width="18" height="18" rx="3.5" fill="#E1141A" />
-  <rect class="lang-sq lq29" x="216" y="192" width="18" height="18" rx="3.5" fill="#E1141A" />
-  <rect class="lang-sq lq29" x="238" y="192" width="18" height="18" rx="3.5" fill="#E1141A" />
-  <rect class="lang-sq lq30" x="40" y="214" width="18" height="18" rx="3.5" fill="#E1141A" />
-  <rect class="lang-sq lq30" x="62" y="214" width="18" height="18" rx="3.5" fill="#E1141A" />
-  <rect class="lang-sq lq31" x="84" y="214" width="18" height="18" rx="3.5" fill="#E1141A" />
-  <rect class="lang-sq lq31" x="106" y="214" width="18" height="18" rx="3.5" fill="#E1141A" />
-  <rect class="lang-sq lq32" x="128" y="214" width="18" height="18" rx="3.5" fill="#E1141A" />
-  <rect class="lang-sq lq32" x="150" y="214" width="18" height="18" rx="3.5" fill="#E1141A" />
-  <rect class="lang-sq lq33" x="172" y="214" width="18" height="18" rx="3.5" fill="#E1141A" />
-  <rect class="lang-sq lq33" x="194" y="214" width="18" height="18" rx="3.5" fill="#E1141A" />
-  <rect class="lang-sq lq34" x="216" y="214" width="18" height="18" rx="3.5" fill="#E1141A" />
-  <rect class="lang-sq lq34" x="238" y="214" width="18" height="18" rx="3.5" fill="#E1141A" />
-  <rect class="lang-sq lq35" x="40" y="236" width="18" height="18" rx="3.5" fill="#E1141A" />
-  <rect class="lang-sq lq35" x="62" y="236" width="18" height="18" rx="3.5" fill="#E1141A" />
-  <rect class="lang-sq lq36" x="84" y="236" width="18" height="18" rx="3.5" fill="#E1141A" />
-  <rect class="lang-sq lq36" x="106" y="236" width="18" height="18" rx="3.5" fill="#9A1218" />
-  <rect class="lang-sq lq37" x="128" y="236" width="18" height="18" rx="3.5" fill="#9A1218" />
-  <rect class="lang-sq lq37" x="150" y="236" width="18" height="18" rx="3.5" fill="#9A1218" />
-  <rect class="lang-sq lq38" x="172" y="236" width="18" height="18" rx="3.5" fill="#9A1218" />
-  <rect class="lang-sq lq38" x="194" y="236" width="18" height="18" rx="3.5" fill="#9A1218" />
-  <rect class="lang-sq lq39" x="216" y="236" width="18" height="18" rx="3.5" fill="#9A1218" />
-  <rect class="lang-sq lq39" x="238" y="236" width="18" height="18" rx="3.5" fill="#9A1218" />
-  <rect class="lang-sq lq40" x="40" y="258" width="18" height="18" rx="3.5" fill="#9A1218" />
-  <rect class="lang-sq lq40" x="62" y="258" width="18" height="18" rx="3.5" fill="#9A1218" />
-  <rect class="lang-sq lq41" x="84" y="258" width="18" height="18" rx="3.5" fill="#9A1218" />
-  <rect class="lang-sq lq41" x="106" y="258" width="18" height="18" rx="3.5" fill="#9A1218" />
-  <rect class="lang-sq lq42" x="128" y="258" width="18" height="18" rx="3.5" fill="#9A1218" />
-  <rect class="lang-sq lq42" x="150" y="258" width="18" height="18" rx="3.5" fill="#9A1218" />
-  <rect class="lang-sq lq43" x="172" y="258" width="18" height="18" rx="3.5" fill="#9A1218" />
-  <rect class="lang-sq lq43" x="194" y="258" width="18" height="18" rx="3.5" fill="#5A0D12" />
-  <rect class="lang-sq lq44" x="216" y="258" width="18" height="18" rx="3.5" fill="#5A0D12" />
-  <rect class="lang-sq lq44" x="238" y="258" width="18" height="18" rx="3.5" fill="#5A0D12" />
-  <rect class="lang-sq lq45" x="40" y="280" width="18" height="18" rx="3.5" fill="#5A0D12" />
-  <rect class="lang-sq lq45" x="62" y="280" width="18" height="18" rx="3.5" fill="#5A0D12" />
-  <rect class="lang-sq lq46" x="84" y="280" width="18" height="18" rx="3.5" fill="#5A0D12" />
-  <rect class="lang-sq lq46" x="106" y="280" width="18" height="18" rx="3.5" fill="#5A0D12" />
-  <rect class="lang-sq lq47" x="128" y="280" width="18" height="18" rx="3.5" fill="#5A0D12" />
-  <rect class="lang-sq lq47" x="150" y="280" width="18" height="18" rx="3.5" fill="#A98F8B" />
-  <rect class="lang-sq lq48" x="172" y="280" width="18" height="18" rx="3.5" fill="#A98F8B" />
-  <rect class="lang-sq lq48" x="194" y="280" width="18" height="18" rx="3.5" fill="#A98F8B" />
-  <rect class="lang-sq lq49" x="216" y="280" width="18" height="18" rx="3.5" fill="#A98F8B" />
-  <rect class="lang-sq lq49" x="238" y="280" width="18" height="18" rx="3.5" fill="#A98F8B" />
-  <text x="40" y="314" font-size="11" font-weight="400" fill="#A98F8B">1 square = 1%</text>
+  <line x1="32" y1="54" x2="598" y2="54" stroke="#2B1E40" stroke-width="1" />
+  <rect class="lang-sq lq0" x="40" y="82" width="18" height="18" rx="3.5" fill="#C084FC" />
+  <rect class="lang-sq lq0" x="62" y="82" width="18" height="18" rx="3.5" fill="#C084FC" />
+  <rect class="lang-sq lq1" x="84" y="82" width="18" height="18" rx="3.5" fill="#C084FC" />
+  <rect class="lang-sq lq1" x="106" y="82" width="18" height="18" rx="3.5" fill="#C084FC" />
+  <rect class="lang-sq lq2" x="128" y="82" width="18" height="18" rx="3.5" fill="#C084FC" />
+  <rect class="lang-sq lq2" x="150" y="82" width="18" height="18" rx="3.5" fill="#C084FC" />
+  <rect class="lang-sq lq3" x="172" y="82" width="18" height="18" rx="3.5" fill="#C084FC" />
+  <rect class="lang-sq lq3" x="194" y="82" width="18" height="18" rx="3.5" fill="#C084FC" />
+  <rect class="lang-sq lq4" x="216" y="82" width="18" height="18" rx="3.5" fill="#C084FC" />
+  <rect class="lang-sq lq4" x="238" y="82" width="18" height="18" rx="3.5" fill="#C084FC" />
+  <rect class="lang-sq lq5" x="40" y="104" width="18" height="18" rx="3.5" fill="#C084FC" />
+  <rect class="lang-sq lq5" x="62" y="104" width="18" height="18" rx="3.5" fill="#C084FC" />
+  <rect class="lang-sq lq6" x="84" y="104" width="18" height="18" rx="3.5" fill="#C084FC" />
+  <rect class="lang-sq lq6" x="106" y="104" width="18" height="18" rx="3.5" fill="#C084FC" />
+  <rect class="lang-sq lq7" x="128" y="104" width="18" height="18" rx="3.5" fill="#C084FC" />
+  <rect class="lang-sq lq7" x="150" y="104" width="18" height="18" rx="3.5" fill="#C084FC" />
+  <rect class="lang-sq lq8" x="172" y="104" width="18" height="18" rx="3.5" fill="#C084FC" />
+  <rect class="lang-sq lq8" x="194" y="104" width="18" height="18" rx="3.5" fill="#C084FC" />
+  <rect class="lang-sq lq9" x="216" y="104" width="18" height="18" rx="3.5" fill="#C084FC" />
+  <rect class="lang-sq lq9" x="238" y="104" width="18" height="18" rx="3.5" fill="#C084FC" />
+  <rect class="lang-sq lq10" x="40" y="126" width="18" height="18" rx="3.5" fill="#C084FC" />
+  <rect class="lang-sq lq10" x="62" y="126" width="18" height="18" rx="3.5" fill="#C084FC" />
+  <rect class="lang-sq lq11" x="84" y="126" width="18" height="18" rx="3.5" fill="#C084FC" />
+  <rect class="lang-sq lq11" x="106" y="126" width="18" height="18" rx="3.5" fill="#C084FC" />
+  <rect class="lang-sq lq12" x="128" y="126" width="18" height="18" rx="3.5" fill="#C084FC" />
+  <rect class="lang-sq lq12" x="150" y="126" width="18" height="18" rx="3.5" fill="#C084FC" />
+  <rect class="lang-sq lq13" x="172" y="126" width="18" height="18" rx="3.5" fill="#C084FC" />
+  <rect class="lang-sq lq13" x="194" y="126" width="18" height="18" rx="3.5" fill="#C084FC" />
+  <rect class="lang-sq lq14" x="216" y="126" width="18" height="18" rx="3.5" fill="#C084FC" />
+  <rect class="lang-sq lq14" x="238" y="126" width="18" height="18" rx="3.5" fill="#C084FC" />
+  <rect class="lang-sq lq15" x="40" y="148" width="18" height="18" rx="3.5" fill="#C084FC" />
+  <rect class="lang-sq lq15" x="62" y="148" width="18" height="18" rx="3.5" fill="#C084FC" />
+  <rect class="lang-sq lq16" x="84" y="148" width="18" height="18" rx="3.5" fill="#C084FC" />
+  <rect class="lang-sq lq16" x="106" y="148" width="18" height="18" rx="3.5" fill="#C084FC" />
+  <rect class="lang-sq lq17" x="128" y="148" width="18" height="18" rx="3.5" fill="#C084FC" />
+  <rect class="lang-sq lq17" x="150" y="148" width="18" height="18" rx="3.5" fill="#C084FC" />
+  <rect class="lang-sq lq18" x="172" y="148" width="18" height="18" rx="3.5" fill="#C084FC" />
+  <rect class="lang-sq lq18" x="194" y="148" width="18" height="18" rx="3.5" fill="#C084FC" />
+  <rect class="lang-sq lq19" x="216" y="148" width="18" height="18" rx="3.5" fill="#C084FC" />
+  <rect class="lang-sq lq19" x="238" y="148" width="18" height="18" rx="3.5" fill="#C084FC" />
+  <rect class="lang-sq lq20" x="40" y="170" width="18" height="18" rx="3.5" fill="#C084FC" />
+  <rect class="lang-sq lq20" x="62" y="170" width="18" height="18" rx="3.5" fill="#C084FC" />
+  <rect class="lang-sq lq21" x="84" y="170" width="18" height="18" rx="3.5" fill="#8B5CF6" />
+  <rect class="lang-sq lq21" x="106" y="170" width="18" height="18" rx="3.5" fill="#8B5CF6" />
+  <rect class="lang-sq lq22" x="128" y="170" width="18" height="18" rx="3.5" fill="#8B5CF6" />
+  <rect class="lang-sq lq22" x="150" y="170" width="18" height="18" rx="3.5" fill="#8B5CF6" />
+  <rect class="lang-sq lq23" x="172" y="170" width="18" height="18" rx="3.5" fill="#8B5CF6" />
+  <rect class="lang-sq lq23" x="194" y="170" width="18" height="18" rx="3.5" fill="#8B5CF6" />
+  <rect class="lang-sq lq24" x="216" y="170" width="18" height="18" rx="3.5" fill="#8B5CF6" />
+  <rect class="lang-sq lq24" x="238" y="170" width="18" height="18" rx="3.5" fill="#8B5CF6" />
+  <rect class="lang-sq lq25" x="40" y="192" width="18" height="18" rx="3.5" fill="#8B5CF6" />
+  <rect class="lang-sq lq25" x="62" y="192" width="18" height="18" rx="3.5" fill="#8B5CF6" />
+  <rect class="lang-sq lq26" x="84" y="192" width="18" height="18" rx="3.5" fill="#8B5CF6" />
+  <rect class="lang-sq lq26" x="106" y="192" width="18" height="18" rx="3.5" fill="#8B5CF6" />
+  <rect class="lang-sq lq27" x="128" y="192" width="18" height="18" rx="3.5" fill="#8B5CF6" />
+  <rect class="lang-sq lq27" x="150" y="192" width="18" height="18" rx="3.5" fill="#8B5CF6" />
+  <rect class="lang-sq lq28" x="172" y="192" width="18" height="18" rx="3.5" fill="#8B5CF6" />
+  <rect class="lang-sq lq28" x="194" y="192" width="18" height="18" rx="3.5" fill="#8B5CF6" />
+  <rect class="lang-sq lq29" x="216" y="192" width="18" height="18" rx="3.5" fill="#8B5CF6" />
+  <rect class="lang-sq lq29" x="238" y="192" width="18" height="18" rx="3.5" fill="#8B5CF6" />
+  <rect class="lang-sq lq30" x="40" y="214" width="18" height="18" rx="3.5" fill="#8B5CF6" />
+  <rect class="lang-sq lq30" x="62" y="214" width="18" height="18" rx="3.5" fill="#8B5CF6" />
+  <rect class="lang-sq lq31" x="84" y="214" width="18" height="18" rx="3.5" fill="#8B5CF6" />
+  <rect class="lang-sq lq31" x="106" y="214" width="18" height="18" rx="3.5" fill="#8B5CF6" />
+  <rect class="lang-sq lq32" x="128" y="214" width="18" height="18" rx="3.5" fill="#8B5CF6" />
+  <rect class="lang-sq lq32" x="150" y="214" width="18" height="18" rx="3.5" fill="#8B5CF6" />
+  <rect class="lang-sq lq33" x="172" y="214" width="18" height="18" rx="3.5" fill="#8B5CF6" />
+  <rect class="lang-sq lq33" x="194" y="214" width="18" height="18" rx="3.5" fill="#8B5CF6" />
+  <rect class="lang-sq lq34" x="216" y="214" width="18" height="18" rx="3.5" fill="#8B5CF6" />
+  <rect class="lang-sq lq34" x="238" y="214" width="18" height="18" rx="3.5" fill="#8B5CF6" />
+  <rect class="lang-sq lq35" x="40" y="236" width="18" height="18" rx="3.5" fill="#8B5CF6" />
+  <rect class="lang-sq lq35" x="62" y="236" width="18" height="18" rx="3.5" fill="#8B5CF6" />
+  <rect class="lang-sq lq36" x="84" y="236" width="18" height="18" rx="3.5" fill="#8B5CF6" />
+  <rect class="lang-sq lq36" x="106" y="236" width="18" height="18" rx="3.5" fill="#6D28D9" />
+  <rect class="lang-sq lq37" x="128" y="236" width="18" height="18" rx="3.5" fill="#6D28D9" />
+  <rect class="lang-sq lq37" x="150" y="236" width="18" height="18" rx="3.5" fill="#6D28D9" />
+  <rect class="lang-sq lq38" x="172" y="236" width="18" height="18" rx="3.5" fill="#6D28D9" />
+  <rect class="lang-sq lq38" x="194" y="236" width="18" height="18" rx="3.5" fill="#6D28D9" />
+  <rect class="lang-sq lq39" x="216" y="236" width="18" height="18" rx="3.5" fill="#6D28D9" />
+  <rect class="lang-sq lq39" x="238" y="236" width="18" height="18" rx="3.5" fill="#6D28D9" />
+  <rect class="lang-sq lq40" x="40" y="258" width="18" height="18" rx="3.5" fill="#6D28D9" />
+  <rect class="lang-sq lq40" x="62" y="258" width="18" height="18" rx="3.5" fill="#6D28D9" />
+  <rect class="lang-sq lq41" x="84" y="258" width="18" height="18" rx="3.5" fill="#6D28D9" />
+  <rect class="lang-sq lq41" x="106" y="258" width="18" height="18" rx="3.5" fill="#6D28D9" />
+  <rect class="lang-sq lq42" x="128" y="258" width="18" height="18" rx="3.5" fill="#6D28D9" />
+  <rect class="lang-sq lq42" x="150" y="258" width="18" height="18" rx="3.5" fill="#6D28D9" />
+  <rect class="lang-sq lq43" x="172" y="258" width="18" height="18" rx="3.5" fill="#6D28D9" />
+  <rect class="lang-sq lq43" x="194" y="258" width="18" height="18" rx="3.5" fill="#3E1D6B" />
+  <rect class="lang-sq lq44" x="216" y="258" width="18" height="18" rx="3.5" fill="#3E1D6B" />
+  <rect class="lang-sq lq44" x="238" y="258" width="18" height="18" rx="3.5" fill="#3E1D6B" />
+  <rect class="lang-sq lq45" x="40" y="280" width="18" height="18" rx="3.5" fill="#3E1D6B" />
+  <rect class="lang-sq lq45" x="62" y="280" width="18" height="18" rx="3.5" fill="#3E1D6B" />
+  <rect class="lang-sq lq46" x="84" y="280" width="18" height="18" rx="3.5" fill="#3E1D6B" />
+  <rect class="lang-sq lq46" x="106" y="280" width="18" height="18" rx="3.5" fill="#3E1D6B" />
+  <rect class="lang-sq lq47" x="128" y="280" width="18" height="18" rx="3.5" fill="#3E1D6B" />
+  <rect class="lang-sq lq47" x="150" y="280" width="18" height="18" rx="3.5" fill="#A696BF" />
+  <rect class="lang-sq lq48" x="172" y="280" width="18" height="18" rx="3.5" fill="#A696BF" />
+  <rect class="lang-sq lq48" x="194" y="280" width="18" height="18" rx="3.5" fill="#A696BF" />
+  <rect class="lang-sq lq49" x="216" y="280" width="18" height="18" rx="3.5" fill="#A696BF" />
+  <rect class="lang-sq lq49" x="238" y="280" width="18" height="18" rx="3.5" fill="#A696BF" />
+  <text x="40" y="314" font-size="11" font-weight="400" fill="#A696BF">1 square = 1%</text>
   
     <g class="leg-item lg0">
-      <rect x="304" y="96" width="16" height="16" rx="3.5" fill="#FF5A5E" />
-      <text x="332" y="109" font-size="14" font-weight="400" fill="#FBF3EC">TypeScript</text>
-      <text x="588" y="109" text-anchor="end" font-size="14" font-weight="700" fill="#FBF3EC">42%</text>
-      <line x1="304" y1="122" x2="588" y2="122" stroke="#2E1A1C" stroke-width="1" stroke-opacity="0.65" />
+      <rect x="304" y="96" width="16" height="16" rx="3.5" fill="#C084FC" />
+      <text x="332" y="109" font-size="14" font-weight="400" fill="#F7F3FC">TypeScript</text>
+      <text x="588" y="109" text-anchor="end" font-size="14" font-weight="700" fill="#F7F3FC">42%</text>
+      <line x1="304" y1="122" x2="588" y2="122" stroke="#2B1E40" stroke-width="1" stroke-opacity="0.65" />
     </g>
   
     <g class="leg-item lg1">
-      <rect x="304" y="138" width="16" height="16" rx="3.5" fill="#E1141A" />
-      <text x="332" y="151" font-size="14" font-weight="400" fill="#FBF3EC">Python</text>
-      <text x="588" y="151" text-anchor="end" font-size="14" font-weight="700" fill="#FBF3EC">31%</text>
-      <line x1="304" y1="164" x2="588" y2="164" stroke="#2E1A1C" stroke-width="1" stroke-opacity="0.65" />
+      <rect x="304" y="138" width="16" height="16" rx="3.5" fill="#8B5CF6" />
+      <text x="332" y="151" font-size="14" font-weight="400" fill="#F7F3FC">Python</text>
+      <text x="588" y="151" text-anchor="end" font-size="14" font-weight="700" fill="#F7F3FC">31%</text>
+      <line x1="304" y1="164" x2="588" y2="164" stroke="#2B1E40" stroke-width="1" stroke-opacity="0.65" />
     </g>
   
     <g class="leg-item lg2">
-      <rect x="304" y="180" width="16" height="16" rx="3.5" fill="#9A1218" />
-      <text x="332" y="193" font-size="14" font-weight="400" fill="#FBF3EC">JavaScript</text>
-      <text x="588" y="193" text-anchor="end" font-size="14" font-weight="700" fill="#FBF3EC">14%</text>
-      <line x1="304" y1="206" x2="588" y2="206" stroke="#2E1A1C" stroke-width="1" stroke-opacity="0.65" />
+      <rect x="304" y="180" width="16" height="16" rx="3.5" fill="#6D28D9" />
+      <text x="332" y="193" font-size="14" font-weight="400" fill="#F7F3FC">JavaScript</text>
+      <text x="588" y="193" text-anchor="end" font-size="14" font-weight="700" fill="#F7F3FC">14%</text>
+      <line x1="304" y1="206" x2="588" y2="206" stroke="#2B1E40" stroke-width="1" stroke-opacity="0.65" />
     </g>
   
     <g class="leg-item lg3">
-      <rect x="304" y="222" width="16" height="16" rx="3.5" fill="#5A0D12" />
-      <text x="332" y="235" font-size="14" font-weight="400" fill="#FBF3EC">PHP</text>
-      <text x="588" y="235" text-anchor="end" font-size="14" font-weight="700" fill="#FBF3EC">8%</text>
-      <line x1="304" y1="248" x2="588" y2="248" stroke="#2E1A1C" stroke-width="1" stroke-opacity="0.65" />
+      <rect x="304" y="222" width="16" height="16" rx="3.5" fill="#3E1D6B" />
+      <text x="332" y="235" font-size="14" font-weight="400" fill="#F7F3FC">PHP</text>
+      <text x="588" y="235" text-anchor="end" font-size="14" font-weight="700" fill="#F7F3FC">8%</text>
+      <line x1="304" y1="248" x2="588" y2="248" stroke="#2B1E40" stroke-width="1" stroke-opacity="0.65" />
     </g>
   
     <g class="leg-item lg4">
-      <rect x="304" y="264" width="16" height="16" rx="3.5" fill="#A98F8B" />
-      <text x="332" y="277" font-size="14" font-weight="400" fill="#FBF3EC">Other</text>
-      <text x="588" y="277" text-anchor="end" font-size="14" font-weight="700" fill="#FBF3EC">5%</text>
-      <line x1="304" y1="290" x2="588" y2="290" stroke="#2E1A1C" stroke-width="1" stroke-opacity="0.65" />
+      <rect x="304" y="264" width="16" height="16" rx="3.5" fill="#A696BF" />
+      <text x="332" y="277" font-size="14" font-weight="400" fill="#F7F3FC">Other</text>
+      <text x="588" y="277" text-anchor="end" font-size="14" font-weight="700" fill="#F7F3FC">5%</text>
+      <line x1="304" y1="290" x2="588" y2="290" stroke="#2B1E40" stroke-width="1" stroke-opacity="0.65" />
     </g>
   
 </svg>

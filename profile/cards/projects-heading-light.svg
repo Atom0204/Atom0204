@@ -46,12 +46,12 @@
   
   ]]></style>
 
-  <rect x="1" y="1" width="1278" height="70" rx="14" fill="#FBF3EC" stroke="#EAD3CC" stroke-width="2" />
-  <rect class="ph-sq p0" x="40" y="30" width="12" height="12" rx="2.5" fill="#9A0B10" />
-  <rect class="ph-sq p1" x="58" y="30" width="12" height="12" rx="2.5" fill="#E1141A" />
-  <rect class="ph-sq p2" x="76" y="30" width="12" height="12" rx="2.5" fill="#F08A80" />
-  <rect class="ph-sq p3" x="94" y="30" width="12" height="12" rx="2.5" fill="#F7C6BF" />
-  <text x="122" y="41" font-size="15" font-weight="700" fill="#1E0B0C">SELECTED PROJECTS</text>
-  <text x="1240" y="41" text-anchor="end" font-size="13" font-weight="400" fill="#7A5E5A">4 repositories</text>
+  <rect x="1" y="1" width="1278" height="70" rx="14" fill="#F7F3FC" stroke="#DED2EE" stroke-width="2" />
+  <rect class="ph-sq p0" x="40" y="30" width="12" height="12" rx="2.5" fill="#4C1D95" />
+  <rect class="ph-sq p1" x="58" y="30" width="12" height="12" rx="2.5" fill="#7C3AED" />
+  <rect class="ph-sq p2" x="76" y="30" width="12" height="12" rx="2.5" fill="#A678E8" />
+  <rect class="ph-sq p3" x="94" y="30" width="12" height="12" rx="2.5" fill="#D4BDF2" />
+  <text x="122" y="41" font-size="15" font-weight="700" fill="#1A0E2E">SELECTED PROJECTS</text>
+  <text x="1240" y="41" text-anchor="end" font-size="13" font-weight="400" fill="#6B5B82">4 repositories</text>
   
 </svg>

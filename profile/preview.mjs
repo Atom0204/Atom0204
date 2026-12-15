@@ -108,8 +108,8 @@ async function renderPreviewPage() {
       cursor: pointer;
     }
     .tabs button.active {
-      background: #e1141a;
-      border-color: #e1141a;
+      background: #7C3AED;
+      border-color: #7C3AED;
       color: #fff;
       font-weight: 600;
     }
@@ -149,7 +149,7 @@ async function renderPreviewPage() {
       padding: 2px 8px;
       border-radius: 4px;
       font-weight: 700;
-      background: #e1141a;
+      background: #7C3AED;
       color: #ffffff;
       font-size: 11px;
     }

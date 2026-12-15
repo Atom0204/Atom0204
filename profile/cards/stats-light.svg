@@ -90,131 +90,131 @@
   
   ]]></style>
 
-  <rect x="1" y="1" width="628" height="338" rx="14" fill="#FBF3EC" stroke="#EAD3CC" stroke-width="2" />
-  <rect x="32" y="26" width="12" height="12" rx="2.5" fill="#E1141A" />
-  <rect x="50" y="26" width="12" height="12" rx="2.5" fill="#F08A80" />
-  <text x="74" y="37" font-size="14" font-weight="700" fill="#1E0B0C">GITHUB STATS</text>
+  <rect x="1" y="1" width="628" height="338" rx="14" fill="#F7F3FC" stroke="#DED2EE" stroke-width="2" />
+  <rect x="32" y="26" width="12" height="12" rx="2.5" fill="#7C3AED" />
+  <rect x="50" y="26" width="12" height="12" rx="2.5" fill="#A678E8" />
+  <text x="74" y="37" font-size="14" font-weight="700" fill="#1A0E2E">GITHUB STATS</text>
   
       <g class="fade-in">
-        <rect x="502" y="22" width="96" height="22" rx="4" fill="#F1E2DD" stroke="#EAD3CC" stroke-width="1" />
-        <text x="550" y="37" text-anchor="middle" font-size="11" font-weight="400" fill="#7A5E5A">Sample data</text>
+        <rect x="502" y="22" width="96" height="22" rx="4" fill="#ECE4F7" stroke="#DED2EE" stroke-width="1" />
+        <text x="550" y="37" text-anchor="middle" font-size="11" font-weight="400" fill="#6B5B82">Sample data</text>
       </g>
-  <line x1="32" y1="54" x2="598" y2="54" stroke="#EAD3CC" stroke-width="1" />
-  <line x1="48" y1="278" x2="582" y2="278" stroke="#EAD3CC" stroke-width="1.5" />
+  <line x1="32" y1="54" x2="598" y2="54" stroke="#DED2EE" stroke-width="1" />
+  <line x1="48" y1="278" x2="582" y2="278" stroke="#DED2EE" stroke-width="1.5" />
   
     <g>
-      <rect class="blk b0" x="74" y="256" width="16" height="16" rx="3" fill="#F7C6BF" />
-      <rect class="blk b0" x="94" y="256" width="16" height="16" rx="3" fill="#F7C6BF" />
-      <rect class="blk b1" x="74" y="236" width="16" height="16" rx="3" fill="#F7C6BF" />
-      <rect class="blk b1" x="94" y="236" width="16" height="16" rx="3" fill="#F7C6BF" />
-      <rect class="blk b2" x="74" y="216" width="16" height="16" rx="3" fill="#F7C6BF" />
-      <rect class="blk b2" x="94" y="216" width="16" height="16" rx="3" fill="#F7C6BF" />
-      <rect class="blk b3" x="74" y="196" width="16" height="16" rx="3" fill="#F08A80" />
-      <rect class="blk b3" x="94" y="196" width="16" height="16" rx="3" fill="#F08A80" />
-      <rect class="blk b4" x="74" y="176" width="16" height="16" rx="3" fill="#F08A80" />
-      <rect class="blk b4" x="94" y="176" width="16" height="16" rx="3" fill="#F08A80" />
-      <rect class="blk b5" x="74" y="156" width="16" height="16" rx="3" fill="#E1141A" />
-      <rect class="blk b5" x="94" y="156" width="16" height="16" rx="3" fill="#E1141A" />
-      <rect class="blk b6" x="74" y="136" width="16" height="16" rx="3" fill="#E1141A" />
-      <rect class="blk b6" x="94" y="136" width="16" height="16" rx="3" fill="#E1141A" />
-      <rect class="blk b7" x="74" y="116" width="16" height="16" rx="3" fill="#9A0B10" />
-      <rect class="blk b7" x="94" y="116" width="16" height="16" rx="3" fill="#9A0B10" />
-      <rect class="blk b8" x="74" y="96" width="16" height="16" rx="3" fill="#9A0B10" />
-      <rect class="blk b8" x="94" y="96" width="16" height="16" rx="3" fill="#9A0B10" />
-      <text class="num-pop np0" x="92" y="86" text-anchor="middle" font-size="16" font-weight="700" fill="#1E0B0C">412</text>
-      <text x="92" y="304" text-anchor="middle" font-size="13" font-weight="400" fill="#7A5E5A">Commits</text>
+      <rect class="blk b0" x="74" y="256" width="16" height="16" rx="3" fill="#D4BDF2" />
+      <rect class="blk b0" x="94" y="256" width="16" height="16" rx="3" fill="#D4BDF2" />
+      <rect class="blk b1" x="74" y="236" width="16" height="16" rx="3" fill="#D4BDF2" />
+      <rect class="blk b1" x="94" y="236" width="16" height="16" rx="3" fill="#D4BDF2" />
+      <rect class="blk b2" x="74" y="216" width="16" height="16" rx="3" fill="#D4BDF2" />
+      <rect class="blk b2" x="94" y="216" width="16" height="16" rx="3" fill="#D4BDF2" />
+      <rect class="blk b3" x="74" y="196" width="16" height="16" rx="3" fill="#A678E8" />
+      <rect class="blk b3" x="94" y="196" width="16" height="16" rx="3" fill="#A678E8" />
+      <rect class="blk b4" x="74" y="176" width="16" height="16" rx="3" fill="#A678E8" />
+      <rect class="blk b4" x="94" y="176" width="16" height="16" rx="3" fill="#A678E8" />
+      <rect class="blk b5" x="74" y="156" width="16" height="16" rx="3" fill="#7C3AED" />
+      <rect class="blk b5" x="94" y="156" width="16" height="16" rx="3" fill="#7C3AED" />
+      <rect class="blk b6" x="74" y="136" width="16" height="16" rx="3" fill="#7C3AED" />
+      <rect class="blk b6" x="94" y="136" width="16" height="16" rx="3" fill="#7C3AED" />
+      <rect class="blk b7" x="74" y="116" width="16" height="16" rx="3" fill="#4C1D95" />
+      <rect class="blk b7" x="94" y="116" width="16" height="16" rx="3" fill="#4C1D95" />
+      <rect class="blk b8" x="74" y="96" width="16" height="16" rx="3" fill="#4C1D95" />
+      <rect class="blk b8" x="94" y="96" width="16" height="16" rx="3" fill="#4C1D95" />
+      <text class="num-pop np0" x="92" y="86" text-anchor="middle" font-size="16" font-weight="700" fill="#1A0E2E">412</text>
+      <text x="92" y="304" text-anchor="middle" font-size="13" font-weight="400" fill="#6B5B82">Commits</text>
     </g>
   
     <g>
-      <rect class="blk b9" x="178" y="256" width="16" height="16" rx="3" fill="#F7C6BF" />
-      <rect class="blk b9" x="198" y="256" width="16" height="16" rx="3" fill="#F7C6BF" />
-      <rect class="blk b10" x="178" y="236" width="16" height="16" rx="3" fill="#F7C6BF" />
-      <rect class="blk b10" x="198" y="236" width="16" height="16" rx="3" fill="#F7C6BF" />
-      <rect class="blk b11" x="178" y="216" width="16" height="16" rx="3" fill="#F7C6BF" />
-      <rect class="blk b11" x="198" y="216" width="16" height="16" rx="3" fill="#F7C6BF" />
-      <rect class="blk b12" x="178" y="196" width="16" height="16" rx="3" fill="#F08A80" />
-      <rect class="blk b12" x="198" y="196" width="16" height="16" rx="3" fill="#F08A80" />
-      <rect class="blk b13" x="178" y="176" width="16" height="16" rx="3" fill="#F08A80" />
-      <rect class="blk b13" x="198" y="176" width="16" height="16" rx="3" fill="#F08A80" />
-      <rect x="178" y="156" width="16" height="16" rx="3" fill="#F1E2DD" fill-opacity="0.35" />
-      <rect x="198" y="156" width="16" height="16" rx="3" fill="#F1E2DD" fill-opacity="0.35" />
-      <rect x="178" y="136" width="16" height="16" rx="3" fill="#F1E2DD" fill-opacity="0.35" />
-      <rect x="198" y="136" width="16" height="16" rx="3" fill="#F1E2DD" fill-opacity="0.35" />
-      <rect x="178" y="116" width="16" height="16" rx="3" fill="#F1E2DD" fill-opacity="0.35" />
-      <rect x="198" y="116" width="16" height="16" rx="3" fill="#F1E2DD" fill-opacity="0.35" />
-      <rect x="178" y="96" width="16" height="16" rx="3" fill="#F1E2DD" fill-opacity="0.35" />
-      <rect x="198" y="96" width="16" height="16" rx="3" fill="#F1E2DD" fill-opacity="0.35" />
-      <text class="num-pop np1" x="196" y="166" text-anchor="middle" font-size="16" font-weight="700" fill="#1E0B0C">28</text>
-      <text x="196" y="304" text-anchor="middle" font-size="13" font-weight="400" fill="#7A5E5A">PRs</text>
+      <rect class="blk b9" x="178" y="256" width="16" height="16" rx="3" fill="#D4BDF2" />
+      <rect class="blk b9" x="198" y="256" width="16" height="16" rx="3" fill="#D4BDF2" />
+      <rect class="blk b10" x="178" y="236" width="16" height="16" rx="3" fill="#D4BDF2" />
+      <rect class="blk b10" x="198" y="236" width="16" height="16" rx="3" fill="#D4BDF2" />
+      <rect class="blk b11" x="178" y="216" width="16" height="16" rx="3" fill="#D4BDF2" />
+      <rect class="blk b11" x="198" y="216" width="16" height="16" rx="3" fill="#D4BDF2" />
+      <rect class="blk b12" x="178" y="196" width="16" height="16" rx="3" fill="#A678E8" />
+      <rect class="blk b12" x="198" y="196" width="16" height="16" rx="3" fill="#A678E8" />
+      <rect class="blk b13" x="178" y="176" width="16" height="16" rx="3" fill="#A678E8" />
+      <rect class="blk b13" x="198" y="176" width="16" height="16" rx="3" fill="#A678E8" />
+      <rect x="178" y="156" width="16" height="16" rx="3" fill="#ECE4F7" fill-opacity="0.35" />
+      <rect x="198" y="156" width="16" height="16" rx="3" fill="#ECE4F7" fill-opacity="0.35" />
+      <rect x="178" y="136" width="16" height="16" rx="3" fill="#ECE4F7" fill-opacity="0.35" />
+      <rect x="198" y="136" width="16" height="16" rx="3" fill="#ECE4F7" fill-opacity="0.35" />
+      <rect x="178" y="116" width="16" height="16" rx="3" fill="#ECE4F7" fill-opacity="0.35" />
+      <rect x="198" y="116" width="16" height="16" rx="3" fill="#ECE4F7" fill-opacity="0.35" />
+      <rect x="178" y="96" width="16" height="16" rx="3" fill="#ECE4F7" fill-opacity="0.35" />
+      <rect x="198" y="96" width="16" height="16" rx="3" fill="#ECE4F7" fill-opacity="0.35" />
+      <text class="num-pop np1" x="196" y="166" text-anchor="middle" font-size="16" font-weight="700" fill="#1A0E2E">28</text>
+      <text x="196" y="304" text-anchor="middle" font-size="13" font-weight="400" fill="#6B5B82">PRs</text>
     </g>
   
     <g>
-      <rect class="blk b14" x="282" y="256" width="16" height="16" rx="3" fill="#F7C6BF" />
-      <rect class="blk b14" x="302" y="256" width="16" height="16" rx="3" fill="#F7C6BF" />
-      <rect class="blk b15" x="282" y="236" width="16" height="16" rx="3" fill="#F7C6BF" />
-      <rect class="blk b15" x="302" y="236" width="16" height="16" rx="3" fill="#F7C6BF" />
-      <rect class="blk b16" x="282" y="216" width="16" height="16" rx="3" fill="#F7C6BF" />
-      <rect class="blk b16" x="302" y="216" width="16" height="16" rx="3" fill="#F7C6BF" />
-      <rect class="blk b17" x="282" y="196" width="16" height="16" rx="3" fill="#F08A80" />
-      <rect class="blk b17" x="302" y="196" width="16" height="16" rx="3" fill="#F08A80" />
-      <rect x="282" y="176" width="16" height="16" rx="3" fill="#F1E2DD" fill-opacity="0.35" />
-      <rect x="302" y="176" width="16" height="16" rx="3" fill="#F1E2DD" fill-opacity="0.35" />
-      <rect x="282" y="156" width="16" height="16" rx="3" fill="#F1E2DD" fill-opacity="0.35" />
-      <rect x="302" y="156" width="16" height="16" rx="3" fill="#F1E2DD" fill-opacity="0.35" />
-      <rect x="282" y="136" width="16" height="16" rx="3" fill="#F1E2DD" fill-opacity="0.35" />
-      <rect x="302" y="136" width="16" height="16" rx="3" fill="#F1E2DD" fill-opacity="0.35" />
-      <rect x="282" y="116" width="16" height="16" rx="3" fill="#F1E2DD" fill-opacity="0.35" />
-      <rect x="302" y="116" width="16" height="16" rx="3" fill="#F1E2DD" fill-opacity="0.35" />
-      <rect x="282" y="96" width="16" height="16" rx="3" fill="#F1E2DD" fill-opacity="0.35" />
-      <rect x="302" y="96" width="16" height="16" rx="3" fill="#F1E2DD" fill-opacity="0.35" />
-      <text class="num-pop np2" x="300" y="186" text-anchor="middle" font-size="16" font-weight="700" fill="#1E0B0C">14</text>
-      <text x="300" y="304" text-anchor="middle" font-size="13" font-weight="400" fill="#7A5E5A">Issues</text>
+      <rect class="blk b14" x="282" y="256" width="16" height="16" rx="3" fill="#D4BDF2" />
+      <rect class="blk b14" x="302" y="256" width="16" height="16" rx="3" fill="#D4BDF2" />
+      <rect class="blk b15" x="282" y="236" width="16" height="16" rx="3" fill="#D4BDF2" />
+      <rect class="blk b15" x="302" y="236" width="16" height="16" rx="3" fill="#D4BDF2" />
+      <rect class="blk b16" x="282" y="216" width="16" height="16" rx="3" fill="#D4BDF2" />
+      <rect class="blk b16" x="302" y="216" width="16" height="16" rx="3" fill="#D4BDF2" />
+      <rect class="blk b17" x="282" y="196" width="16" height="16" rx="3" fill="#A678E8" />
+      <rect class="blk b17" x="302" y="196" width="16" height="16" rx="3" fill="#A678E8" />
+      <rect x="282" y="176" width="16" height="16" rx="3" fill="#ECE4F7" fill-opacity="0.35" />
+      <rect x="302" y="176" width="16" height="16" rx="3" fill="#ECE4F7" fill-opacity="0.35" />
+      <rect x="282" y="156" width="16" height="16" rx="3" fill="#ECE4F7" fill-opacity="0.35" />
+      <rect x="302" y="156" width="16" height="16" rx="3" fill="#ECE4F7" fill-opacity="0.35" />
+      <rect x="282" y="136" width="16" height="16" rx="3" fill="#ECE4F7" fill-opacity="0.35" />
+      <rect x="302" y="136" width="16" height="16" rx="3" fill="#ECE4F7" fill-opacity="0.35" />
+      <rect x="282" y="116" width="16" height="16" rx="3" fill="#ECE4F7" fill-opacity="0.35" />
+      <rect x="302" y="116" width="16" height="16" rx="3" fill="#ECE4F7" fill-opacity="0.35" />
+      <rect x="282" y="96" width="16" height="16" rx="3" fill="#ECE4F7" fill-opacity="0.35" />
+      <rect x="302" y="96" width="16" height="16" rx="3" fill="#ECE4F7" fill-opacity="0.35" />
+      <text class="num-pop np2" x="300" y="186" text-anchor="middle" font-size="16" font-weight="700" fill="#1A0E2E">14</text>
+      <text x="300" y="304" text-anchor="middle" font-size="13" font-weight="400" fill="#6B5B82">Issues</text>
     </g>
   
     <g>
-      <rect class="blk b18" x="386" y="256" width="16" height="16" rx="3" fill="#F7C6BF" />
-      <rect class="blk b18" x="406" y="256" width="16" height="16" rx="3" fill="#F7C6BF" />
-      <rect class="blk b19" x="386" y="236" width="16" height="16" rx="3" fill="#F7C6BF" />
-      <rect class="blk b19" x="406" y="236" width="16" height="16" rx="3" fill="#F7C6BF" />
-      <rect class="blk b20" x="386" y="216" width="16" height="16" rx="3" fill="#F7C6BF" />
-      <rect class="blk b20" x="406" y="216" width="16" height="16" rx="3" fill="#F7C6BF" />
-      <rect class="blk b21" x="386" y="196" width="16" height="16" rx="3" fill="#F08A80" />
-      <rect class="blk b21" x="406" y="196" width="16" height="16" rx="3" fill="#F08A80" />
-      <rect x="386" y="176" width="16" height="16" rx="3" fill="#F1E2DD" fill-opacity="0.35" />
-      <rect x="406" y="176" width="16" height="16" rx="3" fill="#F1E2DD" fill-opacity="0.35" />
-      <rect x="386" y="156" width="16" height="16" rx="3" fill="#F1E2DD" fill-opacity="0.35" />
-      <rect x="406" y="156" width="16" height="16" rx="3" fill="#F1E2DD" fill-opacity="0.35" />
-      <rect x="386" y="136" width="16" height="16" rx="3" fill="#F1E2DD" fill-opacity="0.35" />
-      <rect x="406" y="136" width="16" height="16" rx="3" fill="#F1E2DD" fill-opacity="0.35" />
-      <rect x="386" y="116" width="16" height="16" rx="3" fill="#F1E2DD" fill-opacity="0.35" />
-      <rect x="406" y="116" width="16" height="16" rx="3" fill="#F1E2DD" fill-opacity="0.35" />
-      <rect x="386" y="96" width="16" height="16" rx="3" fill="#F1E2DD" fill-opacity="0.35" />
-      <rect x="406" y="96" width="16" height="16" rx="3" fill="#F1E2DD" fill-opacity="0.35" />
-      <text class="num-pop np3" x="404" y="186" text-anchor="middle" font-size="16" font-weight="700" fill="#1E0B0C">19</text>
-      <text x="404" y="304" text-anchor="middle" font-size="13" font-weight="400" fill="#7A5E5A">Stars</text>
+      <rect class="blk b18" x="386" y="256" width="16" height="16" rx="3" fill="#D4BDF2" />
+      <rect class="blk b18" x="406" y="256" width="16" height="16" rx="3" fill="#D4BDF2" />
+      <rect class="blk b19" x="386" y="236" width="16" height="16" rx="3" fill="#D4BDF2" />
+      <rect class="blk b19" x="406" y="236" width="16" height="16" rx="3" fill="#D4BDF2" />
+      <rect class="blk b20" x="386" y="216" width="16" height="16" rx="3" fill="#D4BDF2" />
+      <rect class="blk b20" x="406" y="216" width="16" height="16" rx="3" fill="#D4BDF2" />
+      <rect class="blk b21" x="386" y="196" width="16" height="16" rx="3" fill="#A678E8" />
+      <rect class="blk b21" x="406" y="196" width="16" height="16" rx="3" fill="#A678E8" />
+      <rect x="386" y="176" width="16" height="16" rx="3" fill="#ECE4F7" fill-opacity="0.35" />
+      <rect x="406" y="176" width="16" height="16" rx="3" fill="#ECE4F7" fill-opacity="0.35" />
+      <rect x="386" y="156" width="16" height="16" rx="3" fill="#ECE4F7" fill-opacity="0.35" />
+      <rect x="406" y="156" width="16" height="16" rx="3" fill="#ECE4F7" fill-opacity="0.35" />
+      <rect x="386" y="136" width="16" height="16" rx="3" fill="#ECE4F7" fill-opacity="0.35" />
+      <rect x="406" y="136" width="16" height="16" rx="3" fill="#ECE4F7" fill-opacity="0.35" />
+      <rect x="386" y="116" width="16" height="16" rx="3" fill="#ECE4F7" fill-opacity="0.35" />
+      <rect x="406" y="116" width="16" height="16" rx="3" fill="#ECE4F7" fill-opacity="0.35" />
+      <rect x="386" y="96" width="16" height="16" rx="3" fill="#ECE4F7" fill-opacity="0.35" />
+      <rect x="406" y="96" width="16" height="16" rx="3" fill="#ECE4F7" fill-opacity="0.35" />
+      <text class="num-pop np3" x="404" y="186" text-anchor="middle" font-size="16" font-weight="700" fill="#1A0E2E">19</text>
+      <text x="404" y="304" text-anchor="middle" font-size="13" font-weight="400" fill="#6B5B82">Stars</text>
     </g>
   
     <g>
-      <rect class="blk b22" x="490" y="256" width="16" height="16" rx="3" fill="#F7C6BF" />
-      <rect class="blk b22" x="510" y="256" width="16" height="16" rx="3" fill="#F7C6BF" />
-      <rect class="blk b23" x="490" y="236" width="16" height="16" rx="3" fill="#F7C6BF" />
-      <rect class="blk b23" x="510" y="236" width="16" height="16" rx="3" fill="#F7C6BF" />
-      <rect class="blk b24" x="490" y="216" width="16" height="16" rx="3" fill="#F7C6BF" />
-      <rect class="blk b24" x="510" y="216" width="16" height="16" rx="3" fill="#F7C6BF" />
-      <rect class="blk b25" x="490" y="196" width="16" height="16" rx="3" fill="#F08A80" />
-      <rect class="blk b25" x="510" y="196" width="16" height="16" rx="3" fill="#F08A80" />
-      <rect class="blk b26" x="490" y="176" width="16" height="16" rx="3" fill="#F08A80" />
-      <rect class="blk b26" x="510" y="176" width="16" height="16" rx="3" fill="#F08A80" />
-      <rect x="490" y="156" width="16" height="16" rx="3" fill="#F1E2DD" fill-opacity="0.35" />
-      <rect x="510" y="156" width="16" height="16" rx="3" fill="#F1E2DD" fill-opacity="0.35" />
-      <rect x="490" y="136" width="16" height="16" rx="3" fill="#F1E2DD" fill-opacity="0.35" />
-      <rect x="510" y="136" width="16" height="16" rx="3" fill="#F1E2DD" fill-opacity="0.35" />
-      <rect x="490" y="116" width="16" height="16" rx="3" fill="#F1E2DD" fill-opacity="0.35" />
-      <rect x="510" y="116" width="16" height="16" rx="3" fill="#F1E2DD" fill-opacity="0.35" />
-      <rect x="490" y="96" width="16" height="16" rx="3" fill="#F1E2DD" fill-opacity="0.35" />
-      <rect x="510" y="96" width="16" height="16" rx="3" fill="#F1E2DD" fill-opacity="0.35" />
-      <text class="num-pop np4" x="508" y="166" text-anchor="middle" font-size="16" font-weight="700" fill="#1E0B0C">32</text>
-      <text x="508" y="304" text-anchor="middle" font-size="13" font-weight="400" fill="#7A5E5A">Repos</text>
+      <rect class="blk b22" x="490" y="256" width="16" height="16" rx="3" fill="#D4BDF2" />
+      <rect class="blk b22" x="510" y="256" width="16" height="16" rx="3" fill="#D4BDF2" />
+      <rect class="blk b23" x="490" y="236" width="16" height="16" rx="3" fill="#D4BDF2" />
+      <rect class="blk b23" x="510" y="236" width="16" height="16" rx="3" fill="#D4BDF2" />
+      <rect class="blk b24" x="490" y="216" width="16" height="16" rx="3" fill="#D4BDF2" />
+      <rect class="blk b24" x="510" y="216" width="16" height="16" rx="3" fill="#D4BDF2" />
+      <rect class="blk b25" x="490" y="196" width="16" height="16" rx="3" fill="#A678E8" />
+      <rect class="blk b25" x="510" y="196" width="16" height="16" rx="3" fill="#A678E8" />
+      <rect class="blk b26" x="490" y="176" width="16" height="16" rx="3" fill="#A678E8" />
+      <rect class="blk b26" x="510" y="176" width="16" height="16" rx="3" fill="#A678E8" />
+      <rect x="490" y="156" width="16" height="16" rx="3" fill="#ECE4F7" fill-opacity="0.35" />
+      <rect x="510" y="156" width="16" height="16" rx="3" fill="#ECE4F7" fill-opacity="0.35" />
+      <rect x="490" y="136" width="16" height="16" rx="3" fill="#ECE4F7" fill-opacity="0.35" />
+      <rect x="510" y="136" width="16" height="16" rx="3" fill="#ECE4F7" fill-opacity="0.35" />
+      <rect x="490" y="116" width="16" height="16" rx="3" fill="#ECE4F7" fill-opacity="0.35" />
+      <rect x="510" y="116" width="16" height="16" rx="3" fill="#ECE4F7" fill-opacity="0.35" />
+      <rect x="490" y="96" width="16" height="16" rx="3" fill="#ECE4F7" fill-opacity="0.35" />
+      <rect x="510" y="96" width="16" height="16" rx="3" fill="#ECE4F7" fill-opacity="0.35" />
+      <text class="num-pop np4" x="508" y="166" text-anchor="middle" font-size="16" font-weight="700" fill="#1A0E2E">32</text>
+      <text x="508" y="304" text-anchor="middle" font-size="13" font-weight="400" fill="#6B5B82">Repos</text>
     </g>
   
 </svg>

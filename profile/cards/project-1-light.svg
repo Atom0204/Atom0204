@@ -61,36 +61,36 @@
   
   ]]></style>
 
-  <rect x="1" y="1" width="628" height="208" rx="14" fill="#FBF3EC" stroke="#EAD3CC" stroke-width="2" />
-  <rect class="pj-sq psq0" x="32" y="30" width="8" height="8" rx="1.8" fill="#9A0B10" />
-  <rect class="pj-sq psq1" x="42" y="30" width="8" height="8" rx="1.8" fill="#F08A80" />
-  <rect class="pj-sq psq2" x="32" y="40" width="8" height="8" rx="1.8" fill="#F08A80" />
-  <rect class="pj-sq psq3" x="42" y="40" width="8" height="8" rx="1.8" fill="#E1141A" />
-  <text class="pj-el pj-title" x="62" y="45" font-size="18" font-weight="700" fill="#1E0B0C">fin-News</text>
-  <text class="pj-el pj-title" x="596" y="45" text-anchor="end" font-size="16" font-weight="400" fill="#E1141A">↗</text>
-  <line x1="32" y1="62" x2="598" y2="62" stroke="#EAD3CC" stroke-width="1" />
+  <rect x="1" y="1" width="628" height="208" rx="14" fill="#F7F3FC" stroke="#DED2EE" stroke-width="2" />
+  <rect class="pj-sq psq0" x="32" y="30" width="8" height="8" rx="1.8" fill="#4C1D95" />
+  <rect class="pj-sq psq1" x="42" y="30" width="8" height="8" rx="1.8" fill="#A678E8" />
+  <rect class="pj-sq psq2" x="32" y="40" width="8" height="8" rx="1.8" fill="#A678E8" />
+  <rect class="pj-sq psq3" x="42" y="40" width="8" height="8" rx="1.8" fill="#7C3AED" />
+  <text class="pj-el pj-title" x="62" y="45" font-size="18" font-weight="700" fill="#1A0E2E">fin-News</text>
+  <text class="pj-el pj-title" x="596" y="45" text-anchor="end" font-size="16" font-weight="400" fill="#7C3AED">↗</text>
+  <line x1="32" y1="62" x2="598" y2="62" stroke="#DED2EE" stroke-width="1" />
   <g class="pj-el pj-desc">
-    <text x="32" y="92" font-size="14" font-weight="400" fill="#7A5E5A">Personal financial intelligence PWA with live equity</text>
-    <text x="32" y="115" font-size="14" font-weight="400" fill="#7A5E5A">rates, AI stock analysis, and cloud-synced notes.</text>
+    <text x="32" y="92" font-size="14" font-weight="400" fill="#6B5B82">Personal financial intelligence PWA with live equity</text>
+    <text x="32" y="115" font-size="14" font-weight="400" fill="#6B5B82">rates, AI stock analysis, and cloud-synced notes.</text>
   </g>
   <g class="pj-el pj-lang">
-    <rect x="32" y="162" width="12" height="12" rx="2.5" fill="#E1141A" />
-    <text x="52" y="173" font-size="13" font-weight="400" fill="#1E0B0C">TypeScript</text>
+    <rect x="32" y="162" width="12" height="12" rx="2.5" fill="#7C3AED" />
+    <text x="52" y="173" font-size="13" font-weight="400" fill="#1A0E2E">TypeScript</text>
   </g>
   
     <g class="pj-el pj-tag">
-      <rect x="368.40000000000003" y="156" width="71.19999999999999" height="24" rx="5" fill="#F1E2DD" stroke="#EAD3CC" stroke-width="1" />
-      <text x="404" y="172" text-anchor="middle" font-size="11.5" font-weight="400" fill="#7A5E5A">Next.js</text>
+      <rect x="368.40000000000003" y="156" width="71.19999999999999" height="24" rx="5" fill="#ECE4F7" stroke="#DED2EE" stroke-width="1" />
+      <text x="404" y="172" text-anchor="middle" font-size="11.5" font-weight="400" fill="#6B5B82">Next.js</text>
     </g>
   
     <g class="pj-el pj-tag">
-      <rect x="447.6" y="156" width="63.599999999999994" height="24" rx="5" fill="#F1E2DD" stroke="#EAD3CC" stroke-width="1" />
-      <text x="479.40000000000003" y="172" text-anchor="middle" font-size="11.5" font-weight="400" fill="#7A5E5A">Gemini</text>
+      <rect x="447.6" y="156" width="63.599999999999994" height="24" rx="5" fill="#ECE4F7" stroke="#DED2EE" stroke-width="1" />
+      <text x="479.40000000000003" y="172" text-anchor="middle" font-size="11.5" font-weight="400" fill="#6B5B82">Gemini</text>
     </g>
   
     <g class="pj-el pj-tag">
-      <rect x="519.2" y="156" width="78.8" height="24" rx="5" fill="#F1E2DD" stroke="#EAD3CC" stroke-width="1" />
-      <text x="558.6" y="172" text-anchor="middle" font-size="11.5" font-weight="400" fill="#7A5E5A">Supabase</text>
+      <rect x="519.2" y="156" width="78.8" height="24" rx="5" fill="#ECE4F7" stroke="#DED2EE" stroke-width="1" />
+      <text x="558.6" y="172" text-anchor="middle" font-size="11.5" font-weight="400" fill="#6B5B82">Supabase</text>
     </g>
   
 </svg>

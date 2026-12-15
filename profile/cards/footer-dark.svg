@@ -93,84 +93,84 @@
   
   ]]></style>
 
-  <rect x="1" y="1" width="1278" height="102" rx="14" fill="#140A0B" stroke="#2E1A1C" stroke-width="2" />
+  <rect x="1" y="1" width="1278" height="102" rx="14" fill="#0F0A18" stroke="#2B1E40" stroke-width="2" />
   <g class="ft-cmd">
-    <rect x="40" y="45" width="12" height="12" rx="2.5" fill="#E1141A" />
-    <text x="64" y="56" font-size="15" font-weight="700" fill="#FBF3EC">$ git push origin main</text>
+    <rect x="40" y="45" width="12" height="12" rx="2.5" fill="#8B5CF6" />
+    <text x="64" y="56" font-size="15" font-weight="700" fill="#F7F3FC">$ git push origin main</text>
   </g>
-  <rect x="324" y="45" width="14" height="14" rx="3" fill="#24100F" fill-opacity="0.45" />
-  <rect class="ft-sq fb0" x="324" y="45" width="14" height="14" rx="3" fill="#5A0D12" />
-  <rect x="343" y="45" width="14" height="14" rx="3" fill="#24100F" fill-opacity="0.45" />
-  <rect class="ft-sq fb1" x="343" y="45" width="14" height="14" rx="3" fill="#5A0D12" />
-  <rect x="362" y="45" width="14" height="14" rx="3" fill="#24100F" fill-opacity="0.45" />
-  <rect class="ft-sq fb2" x="362" y="45" width="14" height="14" rx="3" fill="#5A0D12" />
-  <rect x="381" y="45" width="14" height="14" rx="3" fill="#24100F" fill-opacity="0.45" />
-  <rect class="ft-sq fb3" x="381" y="45" width="14" height="14" rx="3" fill="#5A0D12" />
-  <rect x="400" y="45" width="14" height="14" rx="3" fill="#24100F" fill-opacity="0.45" />
-  <rect class="ft-sq fb4" x="400" y="45" width="14" height="14" rx="3" fill="#5A0D12" />
-  <rect x="419" y="45" width="14" height="14" rx="3" fill="#24100F" fill-opacity="0.45" />
-  <rect class="ft-sq fb5" x="419" y="45" width="14" height="14" rx="3" fill="#5A0D12" />
-  <rect x="438" y="45" width="14" height="14" rx="3" fill="#24100F" fill-opacity="0.45" />
-  <rect class="ft-sq fb6" x="438" y="45" width="14" height="14" rx="3" fill="#5A0D12" />
-  <rect x="457" y="45" width="14" height="14" rx="3" fill="#24100F" fill-opacity="0.45" />
-  <rect class="ft-sq fb7" x="457" y="45" width="14" height="14" rx="3" fill="#5A0D12" />
-  <rect x="476" y="45" width="14" height="14" rx="3" fill="#24100F" fill-opacity="0.45" />
-  <rect class="ft-sq fb8" x="476" y="45" width="14" height="14" rx="3" fill="#5A0D12" />
-  <rect x="495" y="45" width="14" height="14" rx="3" fill="#24100F" fill-opacity="0.45" />
-  <rect class="ft-sq fb9" x="495" y="45" width="14" height="14" rx="3" fill="#9A1218" />
-  <rect x="514" y="45" width="14" height="14" rx="3" fill="#24100F" fill-opacity="0.45" />
-  <rect class="ft-sq fb10" x="514" y="45" width="14" height="14" rx="3" fill="#9A1218" />
-  <rect x="533" y="45" width="14" height="14" rx="3" fill="#24100F" fill-opacity="0.45" />
-  <rect class="ft-sq fb11" x="533" y="45" width="14" height="14" rx="3" fill="#9A1218" />
-  <rect x="552" y="45" width="14" height="14" rx="3" fill="#24100F" fill-opacity="0.45" />
-  <rect class="ft-sq fb12" x="552" y="45" width="14" height="14" rx="3" fill="#9A1218" />
-  <rect x="571" y="45" width="14" height="14" rx="3" fill="#24100F" fill-opacity="0.45" />
-  <rect class="ft-sq fb13" x="571" y="45" width="14" height="14" rx="3" fill="#9A1218" />
-  <rect x="590" y="45" width="14" height="14" rx="3" fill="#24100F" fill-opacity="0.45" />
-  <rect class="ft-sq fb14" x="590" y="45" width="14" height="14" rx="3" fill="#9A1218" />
-  <rect x="609" y="45" width="14" height="14" rx="3" fill="#24100F" fill-opacity="0.45" />
-  <rect class="ft-sq fb15" x="609" y="45" width="14" height="14" rx="3" fill="#9A1218" />
-  <rect x="628" y="45" width="14" height="14" rx="3" fill="#24100F" fill-opacity="0.45" />
-  <rect class="ft-sq fb16" x="628" y="45" width="14" height="14" rx="3" fill="#9A1218" />
-  <rect x="647" y="45" width="14" height="14" rx="3" fill="#24100F" fill-opacity="0.45" />
-  <rect class="ft-sq fb17" x="647" y="45" width="14" height="14" rx="3" fill="#9A1218" />
-  <rect x="666" y="45" width="14" height="14" rx="3" fill="#24100F" fill-opacity="0.45" />
-  <rect class="ft-sq fb18" x="666" y="45" width="14" height="14" rx="3" fill="#9A1218" />
-  <rect x="685" y="45" width="14" height="14" rx="3" fill="#24100F" fill-opacity="0.45" />
-  <rect class="ft-sq fb19" x="685" y="45" width="14" height="14" rx="3" fill="#E1141A" />
-  <rect x="704" y="45" width="14" height="14" rx="3" fill="#24100F" fill-opacity="0.45" />
-  <rect class="ft-sq fb20" x="704" y="45" width="14" height="14" rx="3" fill="#E1141A" />
-  <rect x="723" y="45" width="14" height="14" rx="3" fill="#24100F" fill-opacity="0.45" />
-  <rect class="ft-sq fb21" x="723" y="45" width="14" height="14" rx="3" fill="#E1141A" />
-  <rect x="742" y="45" width="14" height="14" rx="3" fill="#24100F" fill-opacity="0.45" />
-  <rect class="ft-sq fb22" x="742" y="45" width="14" height="14" rx="3" fill="#E1141A" />
-  <rect x="761" y="45" width="14" height="14" rx="3" fill="#24100F" fill-opacity="0.45" />
-  <rect class="ft-sq fb23" x="761" y="45" width="14" height="14" rx="3" fill="#E1141A" />
-  <rect x="780" y="45" width="14" height="14" rx="3" fill="#24100F" fill-opacity="0.45" />
-  <rect class="ft-sq fb24" x="780" y="45" width="14" height="14" rx="3" fill="#E1141A" />
-  <rect x="799" y="45" width="14" height="14" rx="3" fill="#24100F" fill-opacity="0.45" />
-  <rect class="ft-sq fb25" x="799" y="45" width="14" height="14" rx="3" fill="#E1141A" />
-  <rect x="818" y="45" width="14" height="14" rx="3" fill="#24100F" fill-opacity="0.45" />
-  <rect class="ft-sq fb26" x="818" y="45" width="14" height="14" rx="3" fill="#E1141A" />
-  <rect x="837" y="45" width="14" height="14" rx="3" fill="#24100F" fill-opacity="0.45" />
-  <rect class="ft-sq fb27" x="837" y="45" width="14" height="14" rx="3" fill="#E1141A" />
-  <rect x="856" y="45" width="14" height="14" rx="3" fill="#24100F" fill-opacity="0.45" />
-  <rect class="ft-sq fb28" x="856" y="45" width="14" height="14" rx="3" fill="#E1141A" />
-  <rect x="875" y="45" width="14" height="14" rx="3" fill="#24100F" fill-opacity="0.45" />
-  <rect class="ft-sq fb29" x="875" y="45" width="14" height="14" rx="3" fill="#FF5A5E" />
-  <rect x="894" y="45" width="14" height="14" rx="3" fill="#24100F" fill-opacity="0.45" />
-  <rect class="ft-sq fb30" x="894" y="45" width="14" height="14" rx="3" fill="#FF5A5E" />
-  <rect x="913" y="45" width="14" height="14" rx="3" fill="#24100F" fill-opacity="0.45" />
-  <rect class="ft-sq fb31" x="913" y="45" width="14" height="14" rx="3" fill="#FF5A5E" />
-  <rect x="932" y="45" width="14" height="14" rx="3" fill="#24100F" fill-opacity="0.45" />
-  <rect class="ft-sq fb32" x="932" y="45" width="14" height="14" rx="3" fill="#FF5A5E" />
-  <rect x="951" y="45" width="14" height="14" rx="3" fill="#24100F" fill-opacity="0.45" />
-  <rect class="ft-sq fb33" x="951" y="45" width="14" height="14" rx="3" fill="#FF5A5E" />
-  <rect x="970" y="45" width="14" height="14" rx="3" fill="#24100F" fill-opacity="0.45" />
-  <rect class="ft-sq fb34" x="970" y="45" width="14" height="14" rx="3" fill="#FF5A5E" />
+  <rect x="324" y="45" width="14" height="14" rx="3" fill="#1D132B" fill-opacity="0.45" />
+  <rect class="ft-sq fb0" x="324" y="45" width="14" height="14" rx="3" fill="#3E1D6B" />
+  <rect x="343" y="45" width="14" height="14" rx="3" fill="#1D132B" fill-opacity="0.45" />
+  <rect class="ft-sq fb1" x="343" y="45" width="14" height="14" rx="3" fill="#3E1D6B" />
+  <rect x="362" y="45" width="14" height="14" rx="3" fill="#1D132B" fill-opacity="0.45" />
+  <rect class="ft-sq fb2" x="362" y="45" width="14" height="14" rx="3" fill="#3E1D6B" />
+  <rect x="381" y="45" width="14" height="14" rx="3" fill="#1D132B" fill-opacity="0.45" />
+  <rect class="ft-sq fb3" x="381" y="45" width="14" height="14" rx="3" fill="#3E1D6B" />
+  <rect x="400" y="45" width="14" height="14" rx="3" fill="#1D132B" fill-opacity="0.45" />
+  <rect class="ft-sq fb4" x="400" y="45" width="14" height="14" rx="3" fill="#3E1D6B" />
+  <rect x="419" y="45" width="14" height="14" rx="3" fill="#1D132B" fill-opacity="0.45" />
+  <rect class="ft-sq fb5" x="419" y="45" width="14" height="14" rx="3" fill="#3E1D6B" />
+  <rect x="438" y="45" width="14" height="14" rx="3" fill="#1D132B" fill-opacity="0.45" />
+  <rect class="ft-sq fb6" x="438" y="45" width="14" height="14" rx="3" fill="#3E1D6B" />
+  <rect x="457" y="45" width="14" height="14" rx="3" fill="#1D132B" fill-opacity="0.45" />
+  <rect class="ft-sq fb7" x="457" y="45" width="14" height="14" rx="3" fill="#3E1D6B" />
+  <rect x="476" y="45" width="14" height="14" rx="3" fill="#1D132B" fill-opacity="0.45" />
+  <rect class="ft-sq fb8" x="476" y="45" width="14" height="14" rx="3" fill="#3E1D6B" />
+  <rect x="495" y="45" width="14" height="14" rx="3" fill="#1D132B" fill-opacity="0.45" />
+  <rect class="ft-sq fb9" x="495" y="45" width="14" height="14" rx="3" fill="#6D28D9" />
+  <rect x="514" y="45" width="14" height="14" rx="3" fill="#1D132B" fill-opacity="0.45" />
+  <rect class="ft-sq fb10" x="514" y="45" width="14" height="14" rx="3" fill="#6D28D9" />
+  <rect x="533" y="45" width="14" height="14" rx="3" fill="#1D132B" fill-opacity="0.45" />
+  <rect class="ft-sq fb11" x="533" y="45" width="14" height="14" rx="3" fill="#6D28D9" />
+  <rect x="552" y="45" width="14" height="14" rx="3" fill="#1D132B" fill-opacity="0.45" />
+  <rect class="ft-sq fb12" x="552" y="45" width="14" height="14" rx="3" fill="#6D28D9" />
+  <rect x="571" y="45" width="14" height="14" rx="3" fill="#1D132B" fill-opacity="0.45" />
+  <rect class="ft-sq fb13" x="571" y="45" width="14" height="14" rx="3" fill="#6D28D9" />
+  <rect x="590" y="45" width="14" height="14" rx="3" fill="#1D132B" fill-opacity="0.45" />
+  <rect class="ft-sq fb14" x="590" y="45" width="14" height="14" rx="3" fill="#6D28D9" />
+  <rect x="609" y="45" width="14" height="14" rx="3" fill="#1D132B" fill-opacity="0.45" />
+  <rect class="ft-sq fb15" x="609" y="45" width="14" height="14" rx="3" fill="#6D28D9" />
+  <rect x="628" y="45" width="14" height="14" rx="3" fill="#1D132B" fill-opacity="0.45" />
+  <rect class="ft-sq fb16" x="628" y="45" width="14" height="14" rx="3" fill="#6D28D9" />
+  <rect x="647" y="45" width="14" height="14" rx="3" fill="#1D132B" fill-opacity="0.45" />
+  <rect class="ft-sq fb17" x="647" y="45" width="14" height="14" rx="3" fill="#6D28D9" />
+  <rect x="666" y="45" width="14" height="14" rx="3" fill="#1D132B" fill-opacity="0.45" />
+  <rect class="ft-sq fb18" x="666" y="45" width="14" height="14" rx="3" fill="#6D28D9" />
+  <rect x="685" y="45" width="14" height="14" rx="3" fill="#1D132B" fill-opacity="0.45" />
+  <rect class="ft-sq fb19" x="685" y="45" width="14" height="14" rx="3" fill="#8B5CF6" />
+  <rect x="704" y="45" width="14" height="14" rx="3" fill="#1D132B" fill-opacity="0.45" />
+  <rect class="ft-sq fb20" x="704" y="45" width="14" height="14" rx="3" fill="#8B5CF6" />
+  <rect x="723" y="45" width="14" height="14" rx="3" fill="#1D132B" fill-opacity="0.45" />
+  <rect class="ft-sq fb21" x="723" y="45" width="14" height="14" rx="3" fill="#8B5CF6" />
+  <rect x="742" y="45" width="14" height="14" rx="3" fill="#1D132B" fill-opacity="0.45" />
+  <rect class="ft-sq fb22" x="742" y="45" width="14" height="14" rx="3" fill="#8B5CF6" />
+  <rect x="761" y="45" width="14" height="14" rx="3" fill="#1D132B" fill-opacity="0.45" />
+  <rect class="ft-sq fb23" x="761" y="45" width="14" height="14" rx="3" fill="#8B5CF6" />
+  <rect x="780" y="45" width="14" height="14" rx="3" fill="#1D132B" fill-opacity="0.45" />
+  <rect class="ft-sq fb24" x="780" y="45" width="14" height="14" rx="3" fill="#8B5CF6" />
+  <rect x="799" y="45" width="14" height="14" rx="3" fill="#1D132B" fill-opacity="0.45" />
+  <rect class="ft-sq fb25" x="799" y="45" width="14" height="14" rx="3" fill="#8B5CF6" />
+  <rect x="818" y="45" width="14" height="14" rx="3" fill="#1D132B" fill-opacity="0.45" />
+  <rect class="ft-sq fb26" x="818" y="45" width="14" height="14" rx="3" fill="#8B5CF6" />
+  <rect x="837" y="45" width="14" height="14" rx="3" fill="#1D132B" fill-opacity="0.45" />
+  <rect class="ft-sq fb27" x="837" y="45" width="14" height="14" rx="3" fill="#8B5CF6" />
+  <rect x="856" y="45" width="14" height="14" rx="3" fill="#1D132B" fill-opacity="0.45" />
+  <rect class="ft-sq fb28" x="856" y="45" width="14" height="14" rx="3" fill="#8B5CF6" />
+  <rect x="875" y="45" width="14" height="14" rx="3" fill="#1D132B" fill-opacity="0.45" />
+  <rect class="ft-sq fb29" x="875" y="45" width="14" height="14" rx="3" fill="#C084FC" />
+  <rect x="894" y="45" width="14" height="14" rx="3" fill="#1D132B" fill-opacity="0.45" />
+  <rect class="ft-sq fb30" x="894" y="45" width="14" height="14" rx="3" fill="#C084FC" />
+  <rect x="913" y="45" width="14" height="14" rx="3" fill="#1D132B" fill-opacity="0.45" />
+  <rect class="ft-sq fb31" x="913" y="45" width="14" height="14" rx="3" fill="#C084FC" />
+  <rect x="932" y="45" width="14" height="14" rx="3" fill="#1D132B" fill-opacity="0.45" />
+  <rect class="ft-sq fb32" x="932" y="45" width="14" height="14" rx="3" fill="#C084FC" />
+  <rect x="951" y="45" width="14" height="14" rx="3" fill="#1D132B" fill-opacity="0.45" />
+  <rect class="ft-sq fb33" x="951" y="45" width="14" height="14" rx="3" fill="#C084FC" />
+  <rect x="970" y="45" width="14" height="14" rx="3" fill="#1D132B" fill-opacity="0.45" />
+  <rect class="ft-sq fb34" x="970" y="45" width="14" height="14" rx="3" fill="#C084FC" />
   <g class="ft-done">
-    <rect x="1024" y="38" width="216" height="28" rx="6" fill="#24100F" stroke="#E1141A" stroke-width="1" />
-    <text x="1132" y="57" text-anchor="middle" font-size="13" font-weight="700" fill="#FF5A5E">Everything up-to-date</text>
+    <rect x="1024" y="38" width="216" height="28" rx="6" fill="#1D132B" stroke="#8B5CF6" stroke-width="1" />
+    <text x="1132" y="57" text-anchor="middle" font-size="13" font-weight="700" fill="#C084FC">Everything up-to-date</text>
   </g>
   
 </svg>

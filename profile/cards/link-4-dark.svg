@@ -55,18 +55,18 @@
   
   ]]></style>
 
-  <rect x="1" y="1" width="298" height="86" rx="14" fill="#140A0B" stroke="#2E1A1C" stroke-width="2" />
+  <rect x="1" y="1" width="298" height="86" rx="14" fill="#0F0A18" stroke="#2B1E40" stroke-width="2" />
   <g class="lk-tile">
-    <rect x="18" y="18" width="48" height="48" rx="9" fill="#24100F" stroke="#2E1A1C" stroke-width="1.5" />
+    <rect x="18" y="18" width="48" height="48" rx="9" fill="#1D132B" stroke="#2B1E40" stroke-width="1.5" />
     <g transform="translate(28, 28) scale(1.1667)">
-    <g fill="none" stroke="#FF5A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <g fill="none" stroke="#C084FC" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
       <rect x="2.5" y="4.5" width="19" height="15" rx="2.5" />
       <polyline points="3.5,6 12,13 20.5,6" />
     </g></g>
   </g>
   <g class="lk-txt">
-    <text x="80" y="40" font-size="15" font-weight="700" fill="#FBF3EC">Email</text>
-    <text x="80" y="61" font-size="12" font-weight="400" fill="#A98F8B">shivamkashyap0204</text>
+    <text x="80" y="40" font-size="15" font-weight="700" fill="#F7F3FC">Email</text>
+    <text x="80" y="61" font-size="12" font-weight="400" fill="#A696BF">shivamkashyap0204</text>
   </g>
   
 </svg>

@@ -52,10 +52,10 @@
       100% { opacity: 0; transform: scale(0.35); }
     }
     @keyframes streakGlow {
-      0% { opacity: 0; transform: scale(0.4); fill: #9A1218; stroke-opacity: 0; }
-      3% { opacity: 1; transform: scale(1.28); fill: #FF5A5E; stroke-opacity: 1; }
-      7% { opacity: 1; transform: scale(1); fill: #FF5A5E; stroke-opacity: 0.9; }
-      84% { opacity: 1; transform: scale(1); fill: #FF5A5E; stroke-opacity: 0.9; }
+      0% { opacity: 0; transform: scale(0.4); fill: #6D28D9; stroke-opacity: 0; }
+      3% { opacity: 1; transform: scale(1.28); fill: #C084FC; stroke-opacity: 1; }
+      7% { opacity: 1; transform: scale(1); fill: #C084FC; stroke-opacity: 0.9; }
+      84% { opacity: 1; transform: scale(1); fill: #C084FC; stroke-opacity: 0.9; }
       91% { opacity: 0; transform: scale(0.4); stroke-opacity: 0; }
       100% { opacity: 0; transform: scale(0.4); stroke-opacity: 0; }
     }
@@ -142,423 +142,423 @@
   
   ]]></style>
 
-  <rect x="1" y="1" width="1278" height="262" rx="14" fill="#140A0B" stroke="#2E1A1C" stroke-width="2" />
-  <rect x="40" y="26" width="12" height="12" rx="2.5" fill="#FF5A5E" />
-  <rect x="58" y="26" width="12" height="12" rx="2.5" fill="#E1141A" />
-  <rect x="76" y="26" width="12" height="12" rx="2.5" fill="#5A0D12" />
-  <text x="102" y="37" font-size="14" font-weight="700" fill="#FBF3EC">CONTRIBUTION STREAK</text>
+  <rect x="1" y="1" width="1278" height="262" rx="14" fill="#0F0A18" stroke="#2B1E40" stroke-width="2" />
+  <rect x="40" y="26" width="12" height="12" rx="2.5" fill="#C084FC" />
+  <rect x="58" y="26" width="12" height="12" rx="2.5" fill="#8B5CF6" />
+  <rect x="76" y="26" width="12" height="12" rx="2.5" fill="#3E1D6B" />
+  <text x="102" y="37" font-size="14" font-weight="700" fill="#F7F3FC">CONTRIBUTION STREAK</text>
   
       <g class="fade-in">
-        <rect x="1144" y="22" width="96" height="22" rx="4" fill="#24100F" stroke="#2E1A1C" stroke-width="1" />
-        <text x="1192" y="37" text-anchor="middle" font-size="11" font-weight="400" fill="#A98F8B">Sample data</text>
+        <rect x="1144" y="22" width="96" height="22" rx="4" fill="#1D132B" stroke="#2B1E40" stroke-width="1" />
+        <text x="1192" y="37" text-anchor="middle" font-size="11" font-weight="400" fill="#A696BF">Sample data</text>
       </g>
-  <line x1="40" y1="54" x2="1240" y2="54" stroke="#2E1A1C" stroke-width="1" />
-  <text x="40" y="82" font-size="11" font-weight="400" fill="#A98F8B">Dec</text>
-  <text x="104" y="82" font-size="11" font-weight="400" fill="#A98F8B">Jan</text>
-  <text x="168" y="82" font-size="11" font-weight="400" fill="#A98F8B">Feb</text>
-  <text x="232" y="82" font-size="11" font-weight="400" fill="#A98F8B">Mar</text>
-  <text x="312" y="82" font-size="11" font-weight="400" fill="#A98F8B">Apr</text>
-  <text x="376" y="82" font-size="11" font-weight="400" fill="#A98F8B">May</text>
-  <text x="456" y="82" font-size="11" font-weight="400" fill="#A98F8B">Jun</text>
-  <text x="520" y="82" font-size="11" font-weight="400" fill="#A98F8B">Jul</text>
-  <text x="584" y="82" font-size="11" font-weight="400" fill="#A98F8B">Aug</text>
-  <text x="664" y="82" font-size="11" font-weight="400" fill="#A98F8B">Sep</text>
-  <text x="728" y="82" font-size="11" font-weight="400" fill="#A98F8B">Oct</text>
-  <text x="792" y="82" font-size="11" font-weight="400" fill="#A98F8B">Nov</text>
-  <rect class="cal-sq wk0" x="40" y="92" width="13" height="13" rx="2.5" fill="#24100F" />
-  <rect class="cal-sq wk0" x="40" y="108" width="13" height="13" rx="2.5" fill="#5A0D12" />
-  <rect class="cal-sq wk0" x="40" y="124" width="13" height="13" rx="2.5" fill="#24100F" />
-  <rect class="cal-sq wk0" x="40" y="140" width="13" height="13" rx="2.5" fill="#9A1218" />
-  <rect class="cal-sq wk0" x="40" y="156" width="13" height="13" rx="2.5" fill="#5A0D12" />
-  <rect class="cal-sq wk0" x="40" y="172" width="13" height="13" rx="2.5" fill="#24100F" />
-  <rect class="cal-sq wk0" x="40" y="188" width="13" height="13" rx="2.5" fill="#9A1218" />
-  <rect class="cal-sq wk1" x="56" y="92" width="13" height="13" rx="2.5" fill="#24100F" />
-  <rect class="cal-sq wk1" x="56" y="108" width="13" height="13" rx="2.5" fill="#24100F" />
-  <rect class="cal-sq wk1" x="56" y="124" width="13" height="13" rx="2.5" fill="#5A0D12" />
-  <rect class="cal-sq wk1" x="56" y="140" width="13" height="13" rx="2.5" fill="#24100F" />
-  <rect class="cal-sq wk1" x="56" y="156" width="13" height="13" rx="2.5" fill="#FF5A5E" />
-  <rect class="cal-sq wk1" x="56" y="172" width="13" height="13" rx="2.5" fill="#5A0D12" />
-  <rect class="cal-sq wk1" x="56" y="188" width="13" height="13" rx="2.5" fill="#24100F" />
-  <rect class="cal-sq wk2" x="72" y="92" width="13" height="13" rx="2.5" fill="#9A1218" />
-  <rect class="cal-sq wk2" x="72" y="108" width="13" height="13" rx="2.5" fill="#5A0D12" />
-  <rect class="cal-sq wk2" x="72" y="124" width="13" height="13" rx="2.5" fill="#24100F" />
-  <rect class="cal-sq wk2" x="72" y="140" width="13" height="13" rx="2.5" fill="#9A1218" />
-  <rect class="cal-sq wk2" x="72" y="156" width="13" height="13" rx="2.5" fill="#24100F" />
-  <rect class="cal-sq wk2" x="72" y="172" width="13" height="13" rx="2.5" fill="#24100F" />
-  <rect class="cal-sq wk2" x="72" y="188" width="13" height="13" rx="2.5" fill="#5A0D12" />
-  <rect class="cal-sq wk3" x="88" y="92" width="13" height="13" rx="2.5" fill="#24100F" />
-  <rect class="cal-sq wk3" x="88" y="108" width="13" height="13" rx="2.5" fill="#FF5A5E" />
-  <rect class="cal-sq wk3" x="88" y="124" width="13" height="13" rx="2.5" fill="#5A0D12" />
-  <rect class="cal-sq wk3" x="88" y="140" width="13" height="13" rx="2.5" fill="#24100F" />
-  <rect class="cal-sq wk3" x="88" y="156" width="13" height="13" rx="2.5" fill="#9A1218" />
-  <rect class="cal-sq wk3" x="88" y="172" width="13" height="13" rx="2.5" fill="#5A0D12" />
-  <rect class="cal-sq wk3" x="88" y="188" width="13" height="13" rx="2.5" fill="#24100F" />
-  <rect class="cal-sq wk4" x="104" y="92" width="13" height="13" rx="2.5" fill="#9A1218" />
-  <rect class="cal-sq wk4" x="104" y="108" width="13" height="13" rx="2.5" fill="#24100F" />
-  <rect class="cal-sq wk4" x="104" y="124" width="13" height="13" rx="2.5" fill="#24100F" />
-  <rect class="cal-sq wk4" x="104" y="140" width="13" height="13" rx="2.5" fill="#5A0D12" />
-  <rect class="cal-sq wk4" x="104" y="156" width="13" height="13" rx="2.5" fill="#24100F" />
-  <rect class="cal-sq wk4" x="104" y="172" width="13" height="13" rx="2.5" fill="#FF5A5E" />
-  <rect class="cal-sq wk4" x="104" y="188" width="13" height="13" rx="2.5" fill="#5A0D12" />
-  <rect class="cal-sq wk5" x="120" y="92" width="13" height="13" rx="2.5" fill="#24100F" />
-  <rect class="cal-sq wk5" x="120" y="108" width="13" height="13" rx="2.5" fill="#9A1218" />
-  <rect class="cal-sq wk5" x="120" y="124" width="13" height="13" rx="2.5" fill="#5A0D12" />
-  <rect class="cal-sq wk5" x="120" y="140" width="13" height="13" rx="2.5" fill="#24100F" />
-  <rect class="cal-sq wk5" x="120" y="156" width="13" height="13" rx="2.5" fill="#9A1218" />
-  <rect class="cal-sq wk5" x="120" y="172" width="13" height="13" rx="2.5" fill="#24100F" />
-  <rect class="cal-sq wk5" x="120" y="188" width="13" height="13" rx="2.5" fill="#24100F" />
-  <rect class="cal-sq wk6" x="136" y="92" width="13" height="13" rx="2.5" fill="#5A0D12" />
-  <rect class="cal-sq wk6" x="136" y="108" width="13" height="13" rx="2.5" fill="#24100F" />
-  <rect class="cal-sq wk6" x="136" y="124" width="13" height="13" rx="2.5" fill="#FF5A5E" />
-  <rect class="cal-sq wk6" x="136" y="140" width="13" height="13" rx="2.5" fill="#5A0D12" />
-  <rect class="cal-sq wk6" x="136" y="156" width="13" height="13" rx="2.5" fill="#24100F" />
-  <rect class="cal-sq wk6" x="136" y="172" width="13" height="13" rx="2.5" fill="#9A1218" />
-  <rect class="cal-sq wk6" x="136" y="188" width="13" height="13" rx="2.5" fill="#24100F" />
-  <rect class="cal-sq wk7" x="152" y="92" width="13" height="13" rx="2.5" fill="#24100F" />
-  <rect class="cal-sq wk7" x="152" y="108" width="13" height="13" rx="2.5" fill="#5A0D12" />
-  <rect class="cal-sq wk7" x="152" y="124" width="13" height="13" rx="2.5" fill="#24100F" />
-  <rect class="cal-sq wk7" x="152" y="140" width="13" height="13" rx="2.5" fill="#24100F" />
-  <rect class="cal-sq wk7" x="152" y="156" width="13" height="13" rx="2.5" fill="#5A0D12" />
-  <rect class="cal-sq wk7" x="152" y="172" width="13" height="13" rx="2.5" fill="#24100F" />
-  <rect class="cal-sq wk7" x="152" y="188" width="13" height="13" rx="2.5" fill="#9A1218" />
-  <rect class="cal-sq wk8" x="168" y="92" width="13" height="13" rx="2.5" fill="#5A0D12" />
-  <rect class="cal-sq wk8" x="168" y="108" width="13" height="13" rx="2.5" fill="#24100F" />
-  <rect class="cal-sq wk8" x="168" y="124" width="13" height="13" rx="2.5" fill="#9A1218" />
-  <rect class="cal-sq wk8" x="168" y="140" width="13" height="13" rx="2.5" fill="#24100F" />
-  <rect class="cal-sq wk8" x="168" y="156" width="13" height="13" rx="2.5" fill="#24100F" />
-  <rect class="cal-sq wk8" x="168" y="172" width="13" height="13" rx="2.5" fill="#5A0D12" />
-  <rect class="cal-sq wk8" x="168" y="188" width="13" height="13" rx="2.5" fill="#24100F" />
-  <rect class="cal-sq wk9" x="184" y="92" width="13" height="13" rx="2.5" fill="#FF5A5E" />
-  <rect class="cal-sq wk9" x="184" y="108" width="13" height="13" rx="2.5" fill="#5A0D12" />
-  <rect class="cal-sq wk9" x="184" y="124" width="13" height="13" rx="2.5" fill="#24100F" />
-  <rect class="cal-sq wk9" x="184" y="140" width="13" height="13" rx="2.5" fill="#9A1218" />
-  <rect class="cal-sq wk9" x="184" y="156" width="13" height="13" rx="2.5" fill="#5A0D12" />
-  <rect class="cal-sq wk9" x="184" y="172" width="13" height="13" rx="2.5" fill="#24100F" />
-  <rect class="cal-sq wk9" x="184" y="188" width="13" height="13" rx="2.5" fill="#9A1218" />
-  <rect class="cal-sq wk10" x="200" y="92" width="13" height="13" rx="2.5" fill="#24100F" />
-  <rect class="cal-sq wk10" x="200" y="108" width="13" height="13" rx="2.5" fill="#24100F" />
-  <rect class="cal-sq wk10" x="200" y="124" width="13" height="13" rx="2.5" fill="#5A0D12" />
-  <rect class="cal-sq wk10" x="200" y="140" width="13" height="13" rx="2.5" fill="#24100F" />
-  <rect class="cal-sq wk10" x="200" y="156" width="13" height="13" rx="2.5" fill="#FF5A5E" />
-  <rect class="cal-sq wk10" x="200" y="172" width="13" height="13" rx="2.5" fill="#5A0D12" />
-  <rect class="cal-sq wk10" x="200" y="188" width="13" height="13" rx="2.5" fill="#24100F" />
-  <rect class="cal-sq wk11" x="216" y="92" width="13" height="13" rx="2.5" fill="#9A1218" />
-  <rect class="cal-sq wk11" x="216" y="108" width="13" height="13" rx="2.5" fill="#5A0D12" />
-  <rect class="cal-sq wk11" x="216" y="124" width="13" height="13" rx="2.5" fill="#24100F" />
-  <rect class="cal-sq wk11" x="216" y="140" width="13" height="13" rx="2.5" fill="#9A1218" />
-  <rect class="cal-sq wk11" x="216" y="156" width="13" height="13" rx="2.5" fill="#24100F" />
-  <rect class="cal-sq wk11" x="216" y="172" width="13" height="13" rx="2.5" fill="#24100F" />
-  <rect class="cal-sq wk11" x="216" y="188" width="13" height="13" rx="2.5" fill="#5A0D12" />
-  <rect class="cal-sq wk12" x="232" y="92" width="13" height="13" rx="2.5" fill="#24100F" />
-  <rect class="cal-sq wk12" x="232" y="108" width="13" height="13" rx="2.5" fill="#FF5A5E" />
-  <rect class="cal-sq wk12" x="232" y="124" width="13" height="13" rx="2.5" fill="#5A0D12" />
-  <rect class="cal-sq wk12" x="232" y="140" width="13" height="13" rx="2.5" fill="#24100F" />
-  <rect class="cal-sq wk12" x="232" y="156" width="13" height="13" rx="2.5" fill="#9A1218" />
-  <rect class="cal-sq wk12" x="232" y="172" width="13" height="13" rx="2.5" fill="#5A0D12" />
-  <rect class="cal-sq wk12" x="232" y="188" width="13" height="13" rx="2.5" fill="#24100F" />
-  <rect class="cal-sq wk13" x="248" y="92" width="13" height="13" rx="2.5" fill="#9A1218" />
-  <rect class="cal-sq wk13" x="248" y="108" width="13" height="13" rx="2.5" fill="#24100F" />
-  <rect class="cal-sq wk13" x="248" y="124" width="13" height="13" rx="2.5" fill="#24100F" />
-  <rect class="cal-sq wk13" x="248" y="140" width="13" height="13" rx="2.5" fill="#5A0D12" />
-  <rect class="cal-sq wk13" x="248" y="156" width="13" height="13" rx="2.5" fill="#24100F" />
-  <rect class="cal-sq wk13" x="248" y="172" width="13" height="13" rx="2.5" fill="#FF5A5E" />
-  <rect class="cal-sq wk13" x="248" y="188" width="13" height="13" rx="2.5" fill="#5A0D12" />
-  <rect class="cal-sq wk14" x="264" y="92" width="13" height="13" rx="2.5" fill="#24100F" />
-  <rect class="cal-sq wk14" x="264" y="108" width="13" height="13" rx="2.5" fill="#9A1218" />
-  <rect class="cal-sq wk14" x="264" y="124" width="13" height="13" rx="2.5" fill="#24100F" />
-  <rect class="cal-sq wk14" x="264" y="140" width="13" height="13" rx="2.5" fill="#24100F" />
-  <rect class="cal-sq wk14" x="264" y="156" width="13" height="13" rx="2.5" fill="#9A1218" />
-  <rect class="cal-sq wk14" x="264" y="172" width="13" height="13" rx="2.5" fill="#24100F" />
-  <rect class="cal-sq wk14" x="264" y="188" width="13" height="13" rx="2.5" fill="#24100F" />
-  <rect class="cal-sq wk15" x="280" y="92" width="13" height="13" rx="2.5" fill="#5A0D12" />
-  <rect class="cal-sq wk15" x="280" y="108" width="13" height="13" rx="2.5" fill="#24100F" />
-  <rect class="cal-sq wk15" x="280" y="124" width="13" height="13" rx="2.5" fill="#FF5A5E" />
-  <rect class="cal-sq wk15" x="280" y="140" width="13" height="13" rx="2.5" fill="#5A0D12" />
-  <rect class="cal-sq wk15" x="280" y="156" width="13" height="13" rx="2.5" fill="#24100F" />
-  <rect class="cal-sq wk15" x="280" y="172" width="13" height="13" rx="2.5" fill="#9A1218" />
-  <rect class="cal-sq wk15" x="280" y="188" width="13" height="13" rx="2.5" fill="#24100F" />
-  <rect class="cal-sq wk16" x="296" y="92" width="13" height="13" rx="2.5" fill="#24100F" />
-  <rect class="cal-sq wk16" x="296" y="108" width="13" height="13" rx="2.5" fill="#5A0D12" />
-  <rect class="cal-sq wk16" x="296" y="124" width="13" height="13" rx="2.5" fill="#24100F" />
-  <rect class="cal-sq wk16" x="296" y="140" width="13" height="13" rx="2.5" fill="#FF5A5E" />
-  <rect class="cal-sq wk16" x="296" y="156" width="13" height="13" rx="2.5" fill="#5A0D12" />
-  <rect class="cal-sq wk16" x="296" y="172" width="13" height="13" rx="2.5" fill="#24100F" />
-  <rect class="cal-sq wk16" x="296" y="188" width="13" height="13" rx="2.5" fill="#9A1218" />
-  <rect class="cal-sq wk17" x="312" y="92" width="13" height="13" rx="2.5" fill="#5A0D12" />
-  <rect class="cal-sq wk17" x="312" y="108" width="13" height="13" rx="2.5" fill="#24100F" />
-  <rect class="cal-sq wk17" x="312" y="124" width="13" height="13" rx="2.5" fill="#9A1218" />
-  <rect class="cal-sq wk17" x="312" y="140" width="13" height="13" rx="2.5" fill="#24100F" />
-  <rect class="cal-sq wk17" x="312" y="156" width="13" height="13" rx="2.5" fill="#24100F" />
-  <rect class="cal-sq wk17" x="312" y="172" width="13" height="13" rx="2.5" fill="#5A0D12" />
-  <rect class="cal-sq wk17" x="312" y="188" width="13" height="13" rx="2.5" fill="#24100F" />
-  <rect class="cal-sq wk18" x="328" y="92" width="13" height="13" rx="2.5" fill="#FF5A5E" />
-  <rect class="cal-sq wk18" x="328" y="108" width="13" height="13" rx="2.5" fill="#5A0D12" />
-  <rect class="cal-sq wk18" x="328" y="124" width="13" height="13" rx="2.5" fill="#24100F" />
-  <rect class="cal-sq wk18" x="328" y="140" width="13" height="13" rx="2.5" fill="#9A1218" />
-  <rect class="cal-sq wk18" x="328" y="156" width="13" height="13" rx="2.5" fill="#5A0D12" />
-  <rect class="cal-sq wk18" x="328" y="172" width="13" height="13" rx="2.5" fill="#24100F" />
-  <rect class="cal-sq wk18" x="328" y="188" width="13" height="13" rx="2.5" fill="#9A1218" />
-  <rect class="cal-sq wk19" x="344" y="92" width="13" height="13" rx="2.5" fill="#24100F" />
-  <rect class="cal-sq wk19" x="344" y="108" width="13" height="13" rx="2.5" fill="#24100F" />
-  <rect class="cal-sq wk19" x="344" y="124" width="13" height="13" rx="2.5" fill="#5A0D12" />
-  <rect class="cal-sq wk19" x="344" y="140" width="13" height="13" rx="2.5" fill="#24100F" />
-  <rect class="cal-sq wk19" x="344" y="156" width="13" height="13" rx="2.5" fill="#FF5A5E" />
-  <rect class="cal-sq wk19" x="344" y="172" width="13" height="13" rx="2.5" fill="#5A0D12" />
-  <rect class="cal-sq wk19" x="344" y="188" width="13" height="13" rx="2.5" fill="#24100F" />
-  <rect class="cal-sq wk20" x="360" y="92" width="13" height="13" rx="2.5" fill="#9A1218" />
-  <rect class="cal-sq wk20" x="360" y="108" width="13" height="13" rx="2.5" fill="#5A0D12" />
-  <rect class="cal-sq wk20" x="360" y="124" width="13" height="13" rx="2.5" fill="#24100F" />
-  <rect class="cal-sq wk20" x="360" y="140" width="13" height="13" rx="2.5" fill="#9A1218" />
-  <rect class="cal-sq wk20" x="360" y="156" width="13" height="13" rx="2.5" fill="#24100F" />
-  <rect class="cal-sq wk20" x="360" y="172" width="13" height="13" rx="2.5" fill="#24100F" />
-  <rect class="cal-sq wk20" x="360" y="188" width="13" height="13" rx="2.5" fill="#5A0D12" />
-  <rect class="cal-sq wk21" x="376" y="92" width="13" height="13" rx="2.5" fill="#24100F" />
-  <rect class="cal-sq wk21" x="376" y="108" width="13" height="13" rx="2.5" fill="#FF5A5E" />
-  <rect class="cal-sq wk21" x="376" y="124" width="13" height="13" rx="2.5" fill="#5A0D12" />
-  <rect class="cal-sq wk21" x="376" y="140" width="13" height="13" rx="2.5" fill="#24100F" />
-  <rect class="cal-sq wk21" x="376" y="156" width="13" height="13" rx="2.5" fill="#9A1218" />
-  <rect class="cal-sq wk21" x="376" y="172" width="13" height="13" rx="2.5" fill="#24100F" />
-  <rect class="cal-sq wk21" x="376" y="188" width="13" height="13" rx="2.5" fill="#24100F" />
-  <rect class="cal-sq wk22" x="392" y="92" width="13" height="13" rx="2.5" fill="#9A1218" />
-  <rect class="cal-sq wk22" x="392" y="108" width="13" height="13" rx="2.5" fill="#24100F" />
-  <rect class="cal-sq wk22" x="392" y="124" width="13" height="13" rx="2.5" fill="#24100F" />
-  <rect class="cal-sq wk22" x="392" y="140" width="13" height="13" rx="2.5" fill="#5A0D12" />
-  <rect class="cal-sq wk22" x="392" y="156" width="13" height="13" rx="2.5" fill="#24100F" />
-  <rect class="cal-sq wk22" x="392" y="172" width="13" height="13" rx="2.5" fill="#FF5A5E" />
-  <rect class="cal-sq wk22" x="392" y="188" width="13" height="13" rx="2.5" fill="#5A0D12" />
-  <rect class="cal-sq wk23" x="408" y="92" width="13" height="13" rx="2.5" fill="#24100F" />
-  <rect class="cal-sq wk23" x="408" y="108" width="13" height="13" rx="2.5" fill="#9A1218" />
-  <rect class="cal-sq wk23" x="408" y="124" width="13" height="13" rx="2.5" fill="#24100F" />
-  <rect class="cal-sq wk23" x="408" y="140" width="13" height="13" rx="2.5" fill="#24100F" />
-  <rect class="cal-sq wk23" x="408" y="156" width="13" height="13" rx="2.5" fill="#5A0D12" />
-  <rect class="cal-sq wk23" x="408" y="172" width="13" height="13" rx="2.5" fill="#24100F" />
-  <rect class="cal-sq wk23" x="408" y="188" width="13" height="13" rx="2.5" fill="#FF5A5E" />
-  <rect class="cal-sq wk24" x="424" y="92" width="13" height="13" rx="2.5" fill="#5A0D12" />
-  <rect class="cal-sq wk24" x="424" y="108" width="13" height="13" rx="2.5" fill="#24100F" />
-  <rect class="cal-sq wk24" x="424" y="124" width="13" height="13" rx="2.5" fill="#FF5A5E" />
-  <rect class="cal-sq wk24" x="424" y="140" width="13" height="13" rx="2.5" fill="#5A0D12" />
-  <rect class="cal-sq wk24" x="424" y="156" width="13" height="13" rx="2.5" fill="#24100F" />
-  <rect class="cal-sq wk24" x="424" y="172" width="13" height="13" rx="2.5" fill="#9A1218" />
-  <rect class="cal-sq wk24" x="424" y="188" width="13" height="13" rx="2.5" fill="#24100F" />
-  <rect class="cal-sq wk25" x="440" y="92" width="13" height="13" rx="2.5" fill="#24100F" />
-  <rect class="cal-sq wk25" x="440" y="108" width="13" height="13" rx="2.5" fill="#5A0D12" />
-  <rect class="cal-sq wk25" x="440" y="124" width="13" height="13" rx="2.5" fill="#24100F" />
-  <rect class="cal-sq wk25" x="440" y="140" width="13" height="13" rx="2.5" fill="#FF5A5E" />
-  <rect class="cal-sq wk25" x="440" y="156" width="13" height="13" rx="2.5" fill="#5A0D12" />
-  <rect class="cal-sq wk25" x="440" y="172" width="13" height="13" rx="2.5" fill="#24100F" />
-  <rect class="cal-sq wk25" x="440" y="188" width="13" height="13" rx="2.5" fill="#9A1218" />
-  <rect class="cal-sq wk26" x="456" y="92" width="13" height="13" rx="2.5" fill="#5A0D12" />
-  <rect class="cal-sq wk26" x="456" y="108" width="13" height="13" rx="2.5" fill="#24100F" />
-  <rect class="cal-sq wk26" x="456" y="124" width="13" height="13" rx="2.5" fill="#9A1218" />
-  <rect class="cal-sq wk26" x="456" y="140" width="13" height="13" rx="2.5" fill="#24100F" />
-  <rect class="cal-sq wk26" x="456" y="156" width="13" height="13" rx="2.5" fill="#24100F" />
-  <rect class="cal-sq wk26" x="456" y="172" width="13" height="13" rx="2.5" fill="#5A0D12" />
-  <rect class="cal-sq wk26" x="456" y="188" width="13" height="13" rx="2.5" fill="#24100F" />
-  <rect class="cal-sq wk27" x="472" y="92" width="13" height="13" rx="2.5" fill="#FF5A5E" />
-  <rect class="cal-sq wk27" x="472" y="108" width="13" height="13" rx="2.5" fill="#5A0D12" />
-  <rect class="cal-sq wk27" x="472" y="124" width="13" height="13" rx="2.5" fill="#24100F" />
-  <rect class="cal-sq wk27" x="472" y="140" width="13" height="13" rx="2.5" fill="#9A1218" />
-  <rect class="cal-sq wk27" x="472" y="156" width="13" height="13" rx="2.5" fill="#5A0D12" />
-  <rect class="cal-sq wk27" x="472" y="172" width="13" height="13" rx="2.5" fill="#24100F" />
-  <rect class="streak-sq sd0" x="472" y="188" width="13" height="13" rx="2.5" fill="#FF5A5E" stroke="#FFFFFF" stroke-width="1.2" />
-  <rect class="streak-sq sd1" x="488" y="92" width="13" height="13" rx="2.5" fill="#FF5A5E" stroke="#FFFFFF" stroke-width="1.2" />
-  <rect class="streak-sq sd2" x="488" y="108" width="13" height="13" rx="2.5" fill="#FF5A5E" stroke="#FFFFFF" stroke-width="1.2" />
-  <rect class="streak-sq sd3" x="488" y="124" width="13" height="13" rx="2.5" fill="#FF5A5E" stroke="#FFFFFF" stroke-width="1.2" />
-  <rect class="streak-sq sd4" x="488" y="140" width="13" height="13" rx="2.5" fill="#FF5A5E" stroke="#FFFFFF" stroke-width="1.2" />
-  <rect class="streak-sq sd5" x="488" y="156" width="13" height="13" rx="2.5" fill="#FF5A5E" stroke="#FFFFFF" stroke-width="1.2" />
-  <rect class="streak-sq sd6" x="488" y="172" width="13" height="13" rx="2.5" fill="#FF5A5E" stroke="#FFFFFF" stroke-width="1.2" />
-  <rect class="streak-sq sd7" x="488" y="188" width="13" height="13" rx="2.5" fill="#FF5A5E" stroke="#FFFFFF" stroke-width="1.2" />
-  <rect class="streak-sq sd8" x="504" y="92" width="13" height="13" rx="2.5" fill="#FF5A5E" stroke="#FFFFFF" stroke-width="1.2" />
-  <rect class="streak-sq sd9" x="504" y="108" width="13" height="13" rx="2.5" fill="#FF5A5E" stroke="#FFFFFF" stroke-width="1.2" />
-  <rect class="streak-sq sd10" x="504" y="124" width="13" height="13" rx="2.5" fill="#FF5A5E" stroke="#FFFFFF" stroke-width="1.2" />
-  <rect class="streak-sq sd11" x="504" y="140" width="13" height="13" rx="2.5" fill="#FF5A5E" stroke="#FFFFFF" stroke-width="1.2" />
-  <rect class="streak-sq sd12" x="504" y="156" width="13" height="13" rx="2.5" fill="#FF5A5E" stroke="#FFFFFF" stroke-width="1.2" />
-  <rect class="streak-sq sd13" x="504" y="172" width="13" height="13" rx="2.5" fill="#FF5A5E" stroke="#FFFFFF" stroke-width="1.2" />
-  <rect class="streak-sq sd14" x="504" y="188" width="13" height="13" rx="2.5" fill="#FF5A5E" stroke="#FFFFFF" stroke-width="1.2" />
-  <rect class="streak-sq sd15" x="520" y="92" width="13" height="13" rx="2.5" fill="#FF5A5E" stroke="#FFFFFF" stroke-width="1.2" />
-  <rect class="streak-sq sd16" x="520" y="108" width="13" height="13" rx="2.5" fill="#FF5A5E" stroke="#FFFFFF" stroke-width="1.2" />
-  <rect class="streak-sq sd17" x="520" y="124" width="13" height="13" rx="2.5" fill="#FF5A5E" stroke="#FFFFFF" stroke-width="1.2" />
-  <rect class="streak-sq sd18" x="520" y="140" width="13" height="13" rx="2.5" fill="#FF5A5E" stroke="#FFFFFF" stroke-width="1.2" />
-  <rect class="streak-sq sd19" x="520" y="156" width="13" height="13" rx="2.5" fill="#FF5A5E" stroke="#FFFFFF" stroke-width="1.2" />
-  <rect class="cal-sq wk30" x="520" y="172" width="13" height="13" rx="2.5" fill="#24100F" />
-  <rect class="cal-sq wk30" x="520" y="188" width="13" height="13" rx="2.5" fill="#24100F" />
-  <rect class="cal-sq wk31" x="536" y="92" width="13" height="13" rx="2.5" fill="#9A1218" />
-  <rect class="cal-sq wk31" x="536" y="108" width="13" height="13" rx="2.5" fill="#24100F" />
-  <rect class="cal-sq wk31" x="536" y="124" width="13" height="13" rx="2.5" fill="#FF5A5E" />
-  <rect class="cal-sq wk31" x="536" y="140" width="13" height="13" rx="2.5" fill="#5A0D12" />
-  <rect class="cal-sq wk31" x="536" y="156" width="13" height="13" rx="2.5" fill="#24100F" />
-  <rect class="cal-sq wk31" x="536" y="172" width="13" height="13" rx="2.5" fill="#FF5A5E" />
-  <rect class="cal-sq wk31" x="536" y="188" width="13" height="13" rx="2.5" fill="#5A0D12" />
-  <rect class="cal-sq wk32" x="552" y="92" width="13" height="13" rx="2.5" fill="#24100F" />
-  <rect class="cal-sq wk32" x="552" y="108" width="13" height="13" rx="2.5" fill="#9A1218" />
-  <rect class="cal-sq wk32" x="552" y="124" width="13" height="13" rx="2.5" fill="#24100F" />
-  <rect class="cal-sq wk32" x="552" y="140" width="13" height="13" rx="2.5" fill="#24100F" />
-  <rect class="cal-sq wk32" x="552" y="156" width="13" height="13" rx="2.5" fill="#5A0D12" />
-  <rect class="cal-sq wk32" x="552" y="172" width="13" height="13" rx="2.5" fill="#24100F" />
-  <rect class="cal-sq wk32" x="552" y="188" width="13" height="13" rx="2.5" fill="#FF5A5E" />
-  <rect class="cal-sq wk33" x="568" y="92" width="13" height="13" rx="2.5" fill="#5A0D12" />
-  <rect class="cal-sq wk33" x="568" y="108" width="13" height="13" rx="2.5" fill="#24100F" />
-  <rect class="cal-sq wk33" x="568" y="124" width="13" height="13" rx="2.5" fill="#FF5A5E" />
-  <rect class="cal-sq wk33" x="568" y="140" width="13" height="13" rx="2.5" fill="#5A0D12" />
-  <rect class="cal-sq wk33" x="568" y="156" width="13" height="13" rx="2.5" fill="#24100F" />
-  <rect class="cal-sq wk33" x="568" y="172" width="13" height="13" rx="2.5" fill="#9A1218" />
-  <rect class="cal-sq wk33" x="568" y="188" width="13" height="13" rx="2.5" fill="#24100F" />
-  <rect class="cal-sq wk34" x="584" y="92" width="13" height="13" rx="2.5" fill="#24100F" />
-  <rect class="cal-sq wk34" x="584" y="108" width="13" height="13" rx="2.5" fill="#5A0D12" />
-  <rect class="cal-sq wk34" x="584" y="124" width="13" height="13" rx="2.5" fill="#24100F" />
-  <rect class="cal-sq wk34" x="584" y="140" width="13" height="13" rx="2.5" fill="#FF5A5E" />
-  <rect class="cal-sq wk34" x="584" y="156" width="13" height="13" rx="2.5" fill="#5A0D12" />
-  <rect class="cal-sq wk34" x="584" y="172" width="13" height="13" rx="2.5" fill="#24100F" />
-  <rect class="cal-sq wk34" x="584" y="188" width="13" height="13" rx="2.5" fill="#9A1218" />
-  <rect class="cal-sq wk35" x="600" y="92" width="13" height="13" rx="2.5" fill="#5A0D12" />
-  <rect class="cal-sq wk35" x="600" y="108" width="13" height="13" rx="2.5" fill="#24100F" />
-  <rect class="cal-sq wk35" x="600" y="124" width="13" height="13" rx="2.5" fill="#9A1218" />
-  <rect class="cal-sq wk35" x="600" y="140" width="13" height="13" rx="2.5" fill="#24100F" />
-  <rect class="cal-sq wk35" x="600" y="156" width="13" height="13" rx="2.5" fill="#24100F" />
-  <rect class="cal-sq wk35" x="600" y="172" width="13" height="13" rx="2.5" fill="#5A0D12" />
-  <rect class="cal-sq wk35" x="600" y="188" width="13" height="13" rx="2.5" fill="#24100F" />
-  <rect class="cal-sq wk36" x="616" y="92" width="13" height="13" rx="2.5" fill="#FF5A5E" />
-  <rect class="cal-sq wk36" x="616" y="108" width="13" height="13" rx="2.5" fill="#5A0D12" />
-  <rect class="cal-sq wk36" x="616" y="124" width="13" height="13" rx="2.5" fill="#24100F" />
-  <rect class="cal-sq wk36" x="616" y="140" width="13" height="13" rx="2.5" fill="#9A1218" />
-  <rect class="cal-sq wk36" x="616" y="156" width="13" height="13" rx="2.5" fill="#5A0D12" />
-  <rect class="cal-sq wk36" x="616" y="172" width="13" height="13" rx="2.5" fill="#24100F" />
-  <rect class="cal-sq wk36" x="616" y="188" width="13" height="13" rx="2.5" fill="#9A1218" />
-  <rect class="cal-sq wk37" x="632" y="92" width="13" height="13" rx="2.5" fill="#24100F" />
-  <rect class="cal-sq wk37" x="632" y="108" width="13" height="13" rx="2.5" fill="#24100F" />
-  <rect class="cal-sq wk37" x="632" y="124" width="13" height="13" rx="2.5" fill="#5A0D12" />
-  <rect class="cal-sq wk37" x="632" y="140" width="13" height="13" rx="2.5" fill="#24100F" />
-  <rect class="cal-sq wk37" x="632" y="156" width="13" height="13" rx="2.5" fill="#FF5A5E" />
-  <rect class="cal-sq wk37" x="632" y="172" width="13" height="13" rx="2.5" fill="#5A0D12" />
-  <rect class="cal-sq wk37" x="632" y="188" width="13" height="13" rx="2.5" fill="#24100F" />
-  <rect class="cal-sq wk38" x="648" y="92" width="13" height="13" rx="2.5" fill="#9A1218" />
-  <rect class="cal-sq wk38" x="648" y="108" width="13" height="13" rx="2.5" fill="#5A0D12" />
-  <rect class="cal-sq wk38" x="648" y="124" width="13" height="13" rx="2.5" fill="#24100F" />
-  <rect class="cal-sq wk38" x="648" y="140" width="13" height="13" rx="2.5" fill="#9A1218" />
-  <rect class="cal-sq wk38" x="648" y="156" width="13" height="13" rx="2.5" fill="#24100F" />
-  <rect class="cal-sq wk38" x="648" y="172" width="13" height="13" rx="2.5" fill="#FF5A5E" />
-  <rect class="cal-sq wk38" x="648" y="188" width="13" height="13" rx="2.5" fill="#5A0D12" />
-  <rect class="cal-sq wk39" x="664" y="92" width="13" height="13" rx="2.5" fill="#24100F" />
-  <rect class="cal-sq wk39" x="664" y="108" width="13" height="13" rx="2.5" fill="#FF5A5E" />
-  <rect class="cal-sq wk39" x="664" y="124" width="13" height="13" rx="2.5" fill="#5A0D12" />
-  <rect class="cal-sq wk39" x="664" y="140" width="13" height="13" rx="2.5" fill="#24100F" />
-  <rect class="cal-sq wk39" x="664" y="156" width="13" height="13" rx="2.5" fill="#9A1218" />
-  <rect class="cal-sq wk39" x="664" y="172" width="13" height="13" rx="2.5" fill="#24100F" />
-  <rect class="cal-sq wk39" x="664" y="188" width="13" height="13" rx="2.5" fill="#24100F" />
-  <rect class="cal-sq wk40" x="680" y="92" width="13" height="13" rx="2.5" fill="#5A0D12" />
-  <rect class="cal-sq wk40" x="680" y="108" width="13" height="13" rx="2.5" fill="#24100F" />
-  <rect class="cal-sq wk40" x="680" y="124" width="13" height="13" rx="2.5" fill="#FF5A5E" />
-  <rect class="cal-sq wk40" x="680" y="140" width="13" height="13" rx="2.5" fill="#5A0D12" />
-  <rect class="cal-sq wk40" x="680" y="156" width="13" height="13" rx="2.5" fill="#24100F" />
-  <rect class="cal-sq wk40" x="680" y="172" width="13" height="13" rx="2.5" fill="#FF5A5E" />
-  <rect class="cal-sq wk40" x="680" y="188" width="13" height="13" rx="2.5" fill="#5A0D12" />
-  <rect class="cal-sq wk41" x="696" y="92" width="13" height="13" rx="2.5" fill="#24100F" />
-  <rect class="cal-sq wk41" x="696" y="108" width="13" height="13" rx="2.5" fill="#9A1218" />
-  <rect class="cal-sq wk41" x="696" y="124" width="13" height="13" rx="2.5" fill="#24100F" />
-  <rect class="cal-sq wk41" x="696" y="140" width="13" height="13" rx="2.5" fill="#24100F" />
-  <rect class="cal-sq wk41" x="696" y="156" width="13" height="13" rx="2.5" fill="#5A0D12" />
-  <rect class="cal-sq wk41" x="696" y="172" width="13" height="13" rx="2.5" fill="#24100F" />
-  <rect class="cal-sq wk41" x="696" y="188" width="13" height="13" rx="2.5" fill="#FF5A5E" />
-  <rect class="cal-sq wk42" x="712" y="92" width="13" height="13" rx="2.5" fill="#5A0D12" />
-  <rect class="cal-sq wk42" x="712" y="108" width="13" height="13" rx="2.5" fill="#24100F" />
-  <rect class="cal-sq wk42" x="712" y="124" width="13" height="13" rx="2.5" fill="#9A1218" />
-  <rect class="cal-sq wk42" x="712" y="140" width="13" height="13" rx="2.5" fill="#5A0D12" />
-  <rect class="cal-sq wk42" x="712" y="156" width="13" height="13" rx="2.5" fill="#24100F" />
-  <rect class="cal-sq wk42" x="712" y="172" width="13" height="13" rx="2.5" fill="#9A1218" />
-  <rect class="cal-sq wk42" x="712" y="188" width="13" height="13" rx="2.5" fill="#24100F" />
-  <rect class="cal-sq wk43" x="728" y="92" width="13" height="13" rx="2.5" fill="#24100F" />
-  <rect class="cal-sq wk43" x="728" y="108" width="13" height="13" rx="2.5" fill="#5A0D12" />
-  <rect class="cal-sq wk43" x="728" y="124" width="13" height="13" rx="2.5" fill="#24100F" />
-  <rect class="cal-sq wk43" x="728" y="140" width="13" height="13" rx="2.5" fill="#FF5A5E" />
-  <rect class="cal-sq wk43" x="728" y="156" width="13" height="13" rx="2.5" fill="#5A0D12" />
-  <rect class="cal-sq wk43" x="728" y="172" width="13" height="13" rx="2.5" fill="#24100F" />
-  <rect class="cal-sq wk43" x="728" y="188" width="13" height="13" rx="2.5" fill="#9A1218" />
-  <rect class="cal-sq wk44" x="744" y="92" width="13" height="13" rx="2.5" fill="#5A0D12" />
-  <rect class="cal-sq wk44" x="744" y="108" width="13" height="13" rx="2.5" fill="#24100F" />
-  <rect class="cal-sq wk44" x="744" y="124" width="13" height="13" rx="2.5" fill="#9A1218" />
-  <rect class="cal-sq wk44" x="744" y="140" width="13" height="13" rx="2.5" fill="#24100F" />
-  <rect class="cal-sq wk44" x="744" y="156" width="13" height="13" rx="2.5" fill="#24100F" />
-  <rect class="cal-sq wk44" x="744" y="172" width="13" height="13" rx="2.5" fill="#5A0D12" />
-  <rect class="cal-sq wk44" x="744" y="188" width="13" height="13" rx="2.5" fill="#24100F" />
-  <rect class="cal-sq wk45" x="760" y="92" width="13" height="13" rx="2.5" fill="#FF5A5E" />
-  <rect class="cal-sq wk45" x="760" y="108" width="13" height="13" rx="2.5" fill="#5A0D12" />
-  <rect class="cal-sq wk45" x="760" y="124" width="13" height="13" rx="2.5" fill="#24100F" />
-  <rect class="cal-sq wk45" x="760" y="140" width="13" height="13" rx="2.5" fill="#9A1218" />
-  <rect class="cal-sq wk45" x="760" y="156" width="13" height="13" rx="2.5" fill="#5A0D12" />
-  <rect class="cal-sq wk45" x="760" y="172" width="13" height="13" rx="2.5" fill="#24100F" />
-  <rect class="cal-sq wk45" x="760" y="188" width="13" height="13" rx="2.5" fill="#9A1218" />
-  <rect class="cal-sq wk46" x="776" y="92" width="13" height="13" rx="2.5" fill="#24100F" />
-  <rect class="cal-sq wk46" x="776" y="108" width="13" height="13" rx="2.5" fill="#FF5A5E" />
-  <rect class="cal-sq wk46" x="776" y="124" width="13" height="13" rx="2.5" fill="#5A0D12" />
-  <rect class="cal-sq wk46" x="776" y="140" width="13" height="13" rx="2.5" fill="#24100F" />
-  <rect class="cal-sq wk46" x="776" y="156" width="13" height="13" rx="2.5" fill="#FF5A5E" />
-  <rect class="cal-sq wk46" x="776" y="172" width="13" height="13" rx="2.5" fill="#5A0D12" />
-  <rect class="cal-sq wk46" x="776" y="188" width="13" height="13" rx="2.5" fill="#24100F" />
-  <rect class="cal-sq wk47" x="792" y="92" width="13" height="13" rx="2.5" fill="#9A1218" />
-  <rect class="cal-sq wk47" x="792" y="108" width="13" height="13" rx="2.5" fill="#24100F" />
-  <rect class="cal-sq wk47" x="792" y="124" width="13" height="13" rx="2.5" fill="#24100F" />
-  <rect class="cal-sq wk47" x="792" y="140" width="13" height="13" rx="2.5" fill="#5A0D12" />
-  <rect class="cal-sq wk47" x="792" y="156" width="13" height="13" rx="2.5" fill="#24100F" />
-  <rect class="cal-sq wk47" x="792" y="172" width="13" height="13" rx="2.5" fill="#FF5A5E" />
-  <rect class="cal-sq wk47" x="792" y="188" width="13" height="13" rx="2.5" fill="#5A0D12" />
-  <rect class="cal-sq wk48" x="808" y="92" width="13" height="13" rx="2.5" fill="#24100F" />
-  <rect class="cal-sq wk48" x="808" y="108" width="13" height="13" rx="2.5" fill="#FF5A5E" />
-  <rect class="cal-sq wk48" x="808" y="124" width="13" height="13" rx="2.5" fill="#5A0D12" />
-  <rect class="cal-sq wk48" x="808" y="140" width="13" height="13" rx="2.5" fill="#24100F" />
-  <rect class="cal-sq wk48" x="808" y="156" width="13" height="13" rx="2.5" fill="#9A1218" />
-  <rect class="cal-sq wk48" x="808" y="172" width="13" height="13" rx="2.5" fill="#24100F" />
-  <rect class="cal-sq wk48" x="808" y="188" width="13" height="13" rx="2.5" fill="#24100F" />
-  <rect class="cal-sq wk49" x="824" y="92" width="13" height="13" rx="2.5" fill="#5A0D12" />
-  <rect class="cal-sq wk49" x="824" y="108" width="13" height="13" rx="2.5" fill="#24100F" />
-  <rect class="cal-sq wk49" x="824" y="124" width="13" height="13" rx="2.5" fill="#FF5A5E" />
-  <rect class="cal-sq wk49" x="824" y="140" width="13" height="13" rx="2.5" fill="#5A0D12" />
-  <rect class="cal-sq wk49" x="824" y="156" width="13" height="13" rx="2.5" fill="#24100F" />
-  <rect class="cal-sq wk49" x="824" y="172" width="13" height="13" rx="2.5" fill="#9A1218" />
-  <rect class="cal-sq wk49" x="824" y="188" width="13" height="13" rx="2.5" fill="#5A0D12" />
-  <rect class="cal-sq wk50" x="840" y="92" width="13" height="13" rx="2.5" fill="#24100F" />
-  <rect class="cal-sq wk50" x="840" y="108" width="13" height="13" rx="2.5" fill="#9A1218" />
-  <rect class="cal-sq wk50" x="840" y="124" width="13" height="13" rx="2.5" fill="#24100F" />
-  <rect class="cal-sq wk50" x="840" y="140" width="13" height="13" rx="2.5" fill="#24100F" />
-  <rect class="cal-sq wk50" x="840" y="156" width="13" height="13" rx="2.5" fill="#5A0D12" />
-  <rect class="cal-sq wk50" x="840" y="172" width="13" height="13" rx="2.5" fill="#24100F" />
-  <rect class="cal-sq wk50" x="840" y="188" width="13" height="13" rx="2.5" fill="#FF5A5E" />
-  <rect class="cal-sq wk51" x="856" y="92" width="13" height="13" rx="2.5" fill="#5A0D12" />
-  <rect class="cal-sq wk51" x="856" y="108" width="13" height="13" rx="2.5" fill="#24100F" />
-  <rect class="cal-sq wk51" x="856" y="124" width="13" height="13" rx="2.5" fill="#9A1218" />
-  <rect class="cal-sq wk51" x="856" y="140" width="13" height="13" rx="2.5" fill="#5A0D12" />
-  <rect class="cal-sq wk51" x="856" y="156" width="13" height="13" rx="2.5" fill="#24100F" />
-  <rect class="cal-sq wk51" x="856" y="172" width="13" height="13" rx="2.5" fill="#9A1218" />
-  <rect class="cal-sq wk51" x="856" y="188" width="13" height="13" rx="2.5" fill="#24100F" />
-  <rect class="cal-sq wk52" x="872" y="92" width="13" height="13" rx="2.5" fill="#24100F" />
-  <rect class="cal-sq wk52" x="872" y="108" width="13" height="13" rx="2.5" fill="#5A0D12" />
-  <rect class="cal-sq wk52" x="872" y="124" width="13" height="13" rx="2.5" fill="#5A0D12" />
-  <rect class="cal-sq wk52" x="872" y="140" width="13" height="13" rx="2.5" fill="#5A0D12" />
-  <rect class="cal-sq wk52" x="872" y="156" width="13" height="13" rx="2.5" fill="#5A0D12" />
-  <rect class="cal-sq wk52" x="872" y="172" width="13" height="13" rx="2.5" fill="#5A0D12" />
-  <rect class="cal-sq wk52" x="872" y="188" width="13" height="13" rx="2.5" fill="#9A1218" />
+  <line x1="40" y1="54" x2="1240" y2="54" stroke="#2B1E40" stroke-width="1" />
+  <text x="40" y="82" font-size="11" font-weight="400" fill="#A696BF">Dec</text>
+  <text x="104" y="82" font-size="11" font-weight="400" fill="#A696BF">Jan</text>
+  <text x="168" y="82" font-size="11" font-weight="400" fill="#A696BF">Feb</text>
+  <text x="232" y="82" font-size="11" font-weight="400" fill="#A696BF">Mar</text>
+  <text x="312" y="82" font-size="11" font-weight="400" fill="#A696BF">Apr</text>
+  <text x="376" y="82" font-size="11" font-weight="400" fill="#A696BF">May</text>
+  <text x="456" y="82" font-size="11" font-weight="400" fill="#A696BF">Jun</text>
+  <text x="520" y="82" font-size="11" font-weight="400" fill="#A696BF">Jul</text>
+  <text x="584" y="82" font-size="11" font-weight="400" fill="#A696BF">Aug</text>
+  <text x="664" y="82" font-size="11" font-weight="400" fill="#A696BF">Sep</text>
+  <text x="728" y="82" font-size="11" font-weight="400" fill="#A696BF">Oct</text>
+  <text x="792" y="82" font-size="11" font-weight="400" fill="#A696BF">Nov</text>
+  <rect class="cal-sq wk0" x="40" y="92" width="13" height="13" rx="2.5" fill="#1D132B" />
+  <rect class="cal-sq wk0" x="40" y="108" width="13" height="13" rx="2.5" fill="#3E1D6B" />
+  <rect class="cal-sq wk0" x="40" y="124" width="13" height="13" rx="2.5" fill="#1D132B" />
+  <rect class="cal-sq wk0" x="40" y="140" width="13" height="13" rx="2.5" fill="#6D28D9" />
+  <rect class="cal-sq wk0" x="40" y="156" width="13" height="13" rx="2.5" fill="#3E1D6B" />
+  <rect class="cal-sq wk0" x="40" y="172" width="13" height="13" rx="2.5" fill="#1D132B" />
+  <rect class="cal-sq wk0" x="40" y="188" width="13" height="13" rx="2.5" fill="#6D28D9" />
+  <rect class="cal-sq wk1" x="56" y="92" width="13" height="13" rx="2.5" fill="#1D132B" />
+  <rect class="cal-sq wk1" x="56" y="108" width="13" height="13" rx="2.5" fill="#1D132B" />
+  <rect class="cal-sq wk1" x="56" y="124" width="13" height="13" rx="2.5" fill="#3E1D6B" />
+  <rect class="cal-sq wk1" x="56" y="140" width="13" height="13" rx="2.5" fill="#1D132B" />
+  <rect class="cal-sq wk1" x="56" y="156" width="13" height="13" rx="2.5" fill="#C084FC" />
+  <rect class="cal-sq wk1" x="56" y="172" width="13" height="13" rx="2.5" fill="#3E1D6B" />
+  <rect class="cal-sq wk1" x="56" y="188" width="13" height="13" rx="2.5" fill="#1D132B" />
+  <rect class="cal-sq wk2" x="72" y="92" width="13" height="13" rx="2.5" fill="#6D28D9" />
+  <rect class="cal-sq wk2" x="72" y="108" width="13" height="13" rx="2.5" fill="#3E1D6B" />
+  <rect class="cal-sq wk2" x="72" y="124" width="13" height="13" rx="2.5" fill="#1D132B" />
+  <rect class="cal-sq wk2" x="72" y="140" width="13" height="13" rx="2.5" fill="#6D28D9" />
+  <rect class="cal-sq wk2" x="72" y="156" width="13" height="13" rx="2.5" fill="#1D132B" />
+  <rect class="cal-sq wk2" x="72" y="172" width="13" height="13" rx="2.5" fill="#1D132B" />
+  <rect class="cal-sq wk2" x="72" y="188" width="13" height="13" rx="2.5" fill="#3E1D6B" />
+  <rect class="cal-sq wk3" x="88" y="92" width="13" height="13" rx="2.5" fill="#1D132B" />
+  <rect class="cal-sq wk3" x="88" y="108" width="13" height="13" rx="2.5" fill="#C084FC" />
+  <rect class="cal-sq wk3" x="88" y="124" width="13" height="13" rx="2.5" fill="#3E1D6B" />
+  <rect class="cal-sq wk3" x="88" y="140" width="13" height="13" rx="2.5" fill="#1D132B" />
+  <rect class="cal-sq wk3" x="88" y="156" width="13" height="13" rx="2.5" fill="#6D28D9" />
+  <rect class="cal-sq wk3" x="88" y="172" width="13" height="13" rx="2.5" fill="#3E1D6B" />
+  <rect class="cal-sq wk3" x="88" y="188" width="13" height="13" rx="2.5" fill="#1D132B" />
+  <rect class="cal-sq wk4" x="104" y="92" width="13" height="13" rx="2.5" fill="#6D28D9" />
+  <rect class="cal-sq wk4" x="104" y="108" width="13" height="13" rx="2.5" fill="#1D132B" />
+  <rect class="cal-sq wk4" x="104" y="124" width="13" height="13" rx="2.5" fill="#1D132B" />
+  <rect class="cal-sq wk4" x="104" y="140" width="13" height="13" rx="2.5" fill="#3E1D6B" />
+  <rect class="cal-sq wk4" x="104" y="156" width="13" height="13" rx="2.5" fill="#1D132B" />
+  <rect class="cal-sq wk4" x="104" y="172" width="13" height="13" rx="2.5" fill="#C084FC" />
+  <rect class="cal-sq wk4" x="104" y="188" width="13" height="13" rx="2.5" fill="#3E1D6B" />
+  <rect class="cal-sq wk5" x="120" y="92" width="13" height="13" rx="2.5" fill="#1D132B" />
+  <rect class="cal-sq wk5" x="120" y="108" width="13" height="13" rx="2.5" fill="#6D28D9" />
+  <rect class="cal-sq wk5" x="120" y="124" width="13" height="13" rx="2.5" fill="#3E1D6B" />
+  <rect class="cal-sq wk5" x="120" y="140" width="13" height="13" rx="2.5" fill="#1D132B" />
+  <rect class="cal-sq wk5" x="120" y="156" width="13" height="13" rx="2.5" fill="#6D28D9" />
+  <rect class="cal-sq wk5" x="120" y="172" width="13" height="13" rx="2.5" fill="#1D132B" />
+  <rect class="cal-sq wk5" x="120" y="188" width="13" height="13" rx="2.5" fill="#1D132B" />
+  <rect class="cal-sq wk6" x="136" y="92" width="13" height="13" rx="2.5" fill="#3E1D6B" />
+  <rect class="cal-sq wk6" x="136" y="108" width="13" height="13" rx="2.5" fill="#1D132B" />
+  <rect class="cal-sq wk6" x="136" y="124" width="13" height="13" rx="2.5" fill="#C084FC" />
+  <rect class="cal-sq wk6" x="136" y="140" width="13" height="13" rx="2.5" fill="#3E1D6B" />
+  <rect class="cal-sq wk6" x="136" y="156" width="13" height="13" rx="2.5" fill="#1D132B" />
+  <rect class="cal-sq wk6" x="136" y="172" width="13" height="13" rx="2.5" fill="#6D28D9" />
+  <rect class="cal-sq wk6" x="136" y="188" width="13" height="13" rx="2.5" fill="#1D132B" />
+  <rect class="cal-sq wk7" x="152" y="92" width="13" height="13" rx="2.5" fill="#1D132B" />
+  <rect class="cal-sq wk7" x="152" y="108" width="13" height="13" rx="2.5" fill="#3E1D6B" />
+  <rect class="cal-sq wk7" x="152" y="124" width="13" height="13" rx="2.5" fill="#1D132B" />
+  <rect class="cal-sq wk7" x="152" y="140" width="13" height="13" rx="2.5" fill="#1D132B" />
+  <rect class="cal-sq wk7" x="152" y="156" width="13" height="13" rx="2.5" fill="#3E1D6B" />
+  <rect class="cal-sq wk7" x="152" y="172" width="13" height="13" rx="2.5" fill="#1D132B" />
+  <rect class="cal-sq wk7" x="152" y="188" width="13" height="13" rx="2.5" fill="#6D28D9" />
+  <rect class="cal-sq wk8" x="168" y="92" width="13" height="13" rx="2.5" fill="#3E1D6B" />
+  <rect class="cal-sq wk8" x="168" y="108" width="13" height="13" rx="2.5" fill="#1D132B" />
+  <rect class="cal-sq wk8" x="168" y="124" width="13" height="13" rx="2.5" fill="#6D28D9" />
+  <rect class="cal-sq wk8" x="168" y="140" width="13" height="13" rx="2.5" fill="#1D132B" />
+  <rect class="cal-sq wk8" x="168" y="156" width="13" height="13" rx="2.5" fill="#1D132B" />
+  <rect class="cal-sq wk8" x="168" y="172" width="13" height="13" rx="2.5" fill="#3E1D6B" />
+  <rect class="cal-sq wk8" x="168" y="188" width="13" height="13" rx="2.5" fill="#1D132B" />
+  <rect class="cal-sq wk9" x="184" y="92" width="13" height="13" rx="2.5" fill="#C084FC" />
+  <rect class="cal-sq wk9" x="184" y="108" width="13" height="13" rx="2.5" fill="#3E1D6B" />
+  <rect class="cal-sq wk9" x="184" y="124" width="13" height="13" rx="2.5" fill="#1D132B" />
+  <rect class="cal-sq wk9" x="184" y="140" width="13" height="13" rx="2.5" fill="#6D28D9" />
+  <rect class="cal-sq wk9" x="184" y="156" width="13" height="13" rx="2.5" fill="#3E1D6B" />
+  <rect class="cal-sq wk9" x="184" y="172" width="13" height="13" rx="2.5" fill="#1D132B" />
+  <rect class="cal-sq wk9" x="184" y="188" width="13" height="13" rx="2.5" fill="#6D28D9" />
+  <rect class="cal-sq wk10" x="200" y="92" width="13" height="13" rx="2.5" fill="#1D132B" />
+  <rect class="cal-sq wk10" x="200" y="108" width="13" height="13" rx="2.5" fill="#1D132B" />
+  <rect class="cal-sq wk10" x="200" y="124" width="13" height="13" rx="2.5" fill="#3E1D6B" />
+  <rect class="cal-sq wk10" x="200" y="140" width="13" height="13" rx="2.5" fill="#1D132B" />
+  <rect class="cal-sq wk10" x="200" y="156" width="13" height="13" rx="2.5" fill="#C084FC" />
+  <rect class="cal-sq wk10" x="200" y="172" width="13" height="13" rx="2.5" fill="#3E1D6B" />
+  <rect class="cal-sq wk10" x="200" y="188" width="13" height="13" rx="2.5" fill="#1D132B" />
+  <rect class="cal-sq wk11" x="216" y="92" width="13" height="13" rx="2.5" fill="#6D28D9" />
+  <rect class="cal-sq wk11" x="216" y="108" width="13" height="13" rx="2.5" fill="#3E1D6B" />
+  <rect class="cal-sq wk11" x="216" y="124" width="13" height="13" rx="2.5" fill="#1D132B" />
+  <rect class="cal-sq wk11" x="216" y="140" width="13" height="13" rx="2.5" fill="#6D28D9" />
+  <rect class="cal-sq wk11" x="216" y="156" width="13" height="13" rx="2.5" fill="#1D132B" />
+  <rect class="cal-sq wk11" x="216" y="172" width="13" height="13" rx="2.5" fill="#1D132B" />
+  <rect class="cal-sq wk11" x="216" y="188" width="13" height="13" rx="2.5" fill="#3E1D6B" />
+  <rect class="cal-sq wk12" x="232" y="92" width="13" height="13" rx="2.5" fill="#1D132B" />
+  <rect class="cal-sq wk12" x="232" y="108" width="13" height="13" rx="2.5" fill="#C084FC" />
+  <rect class="cal-sq wk12" x="232" y="124" width="13" height="13" rx="2.5" fill="#3E1D6B" />
+  <rect class="cal-sq wk12" x="232" y="140" width="13" height="13" rx="2.5" fill="#1D132B" />
+  <rect class="cal-sq wk12" x="232" y="156" width="13" height="13" rx="2.5" fill="#6D28D9" />
+  <rect class="cal-sq wk12" x="232" y="172" width="13" height="13" rx="2.5" fill="#3E1D6B" />
+  <rect class="cal-sq wk12" x="232" y="188" width="13" height="13" rx="2.5" fill="#1D132B" />
+  <rect class="cal-sq wk13" x="248" y="92" width="13" height="13" rx="2.5" fill="#6D28D9" />
+  <rect class="cal-sq wk13" x="248" y="108" width="13" height="13" rx="2.5" fill="#1D132B" />
+  <rect class="cal-sq wk13" x="248" y="124" width="13" height="13" rx="2.5" fill="#1D132B" />
+  <rect class="cal-sq wk13" x="248" y="140" width="13" height="13" rx="2.5" fill="#3E1D6B" />
+  <rect class="cal-sq wk13" x="248" y="156" width="13" height="13" rx="2.5" fill="#1D132B" />
+  <rect class="cal-sq wk13" x="248" y="172" width="13" height="13" rx="2.5" fill="#C084FC" />
+  <rect class="cal-sq wk13" x="248" y="188" width="13" height="13" rx="2.5" fill="#3E1D6B" />
+  <rect class="cal-sq wk14" x="264" y="92" width="13" height="13" rx="2.5" fill="#1D132B" />
+  <rect class="cal-sq wk14" x="264" y="108" width="13" height="13" rx="2.5" fill="#6D28D9" />
+  <rect class="cal-sq wk14" x="264" y="124" width="13" height="13" rx="2.5" fill="#1D132B" />
+  <rect class="cal-sq wk14" x="264" y="140" width="13" height="13" rx="2.5" fill="#1D132B" />
+  <rect class="cal-sq wk14" x="264" y="156" width="13" height="13" rx="2.5" fill="#6D28D9" />
+  <rect class="cal-sq wk14" x="264" y="172" width="13" height="13" rx="2.5" fill="#1D132B" />
+  <rect class="cal-sq wk14" x="264" y="188" width="13" height="13" rx="2.5" fill="#1D132B" />
+  <rect class="cal-sq wk15" x="280" y="92" width="13" height="13" rx="2.5" fill="#3E1D6B" />
+  <rect class="cal-sq wk15" x="280" y="108" width="13" height="13" rx="2.5" fill="#1D132B" />
+  <rect class="cal-sq wk15" x="280" y="124" width="13" height="13" rx="2.5" fill="#C084FC" />
+  <rect class="cal-sq wk15" x="280" y="140" width="13" height="13" rx="2.5" fill="#3E1D6B" />
+  <rect class="cal-sq wk15" x="280" y="156" width="13" height="13" rx="2.5" fill="#1D132B" />
+  <rect class="cal-sq wk15" x="280" y="172" width="13" height="13" rx="2.5" fill="#6D28D9" />
+  <rect class="cal-sq wk15" x="280" y="188" width="13" height="13" rx="2.5" fill="#1D132B" />
+  <rect class="cal-sq wk16" x="296" y="92" width="13" height="13" rx="2.5" fill="#1D132B" />
+  <rect class="cal-sq wk16" x="296" y="108" width="13" height="13" rx="2.5" fill="#3E1D6B" />
+  <rect class="cal-sq wk16" x="296" y="124" width="13" height="13" rx="2.5" fill="#1D132B" />
+  <rect class="cal-sq wk16" x="296" y="140" width="13" height="13" rx="2.5" fill="#C084FC" />
+  <rect class="cal-sq wk16" x="296" y="156" width="13" height="13" rx="2.5" fill="#3E1D6B" />
+  <rect class="cal-sq wk16" x="296" y="172" width="13" height="13" rx="2.5" fill="#1D132B" />
+  <rect class="cal-sq wk16" x="296" y="188" width="13" height="13" rx="2.5" fill="#6D28D9" />
+  <rect class="cal-sq wk17" x="312" y="92" width="13" height="13" rx="2.5" fill="#3E1D6B" />
+  <rect class="cal-sq wk17" x="312" y="108" width="13" height="13" rx="2.5" fill="#1D132B" />
+  <rect class="cal-sq wk17" x="312" y="124" width="13" height="13" rx="2.5" fill="#6D28D9" />
+  <rect class="cal-sq wk17" x="312" y="140" width="13" height="13" rx="2.5" fill="#1D132B" />
+  <rect class="cal-sq wk17" x="312" y="156" width="13" height="13" rx="2.5" fill="#1D132B" />
+  <rect class="cal-sq wk17" x="312" y="172" width="13" height="13" rx="2.5" fill="#3E1D6B" />
+  <rect class="cal-sq wk17" x="312" y="188" width="13" height="13" rx="2.5" fill="#1D132B" />
+  <rect class="cal-sq wk18" x="328" y="92" width="13" height="13" rx="2.5" fill="#C084FC" />
+  <rect class="cal-sq wk18" x="328" y="108" width="13" height="13" rx="2.5" fill="#3E1D6B" />
+  <rect class="cal-sq wk18" x="328" y="124" width="13" height="13" rx="2.5" fill="#1D132B" />
+  <rect class="cal-sq wk18" x="328" y="140" width="13" height="13" rx="2.5" fill="#6D28D9" />
+  <rect class="cal-sq wk18" x="328" y="156" width="13" height="13" rx="2.5" fill="#3E1D6B" />
+  <rect class="cal-sq wk18" x="328" y="172" width="13" height="13" rx="2.5" fill="#1D132B" />
+  <rect class="cal-sq wk18" x="328" y="188" width="13" height="13" rx="2.5" fill="#6D28D9" />
+  <rect class="cal-sq wk19" x="344" y="92" width="13" height="13" rx="2.5" fill="#1D132B" />
+  <rect class="cal-sq wk19" x="344" y="108" width="13" height="13" rx="2.5" fill="#1D132B" />
+  <rect class="cal-sq wk19" x="344" y="124" width="13" height="13" rx="2.5" fill="#3E1D6B" />
+  <rect class="cal-sq wk19" x="344" y="140" width="13" height="13" rx="2.5" fill="#1D132B" />
+  <rect class="cal-sq wk19" x="344" y="156" width="13" height="13" rx="2.5" fill="#C084FC" />
+  <rect class="cal-sq wk19" x="344" y="172" width="13" height="13" rx="2.5" fill="#3E1D6B" />
+  <rect class="cal-sq wk19" x="344" y="188" width="13" height="13" rx="2.5" fill="#1D132B" />
+  <rect class="cal-sq wk20" x="360" y="92" width="13" height="13" rx="2.5" fill="#6D28D9" />
+  <rect class="cal-sq wk20" x="360" y="108" width="13" height="13" rx="2.5" fill="#3E1D6B" />
+  <rect class="cal-sq wk20" x="360" y="124" width="13" height="13" rx="2.5" fill="#1D132B" />
+  <rect class="cal-sq wk20" x="360" y="140" width="13" height="13" rx="2.5" fill="#6D28D9" />
+  <rect class="cal-sq wk20" x="360" y="156" width="13" height="13" rx="2.5" fill="#1D132B" />
+  <rect class="cal-sq wk20" x="360" y="172" width="13" height="13" rx="2.5" fill="#1D132B" />
+  <rect class="cal-sq wk20" x="360" y="188" width="13" height="13" rx="2.5" fill="#3E1D6B" />
+  <rect class="cal-sq wk21" x="376" y="92" width="13" height="13" rx="2.5" fill="#1D132B" />
+  <rect class="cal-sq wk21" x="376" y="108" width="13" height="13" rx="2.5" fill="#C084FC" />
+  <rect class="cal-sq wk21" x="376" y="124" width="13" height="13" rx="2.5" fill="#3E1D6B" />
+  <rect class="cal-sq wk21" x="376" y="140" width="13" height="13" rx="2.5" fill="#1D132B" />
+  <rect class="cal-sq wk21" x="376" y="156" width="13" height="13" rx="2.5" fill="#6D28D9" />
+  <rect class="cal-sq wk21" x="376" y="172" width="13" height="13" rx="2.5" fill="#1D132B" />
+  <rect class="cal-sq wk21" x="376" y="188" width="13" height="13" rx="2.5" fill="#1D132B" />
+  <rect class="cal-sq wk22" x="392" y="92" width="13" height="13" rx="2.5" fill="#6D28D9" />
+  <rect class="cal-sq wk22" x="392" y="108" width="13" height="13" rx="2.5" fill="#1D132B" />
+  <rect class="cal-sq wk22" x="392" y="124" width="13" height="13" rx="2.5" fill="#1D132B" />
+  <rect class="cal-sq wk22" x="392" y="140" width="13" height="13" rx="2.5" fill="#3E1D6B" />
+  <rect class="cal-sq wk22" x="392" y="156" width="13" height="13" rx="2.5" fill="#1D132B" />
+  <rect class="cal-sq wk22" x="392" y="172" width="13" height="13" rx="2.5" fill="#C084FC" />
+  <rect class="cal-sq wk22" x="392" y="188" width="13" height="13" rx="2.5" fill="#3E1D6B" />
+  <rect class="cal-sq wk23" x="408" y="92" width="13" height="13" rx="2.5" fill="#1D132B" />
+  <rect class="cal-sq wk23" x="408" y="108" width="13" height="13" rx="2.5" fill="#6D28D9" />
+  <rect class="cal-sq wk23" x="408" y="124" width="13" height="13" rx="2.5" fill="#1D132B" />
+  <rect class="cal-sq wk23" x="408" y="140" width="13" height="13" rx="2.5" fill="#1D132B" />
+  <rect class="cal-sq wk23" x="408" y="156" width="13" height="13" rx="2.5" fill="#3E1D6B" />
+  <rect class="cal-sq wk23" x="408" y="172" width="13" height="13" rx="2.5" fill="#1D132B" />
+  <rect class="cal-sq wk23" x="408" y="188" width="13" height="13" rx="2.5" fill="#C084FC" />
+  <rect class="cal-sq wk24" x="424" y="92" width="13" height="13" rx="2.5" fill="#3E1D6B" />
+  <rect class="cal-sq wk24" x="424" y="108" width="13" height="13" rx="2.5" fill="#1D132B" />
+  <rect class="cal-sq wk24" x="424" y="124" width="13" height="13" rx="2.5" fill="#C084FC" />
+  <rect class="cal-sq wk24" x="424" y="140" width="13" height="13" rx="2.5" fill="#3E1D6B" />
+  <rect class="cal-sq wk24" x="424" y="156" width="13" height="13" rx="2.5" fill="#1D132B" />
+  <rect class="cal-sq wk24" x="424" y="172" width="13" height="13" rx="2.5" fill="#6D28D9" />
+  <rect class="cal-sq wk24" x="424" y="188" width="13" height="13" rx="2.5" fill="#1D132B" />
+  <rect class="cal-sq wk25" x="440" y="92" width="13" height="13" rx="2.5" fill="#1D132B" />
+  <rect class="cal-sq wk25" x="440" y="108" width="13" height="13" rx="2.5" fill="#3E1D6B" />
+  <rect class="cal-sq wk25" x="440" y="124" width="13" height="13" rx="2.5" fill="#1D132B" />
+  <rect class="cal-sq wk25" x="440" y="140" width="13" height="13" rx="2.5" fill="#C084FC" />
+  <rect class="cal-sq wk25" x="440" y="156" width="13" height="13" rx="2.5" fill="#3E1D6B" />
+  <rect class="cal-sq wk25" x="440" y="172" width="13" height="13" rx="2.5" fill="#1D132B" />
+  <rect class="cal-sq wk25" x="440" y="188" width="13" height="13" rx="2.5" fill="#6D28D9" />
+  <rect class="cal-sq wk26" x="456" y="92" width="13" height="13" rx="2.5" fill="#3E1D6B" />
+  <rect class="cal-sq wk26" x="456" y="108" width="13" height="13" rx="2.5" fill="#1D132B" />
+  <rect class="cal-sq wk26" x="456" y="124" width="13" height="13" rx="2.5" fill="#6D28D9" />
+  <rect class="cal-sq wk26" x="456" y="140" width="13" height="13" rx="2.5" fill="#1D132B" />
+  <rect class="cal-sq wk26" x="456" y="156" width="13" height="13" rx="2.5" fill="#1D132B" />
+  <rect class="cal-sq wk26" x="456" y="172" width="13" height="13" rx="2.5" fill="#3E1D6B" />
+  <rect class="cal-sq wk26" x="456" y="188" width="13" height="13" rx="2.5" fill="#1D132B" />
+  <rect class="cal-sq wk27" x="472" y="92" width="13" height="13" rx="2.5" fill="#C084FC" />
+  <rect class="cal-sq wk27" x="472" y="108" width="13" height="13" rx="2.5" fill="#3E1D6B" />
+  <rect class="cal-sq wk27" x="472" y="124" width="13" height="13" rx="2.5" fill="#1D132B" />
+  <rect class="cal-sq wk27" x="472" y="140" width="13" height="13" rx="2.5" fill="#6D28D9" />
+  <rect class="cal-sq wk27" x="472" y="156" width="13" height="13" rx="2.5" fill="#3E1D6B" />
+  <rect class="cal-sq wk27" x="472" y="172" width="13" height="13" rx="2.5" fill="#1D132B" />
+  <rect class="streak-sq sd0" x="472" y="188" width="13" height="13" rx="2.5" fill="#C084FC" stroke="#FFFFFF" stroke-width="1.2" />
+  <rect class="streak-sq sd1" x="488" y="92" width="13" height="13" rx="2.5" fill="#C084FC" stroke="#FFFFFF" stroke-width="1.2" />
+  <rect class="streak-sq sd2" x="488" y="108" width="13" height="13" rx="2.5" fill="#C084FC" stroke="#FFFFFF" stroke-width="1.2" />
+  <rect class="streak-sq sd3" x="488" y="124" width="13" height="13" rx="2.5" fill="#C084FC" stroke="#FFFFFF" stroke-width="1.2" />
+  <rect class="streak-sq sd4" x="488" y="140" width="13" height="13" rx="2.5" fill="#C084FC" stroke="#FFFFFF" stroke-width="1.2" />
+  <rect class="streak-sq sd5" x="488" y="156" width="13" height="13" rx="2.5" fill="#C084FC" stroke="#FFFFFF" stroke-width="1.2" />
+  <rect class="streak-sq sd6" x="488" y="172" width="13" height="13" rx="2.5" fill="#C084FC" stroke="#FFFFFF" stroke-width="1.2" />
+  <rect class="streak-sq sd7" x="488" y="188" width="13" height="13" rx="2.5" fill="#C084FC" stroke="#FFFFFF" stroke-width="1.2" />
+  <rect class="streak-sq sd8" x="504" y="92" width="13" height="13" rx="2.5" fill="#C084FC" stroke="#FFFFFF" stroke-width="1.2" />
+  <rect class="streak-sq sd9" x="504" y="108" width="13" height="13" rx="2.5" fill="#C084FC" stroke="#FFFFFF" stroke-width="1.2" />
+  <rect class="streak-sq sd10" x="504" y="124" width="13" height="13" rx="2.5" fill="#C084FC" stroke="#FFFFFF" stroke-width="1.2" />
+  <rect class="streak-sq sd11" x="504" y="140" width="13" height="13" rx="2.5" fill="#C084FC" stroke="#FFFFFF" stroke-width="1.2" />
+  <rect class="streak-sq sd12" x="504" y="156" width="13" height="13" rx="2.5" fill="#C084FC" stroke="#FFFFFF" stroke-width="1.2" />
+  <rect class="streak-sq sd13" x="504" y="172" width="13" height="13" rx="2.5" fill="#C084FC" stroke="#FFFFFF" stroke-width="1.2" />
+  <rect class="streak-sq sd14" x="504" y="188" width="13" height="13" rx="2.5" fill="#C084FC" stroke="#FFFFFF" stroke-width="1.2" />
+  <rect class="streak-sq sd15" x="520" y="92" width="13" height="13" rx="2.5" fill="#C084FC" stroke="#FFFFFF" stroke-width="1.2" />
+  <rect class="streak-sq sd16" x="520" y="108" width="13" height="13" rx="2.5" fill="#C084FC" stroke="#FFFFFF" stroke-width="1.2" />
+  <rect class="streak-sq sd17" x="520" y="124" width="13" height="13" rx="2.5" fill="#C084FC" stroke="#FFFFFF" stroke-width="1.2" />
+  <rect class="streak-sq sd18" x="520" y="140" width="13" height="13" rx="2.5" fill="#C084FC" stroke="#FFFFFF" stroke-width="1.2" />
+  <rect class="streak-sq sd19" x="520" y="156" width="13" height="13" rx="2.5" fill="#C084FC" stroke="#FFFFFF" stroke-width="1.2" />
+  <rect class="cal-sq wk30" x="520" y="172" width="13" height="13" rx="2.5" fill="#1D132B" />
+  <rect class="cal-sq wk30" x="520" y="188" width="13" height="13" rx="2.5" fill="#1D132B" />
+  <rect class="cal-sq wk31" x="536" y="92" width="13" height="13" rx="2.5" fill="#6D28D9" />
+  <rect class="cal-sq wk31" x="536" y="108" width="13" height="13" rx="2.5" fill="#1D132B" />
+  <rect class="cal-sq wk31" x="536" y="124" width="13" height="13" rx="2.5" fill="#C084FC" />
+  <rect class="cal-sq wk31" x="536" y="140" width="13" height="13" rx="2.5" fill="#3E1D6B" />
+  <rect class="cal-sq wk31" x="536" y="156" width="13" height="13" rx="2.5" fill="#1D132B" />
+  <rect class="cal-sq wk31" x="536" y="172" width="13" height="13" rx="2.5" fill="#C084FC" />
+  <rect class="cal-sq wk31" x="536" y="188" width="13" height="13" rx="2.5" fill="#3E1D6B" />
+  <rect class="cal-sq wk32" x="552" y="92" width="13" height="13" rx="2.5" fill="#1D132B" />
+  <rect class="cal-sq wk32" x="552" y="108" width="13" height="13" rx="2.5" fill="#6D28D9" />
+  <rect class="cal-sq wk32" x="552" y="124" width="13" height="13" rx="2.5" fill="#1D132B" />
+  <rect class="cal-sq wk32" x="552" y="140" width="13" height="13" rx="2.5" fill="#1D132B" />
+  <rect class="cal-sq wk32" x="552" y="156" width="13" height="13" rx="2.5" fill="#3E1D6B" />
+  <rect class="cal-sq wk32" x="552" y="172" width="13" height="13" rx="2.5" fill="#1D132B" />
+  <rect class="cal-sq wk32" x="552" y="188" width="13" height="13" rx="2.5" fill="#C084FC" />
+  <rect class="cal-sq wk33" x="568" y="92" width="13" height="13" rx="2.5" fill="#3E1D6B" />
+  <rect class="cal-sq wk33" x="568" y="108" width="13" height="13" rx="2.5" fill="#1D132B" />
+  <rect class="cal-sq wk33" x="568" y="124" width="13" height="13" rx="2.5" fill="#C084FC" />
+  <rect class="cal-sq wk33" x="568" y="140" width="13" height="13" rx="2.5" fill="#3E1D6B" />
+  <rect class="cal-sq wk33" x="568" y="156" width="13" height="13" rx="2.5" fill="#1D132B" />
+  <rect class="cal-sq wk33" x="568" y="172" width="13" height="13" rx="2.5" fill="#6D28D9" />
+  <rect class="cal-sq wk33" x="568" y="188" width="13" height="13" rx="2.5" fill="#1D132B" />
+  <rect class="cal-sq wk34" x="584" y="92" width="13" height="13" rx="2.5" fill="#1D132B" />
+  <rect class="cal-sq wk34" x="584" y="108" width="13" height="13" rx="2.5" fill="#3E1D6B" />
+  <rect class="cal-sq wk34" x="584" y="124" width="13" height="13" rx="2.5" fill="#1D132B" />
+  <rect class="cal-sq wk34" x="584" y="140" width="13" height="13" rx="2.5" fill="#C084FC" />
+  <rect class="cal-sq wk34" x="584" y="156" width="13" height="13" rx="2.5" fill="#3E1D6B" />
+  <rect class="cal-sq wk34" x="584" y="172" width="13" height="13" rx="2.5" fill="#1D132B" />
+  <rect class="cal-sq wk34" x="584" y="188" width="13" height="13" rx="2.5" fill="#6D28D9" />
+  <rect class="cal-sq wk35" x="600" y="92" width="13" height="13" rx="2.5" fill="#3E1D6B" />
+  <rect class="cal-sq wk35" x="600" y="108" width="13" height="13" rx="2.5" fill="#1D132B" />
+  <rect class="cal-sq wk35" x="600" y="124" width="13" height="13" rx="2.5" fill="#6D28D9" />
+  <rect class="cal-sq wk35" x="600" y="140" width="13" height="13" rx="2.5" fill="#1D132B" />
+  <rect class="cal-sq wk35" x="600" y="156" width="13" height="13" rx="2.5" fill="#1D132B" />
+  <rect class="cal-sq wk35" x="600" y="172" width="13" height="13" rx="2.5" fill="#3E1D6B" />
+  <rect class="cal-sq wk35" x="600" y="188" width="13" height="13" rx="2.5" fill="#1D132B" />
+  <rect class="cal-sq wk36" x="616" y="92" width="13" height="13" rx="2.5" fill="#C084FC" />
+  <rect class="cal-sq wk36" x="616" y="108" width="13" height="13" rx="2.5" fill="#3E1D6B" />
+  <rect class="cal-sq wk36" x="616" y="124" width="13" height="13" rx="2.5" fill="#1D132B" />
+  <rect class="cal-sq wk36" x="616" y="140" width="13" height="13" rx="2.5" fill="#6D28D9" />
+  <rect class="cal-sq wk36" x="616" y="156" width="13" height="13" rx="2.5" fill="#3E1D6B" />
+  <rect class="cal-sq wk36" x="616" y="172" width="13" height="13" rx="2.5" fill="#1D132B" />
+  <rect class="cal-sq wk36" x="616" y="188" width="13" height="13" rx="2.5" fill="#6D28D9" />
+  <rect class="cal-sq wk37" x="632" y="92" width="13" height="13" rx="2.5" fill="#1D132B" />
+  <rect class="cal-sq wk37" x="632" y="108" width="13" height="13" rx="2.5" fill="#1D132B" />
+  <rect class="cal-sq wk37" x="632" y="124" width="13" height="13" rx="2.5" fill="#3E1D6B" />
+  <rect class="cal-sq wk37" x="632" y="140" width="13" height="13" rx="2.5" fill="#1D132B" />
+  <rect class="cal-sq wk37" x="632" y="156" width="13" height="13" rx="2.5" fill="#C084FC" />
+  <rect class="cal-sq wk37" x="632" y="172" width="13" height="13" rx="2.5" fill="#3E1D6B" />
+  <rect class="cal-sq wk37" x="632" y="188" width="13" height="13" rx="2.5" fill="#1D132B" />
+  <rect class="cal-sq wk38" x="648" y="92" width="13" height="13" rx="2.5" fill="#6D28D9" />
+  <rect class="cal-sq wk38" x="648" y="108" width="13" height="13" rx="2.5" fill="#3E1D6B" />
+  <rect class="cal-sq wk38" x="648" y="124" width="13" height="13" rx="2.5" fill="#1D132B" />
+  <rect class="cal-sq wk38" x="648" y="140" width="13" height="13" rx="2.5" fill="#6D28D9" />
+  <rect class="cal-sq wk38" x="648" y="156" width="13" height="13" rx="2.5" fill="#1D132B" />
+  <rect class="cal-sq wk38" x="648" y="172" width="13" height="13" rx="2.5" fill="#C084FC" />
+  <rect class="cal-sq wk38" x="648" y="188" width="13" height="13" rx="2.5" fill="#3E1D6B" />
+  <rect class="cal-sq wk39" x="664" y="92" width="13" height="13" rx="2.5" fill="#1D132B" />
+  <rect class="cal-sq wk39" x="664" y="108" width="13" height="13" rx="2.5" fill="#C084FC" />
+  <rect class="cal-sq wk39" x="664" y="124" width="13" height="13" rx="2.5" fill="#3E1D6B" />
+  <rect class="cal-sq wk39" x="664" y="140" width="13" height="13" rx="2.5" fill="#1D132B" />
+  <rect class="cal-sq wk39" x="664" y="156" width="13" height="13" rx="2.5" fill="#6D28D9" />
+  <rect class="cal-sq wk39" x="664" y="172" width="13" height="13" rx="2.5" fill="#1D132B" />
+  <rect class="cal-sq wk39" x="664" y="188" width="13" height="13" rx="2.5" fill="#1D132B" />
+  <rect class="cal-sq wk40" x="680" y="92" width="13" height="13" rx="2.5" fill="#3E1D6B" />
+  <rect class="cal-sq wk40" x="680" y="108" width="13" height="13" rx="2.5" fill="#1D132B" />
+  <rect class="cal-sq wk40" x="680" y="124" width="13" height="13" rx="2.5" fill="#C084FC" />
+  <rect class="cal-sq wk40" x="680" y="140" width="13" height="13" rx="2.5" fill="#3E1D6B" />
+  <rect class="cal-sq wk40" x="680" y="156" width="13" height="13" rx="2.5" fill="#1D132B" />
+  <rect class="cal-sq wk40" x="680" y="172" width="13" height="13" rx="2.5" fill="#C084FC" />
+  <rect class="cal-sq wk40" x="680" y="188" width="13" height="13" rx="2.5" fill="#3E1D6B" />
+  <rect class="cal-sq wk41" x="696" y="92" width="13" height="13" rx="2.5" fill="#1D132B" />
+  <rect class="cal-sq wk41" x="696" y="108" width="13" height="13" rx="2.5" fill="#6D28D9" />
+  <rect class="cal-sq wk41" x="696" y="124" width="13" height="13" rx="2.5" fill="#1D132B" />
+  <rect class="cal-sq wk41" x="696" y="140" width="13" height="13" rx="2.5" fill="#1D132B" />
+  <rect class="cal-sq wk41" x="696" y="156" width="13" height="13" rx="2.5" fill="#3E1D6B" />
+  <rect class="cal-sq wk41" x="696" y="172" width="13" height="13" rx="2.5" fill="#1D132B" />
+  <rect class="cal-sq wk41" x="696" y="188" width="13" height="13" rx="2.5" fill="#C084FC" />
+  <rect class="cal-sq wk42" x="712" y="92" width="13" height="13" rx="2.5" fill="#3E1D6B" />
+  <rect class="cal-sq wk42" x="712" y="108" width="13" height="13" rx="2.5" fill="#1D132B" />
+  <rect class="cal-sq wk42" x="712" y="124" width="13" height="13" rx="2.5" fill="#6D28D9" />
+  <rect class="cal-sq wk42" x="712" y="140" width="13" height="13" rx="2.5" fill="#3E1D6B" />
+  <rect class="cal-sq wk42" x="712" y="156" width="13" height="13" rx="2.5" fill="#1D132B" />
+  <rect class="cal-sq wk42" x="712" y="172" width="13" height="13" rx="2.5" fill="#6D28D9" />
+  <rect class="cal-sq wk42" x="712" y="188" width="13" height="13" rx="2.5" fill="#1D132B" />
+  <rect class="cal-sq wk43" x="728" y="92" width="13" height="13" rx="2.5" fill="#1D132B" />
+  <rect class="cal-sq wk43" x="728" y="108" width="13" height="13" rx="2.5" fill="#3E1D6B" />
+  <rect class="cal-sq wk43" x="728" y="124" width="13" height="13" rx="2.5" fill="#1D132B" />
+  <rect class="cal-sq wk43" x="728" y="140" width="13" height="13" rx="2.5" fill="#C084FC" />
+  <rect class="cal-sq wk43" x="728" y="156" width="13" height="13" rx="2.5" fill="#3E1D6B" />
+  <rect class="cal-sq wk43" x="728" y="172" width="13" height="13" rx="2.5" fill="#1D132B" />
+  <rect class="cal-sq wk43" x="728" y="188" width="13" height="13" rx="2.5" fill="#6D28D9" />
+  <rect class="cal-sq wk44" x="744" y="92" width="13" height="13" rx="2.5" fill="#3E1D6B" />
+  <rect class="cal-sq wk44" x="744" y="108" width="13" height="13" rx="2.5" fill="#1D132B" />
+  <rect class="cal-sq wk44" x="744" y="124" width="13" height="13" rx="2.5" fill="#6D28D9" />
+  <rect class="cal-sq wk44" x="744" y="140" width="13" height="13" rx="2.5" fill="#1D132B" />
+  <rect class="cal-sq wk44" x="744" y="156" width="13" height="13" rx="2.5" fill="#1D132B" />
+  <rect class="cal-sq wk44" x="744" y="172" width="13" height="13" rx="2.5" fill="#3E1D6B" />
+  <rect class="cal-sq wk44" x="744" y="188" width="13" height="13" rx="2.5" fill="#1D132B" />
+  <rect class="cal-sq wk45" x="760" y="92" width="13" height="13" rx="2.5" fill="#C084FC" />
+  <rect class="cal-sq wk45" x="760" y="108" width="13" height="13" rx="2.5" fill="#3E1D6B" />
+  <rect class="cal-sq wk45" x="760" y="124" width="13" height="13" rx="2.5" fill="#1D132B" />
+  <rect class="cal-sq wk45" x="760" y="140" width="13" height="13" rx="2.5" fill="#6D28D9" />
+  <rect class="cal-sq wk45" x="760" y="156" width="13" height="13" rx="2.5" fill="#3E1D6B" />
+  <rect class="cal-sq wk45" x="760" y="172" width="13" height="13" rx="2.5" fill="#1D132B" />
+  <rect class="cal-sq wk45" x="760" y="188" width="13" height="13" rx="2.5" fill="#6D28D9" />
+  <rect class="cal-sq wk46" x="776" y="92" width="13" height="13" rx="2.5" fill="#1D132B" />
+  <rect class="cal-sq wk46" x="776" y="108" width="13" height="13" rx="2.5" fill="#C084FC" />
+  <rect class="cal-sq wk46" x="776" y="124" width="13" height="13" rx="2.5" fill="#3E1D6B" />
+  <rect class="cal-sq wk46" x="776" y="140" width="13" height="13" rx="2.5" fill="#1D132B" />
+  <rect class="cal-sq wk46" x="776" y="156" width="13" height="13" rx="2.5" fill="#C084FC" />
+  <rect class="cal-sq wk46" x="776" y="172" width="13" height="13" rx="2.5" fill="#3E1D6B" />
+  <rect class="cal-sq wk46" x="776" y="188" width="13" height="13" rx="2.5" fill="#1D132B" />
+  <rect class="cal-sq wk47" x="792" y="92" width="13" height="13" rx="2.5" fill="#6D28D9" />
+  <rect class="cal-sq wk47" x="792" y="108" width="13" height="13" rx="2.5" fill="#1D132B" />
+  <rect class="cal-sq wk47" x="792" y="124" width="13" height="13" rx="2.5" fill="#1D132B" />
+  <rect class="cal-sq wk47" x="792" y="140" width="13" height="13" rx="2.5" fill="#3E1D6B" />
+  <rect class="cal-sq wk47" x="792" y="156" width="13" height="13" rx="2.5" fill="#1D132B" />
+  <rect class="cal-sq wk47" x="792" y="172" width="13" height="13" rx="2.5" fill="#C084FC" />
+  <rect class="cal-sq wk47" x="792" y="188" width="13" height="13" rx="2.5" fill="#3E1D6B" />
+  <rect class="cal-sq wk48" x="808" y="92" width="13" height="13" rx="2.5" fill="#1D132B" />
+  <rect class="cal-sq wk48" x="808" y="108" width="13" height="13" rx="2.5" fill="#C084FC" />
+  <rect class="cal-sq wk48" x="808" y="124" width="13" height="13" rx="2.5" fill="#3E1D6B" />
+  <rect class="cal-sq wk48" x="808" y="140" width="13" height="13" rx="2.5" fill="#1D132B" />
+  <rect class="cal-sq wk48" x="808" y="156" width="13" height="13" rx="2.5" fill="#6D28D9" />
+  <rect class="cal-sq wk48" x="808" y="172" width="13" height="13" rx="2.5" fill="#1D132B" />
+  <rect class="cal-sq wk48" x="808" y="188" width="13" height="13" rx="2.5" fill="#1D132B" />
+  <rect class="cal-sq wk49" x="824" y="92" width="13" height="13" rx="2.5" fill="#3E1D6B" />
+  <rect class="cal-sq wk49" x="824" y="108" width="13" height="13" rx="2.5" fill="#1D132B" />
+  <rect class="cal-sq wk49" x="824" y="124" width="13" height="13" rx="2.5" fill="#C084FC" />
+  <rect class="cal-sq wk49" x="824" y="140" width="13" height="13" rx="2.5" fill="#3E1D6B" />
+  <rect class="cal-sq wk49" x="824" y="156" width="13" height="13" rx="2.5" fill="#1D132B" />
+  <rect class="cal-sq wk49" x="824" y="172" width="13" height="13" rx="2.5" fill="#6D28D9" />
+  <rect class="cal-sq wk49" x="824" y="188" width="13" height="13" rx="2.5" fill="#3E1D6B" />
+  <rect class="cal-sq wk50" x="840" y="92" width="13" height="13" rx="2.5" fill="#1D132B" />
+  <rect class="cal-sq wk50" x="840" y="108" width="13" height="13" rx="2.5" fill="#6D28D9" />
+  <rect class="cal-sq wk50" x="840" y="124" width="13" height="13" rx="2.5" fill="#1D132B" />
+  <rect class="cal-sq wk50" x="840" y="140" width="13" height="13" rx="2.5" fill="#1D132B" />
+  <rect class="cal-sq wk50" x="840" y="156" width="13" height="13" rx="2.5" fill="#3E1D6B" />
+  <rect class="cal-sq wk50" x="840" y="172" width="13" height="13" rx="2.5" fill="#1D132B" />
+  <rect class="cal-sq wk50" x="840" y="188" width="13" height="13" rx="2.5" fill="#C084FC" />
+  <rect class="cal-sq wk51" x="856" y="92" width="13" height="13" rx="2.5" fill="#3E1D6B" />
+  <rect class="cal-sq wk51" x="856" y="108" width="13" height="13" rx="2.5" fill="#1D132B" />
+  <rect class="cal-sq wk51" x="856" y="124" width="13" height="13" rx="2.5" fill="#6D28D9" />
+  <rect class="cal-sq wk51" x="856" y="140" width="13" height="13" rx="2.5" fill="#3E1D6B" />
+  <rect class="cal-sq wk51" x="856" y="156" width="13" height="13" rx="2.5" fill="#1D132B" />
+  <rect class="cal-sq wk51" x="856" y="172" width="13" height="13" rx="2.5" fill="#6D28D9" />
+  <rect class="cal-sq wk51" x="856" y="188" width="13" height="13" rx="2.5" fill="#1D132B" />
+  <rect class="cal-sq wk52" x="872" y="92" width="13" height="13" rx="2.5" fill="#1D132B" />
+  <rect class="cal-sq wk52" x="872" y="108" width="13" height="13" rx="2.5" fill="#3E1D6B" />
+  <rect class="cal-sq wk52" x="872" y="124" width="13" height="13" rx="2.5" fill="#3E1D6B" />
+  <rect class="cal-sq wk52" x="872" y="140" width="13" height="13" rx="2.5" fill="#3E1D6B" />
+  <rect class="cal-sq wk52" x="872" y="156" width="13" height="13" rx="2.5" fill="#3E1D6B" />
+  <rect class="cal-sq wk52" x="872" y="172" width="13" height="13" rx="2.5" fill="#3E1D6B" />
+  <rect class="cal-sq wk52" x="872" y="188" width="13" height="13" rx="2.5" fill="#6D28D9" />
   
     <g class="stat-card sc0">
-      <rect x="918" y="74" width="322" height="46" rx="8" fill="#24100F" stroke="#2E1A1C" stroke-width="1" />
-      <rect x="930" y="90" width="12" height="12" rx="2.5" fill="#9A1218" />
-      <text x="952" y="94" font-size="11" font-weight="400" fill="#A98F8B">Total Contributions</text>
-      <text x="952" y="110" font-size="11" font-weight="400" fill="#A98F8B">Dec 7, 2025 - Dec 12, 2026</text>
-      <text x="1226" y="103" text-anchor="end" font-size="15" font-weight="700" fill="#FBF3EC">815</text>
+      <rect x="918" y="74" width="322" height="46" rx="8" fill="#1D132B" stroke="#2B1E40" stroke-width="1" />
+      <rect x="930" y="90" width="12" height="12" rx="2.5" fill="#6D28D9" />
+      <text x="952" y="94" font-size="11" font-weight="400" fill="#A696BF">Total Contributions</text>
+      <text x="952" y="110" font-size="11" font-weight="400" fill="#A696BF">Dec 7, 2025 - Dec 12, 2026</text>
+      <text x="1226" y="103" text-anchor="end" font-size="15" font-weight="700" fill="#F7F3FC">815</text>
     </g>
   
     <g class="stat-card sc1">
-      <rect x="918" y="130" width="322" height="46" rx="8" fill="#24100F" stroke="#2E1A1C" stroke-width="1" />
-      <rect x="930" y="146" width="12" height="12" rx="2.5" fill="#E1141A" />
-      <text x="952" y="150" font-size="11" font-weight="400" fill="#A98F8B">Current Streak</text>
-      <text x="952" y="166" font-size="11" font-weight="400" fill="#A98F8B">Dec 7, 2026 - Dec 12, 2026</text>
-      <text x="1226" y="159" text-anchor="end" font-size="15" font-weight="700" fill="#FBF3EC">6 days</text>
+      <rect x="918" y="130" width="322" height="46" rx="8" fill="#1D132B" stroke="#2B1E40" stroke-width="1" />
+      <rect x="930" y="146" width="12" height="12" rx="2.5" fill="#8B5CF6" />
+      <text x="952" y="150" font-size="11" font-weight="400" fill="#A696BF">Current Streak</text>
+      <text x="952" y="166" font-size="11" font-weight="400" fill="#A696BF">Dec 7, 2026 - Dec 12, 2026</text>
+      <text x="1226" y="159" text-anchor="end" font-size="15" font-weight="700" fill="#F7F3FC">6 days</text>
     </g>
   
     <g class="stat-card sc2">
-      <rect x="918" y="186" width="322" height="46" rx="8" fill="#24100F" stroke="#E1141A" stroke-width="1.5" />
-      <rect x="930" y="202" width="12" height="12" rx="2.5" fill="#FF5A5E" />
-      <text x="952" y="206" font-size="11" font-weight="400" fill="#A98F8B">Longest Streak</text>
-      <text x="952" y="222" font-size="11" font-weight="400" fill="#A98F8B">Jun 20, 2026 - Jul 9, 2026</text>
-      <text x="1226" y="215" text-anchor="end" font-size="15" font-weight="700" fill="#FBF3EC">20 days</text>
+      <rect x="918" y="186" width="322" height="46" rx="8" fill="#1D132B" stroke="#8B5CF6" stroke-width="1.5" />
+      <rect x="930" y="202" width="12" height="12" rx="2.5" fill="#C084FC" />
+      <text x="952" y="206" font-size="11" font-weight="400" fill="#A696BF">Longest Streak</text>
+      <text x="952" y="222" font-size="11" font-weight="400" fill="#A696BF">Jun 20, 2026 - Jul 9, 2026</text>
+      <text x="1226" y="215" text-anchor="end" font-size="15" font-weight="700" fill="#F7F3FC">20 days</text>
     </g>
   
 </svg>

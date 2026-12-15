@@ -116,7 +116,7 @@ export async function renderHeaderCard(config, portraitGrid, mode) {
   const bgFinish = empty;
   const nameFinish = mode === 'light' ? t.squares[4] : t.squares[4];
   const nameMid = t.squares[3];
-  const sweepGlow = mode === 'light' ? '#FF5A5E' : '#FFC2C4';
+  const sweepGlow = mode === 'light' ? '#A855F7' : '#E9D5FF';
 
   const randPalette = [t.squares[0], t.squares[1], t.squares[2], t.squares[3]];
   const nameGridRects = [];
@@ -769,8 +769,8 @@ export async function renderStreakCard(config, githubPayload, mode) {
   const colDelayCss = [];
   const streakStepCss = [];
   const streakLen = Math.max(1, streaks.longest.dates.size);
-  const streakPeakFill = mode === 'light' ? '#E1141A' : '#FF5A5E';
-  const streakRing = mode === 'light' ? '#9A0B10' : '#FFFFFF';
+  const streakPeakFill = mode === 'light' ? t.squares[3] : t.squares[4];
+  const streakRing = mode === 'light' ? t.squares[4] : '#FFFFFF';
 
   weeks.forEach((week, wIdx) => {
     colDelayCss.push(`.wk${wIdx} { animation-delay: ${(wIdx * 0.024).toFixed(3)}s; }`);

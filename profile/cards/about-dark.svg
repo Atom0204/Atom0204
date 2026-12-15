@@ -58,46 +58,46 @@
   
   ]]></style>
 
-  <rect x="1" y="1" width="1278" height="298" rx="14" fill="#140A0B" stroke="#2E1A1C" stroke-width="2" />
-  <rect x="36" y="28" width="12" height="12" rx="2.5" fill="#E1141A" />
-  <rect x="54" y="28" width="12" height="12" rx="2.5" fill="#9A1218" />
-  <rect x="72" y="28" width="12" height="12" rx="2.5" fill="#5A0D12" />
-  <text x="100" y="39" font-size="13" font-weight="700" fill="#A98F8B">ABOUT</text>
-  <text x="160" y="39" font-size="13" font-weight="400" fill="#A98F8B">git log --graph --oneline</text>
-  <line x1="36" y1="58" x2="1244" y2="58" stroke="#2E1A1C" stroke-width="1" />
-  <line class="branch-line" x1="56" y1="96" x2="56" y2="240" stroke="#9A1218" stroke-width="3" stroke-linecap="round" />
+  <rect x="1" y="1" width="1278" height="298" rx="14" fill="#0F0A18" stroke="#2B1E40" stroke-width="2" />
+  <rect x="36" y="28" width="12" height="12" rx="2.5" fill="#8B5CF6" />
+  <rect x="54" y="28" width="12" height="12" rx="2.5" fill="#6D28D9" />
+  <rect x="72" y="28" width="12" height="12" rx="2.5" fill="#3E1D6B" />
+  <text x="100" y="39" font-size="13" font-weight="700" fill="#A696BF">ABOUT</text>
+  <text x="160" y="39" font-size="13" font-weight="400" fill="#A696BF">git log --graph --oneline</text>
+  <line x1="36" y1="58" x2="1244" y2="58" stroke="#2B1E40" stroke-width="1" />
+  <line class="branch-line" x1="56" y1="96" x2="56" y2="240" stroke="#6D28D9" stroke-width="3" stroke-linecap="round" />
   
     <g class="commit-row r0">
-      <rect x="50" y="90" width="12" height="12" rx="3" fill="#FF5A5E" stroke="#140A0B" stroke-width="2" />
-      <text x="86" y="101" font-size="14" font-weight="700" fill="#E1141A">3aec844</text>
-      <rect x="160" y="84" width="140" height="22" rx="4" fill="#24100F" stroke="#E1141A" stroke-width="1" />
-             <text x="230" y="100" text-anchor="middle" font-size="12" font-weight="700" fill="#FF5A5E">(HEAD -&gt; main)</text>
-      <text x="316" y="101" font-size="15" font-weight="400" fill="#FBF3EC">feat: build live stock intelligence dashboard &amp; AI equity signals</text>
-      <text x="1236" y="101" text-anchor="end" font-size="13" font-weight="400" fill="#A98F8B">2026-12</text>
+      <rect x="50" y="90" width="12" height="12" rx="3" fill="#C084FC" stroke="#0F0A18" stroke-width="2" />
+      <text x="86" y="101" font-size="14" font-weight="700" fill="#8B5CF6">3aec844</text>
+      <rect x="160" y="84" width="140" height="22" rx="4" fill="#1D132B" stroke="#8B5CF6" stroke-width="1" />
+             <text x="230" y="100" text-anchor="middle" font-size="12" font-weight="700" fill="#C084FC">(HEAD -&gt; main)</text>
+      <text x="316" y="101" font-size="15" font-weight="400" fill="#F7F3FC">feat: build live stock intelligence dashboard &amp; AI equity signals</text>
+      <text x="1236" y="101" text-anchor="end" font-size="13" font-weight="400" fill="#A696BF">2026-12</text>
     </g>
   
     <g class="commit-row r1">
-      <rect x="50" y="138" width="12" height="12" rx="3" fill="#E1141A" stroke="#140A0B" stroke-width="2" />
-      <text x="86" y="149" font-size="14" font-weight="700" fill="#E1141A">ce39022</text>
+      <rect x="50" y="138" width="12" height="12" rx="3" fill="#8B5CF6" stroke="#0F0A18" stroke-width="2" />
+      <text x="86" y="149" font-size="14" font-weight="700" fill="#8B5CF6">ce39022</text>
       
-      <text x="166" y="149" font-size="15" font-weight="400" fill="#FBF3EC">chore: learn multi-agent planning, tool use &amp; orchestration</text>
-      <text x="1236" y="149" text-anchor="end" font-size="13" font-weight="400" fill="#A98F8B">2026-12</text>
+      <text x="166" y="149" font-size="15" font-weight="400" fill="#F7F3FC">chore: learn multi-agent planning, tool use &amp; orchestration</text>
+      <text x="1236" y="149" text-anchor="end" font-size="13" font-weight="400" fill="#A696BF">2026-12</text>
     </g>
   
     <g class="commit-row r2">
-      <rect x="50" y="186" width="12" height="12" rx="3" fill="#E1141A" stroke="#140A0B" stroke-width="2" />
-      <text x="86" y="197" font-size="14" font-weight="700" fill="#E1141A">c650f38</text>
+      <rect x="50" y="186" width="12" height="12" rx="3" fill="#8B5CF6" stroke="#0F0A18" stroke-width="2" />
+      <text x="86" y="197" font-size="14" font-weight="700" fill="#8B5CF6">c650f38</text>
       
-      <text x="166" y="197" font-size="15" font-weight="400" fill="#FBF3EC">ship: voice-first Hindi &amp; English scam-safety helper (enfoldAI)</text>
-      <text x="1236" y="197" text-anchor="end" font-size="13" font-weight="400" fill="#A98F8B">2026-11</text>
+      <text x="166" y="197" font-size="15" font-weight="400" fill="#F7F3FC">ship: voice-first Hindi &amp; English scam-safety helper (enfoldAI)</text>
+      <text x="1236" y="197" text-anchor="end" font-size="13" font-weight="400" fill="#A696BF">2026-11</text>
     </g>
   
     <g class="commit-row r3">
-      <rect x="50" y="234" width="12" height="12" rx="3" fill="#E1141A" stroke="#140A0B" stroke-width="2" />
-      <text x="86" y="245" font-size="14" font-weight="700" fill="#E1141A">e4b8ed0</text>
+      <rect x="50" y="234" width="12" height="12" rx="3" fill="#8B5CF6" stroke="#0F0A18" stroke-width="2" />
+      <text x="86" y="245" font-size="14" font-weight="700" fill="#8B5CF6">e4b8ed0</text>
       
-      <text x="166" y="245" font-size="15" font-weight="400" fill="#FBF3EC">init: start shipping backend REST APIs, ML &amp; full-stack apps</text>
-      <text x="1236" y="245" text-anchor="end" font-size="13" font-weight="400" fill="#A98F8B">2024-03</text>
+      <text x="166" y="245" font-size="15" font-weight="400" fill="#F7F3FC">init: start shipping backend REST APIs, ML &amp; full-stack apps</text>
+      <text x="1236" y="245" text-anchor="end" font-size="13" font-weight="400" fill="#A696BF">2024-03</text>
     </g>
   
 </svg>
